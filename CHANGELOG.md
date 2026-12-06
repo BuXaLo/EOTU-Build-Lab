@@ -26,3 +26,5 @@
 - Существенно расширено исследование Stormbringer по актуальной публичной странице: Resonance/Sonic Javelin II reset и баффы, генерация/расход Aeroenergy, Typhoon–Vacuum, Pressure Blast II/Twister II, Electrocution/Overload окна, MP tradeoff и ST/AoE приоритеты. Добавлены многоступенчатые цепочки с пометкой условий и неизвестных; финальный 24-point билд пока не заявлен.
 
 - Создан `research/mechanics/stormbringer-combat-system.md`: систематизированы подтверждённые описания урона/ресурсов/статусов, таблицы генерации и взаимодействий, тестовые ST/AoE цепочки и список неизвестных. Формулы урона и ротации помечены как неподтверждённые; численный DPS не выдумывался.
+
+- Сверено текущее публичное дерево Stormbringer с исследовательскими заметками: уточнены узлы Spell Awakening, Mana Discharge, Lightning Frenzy, Typhoon Link и Sonic Javelin II; добавлен `research/mechanics/stormbringer-tree-synthesis.md` с картой синергий, исправлениями ранних формулировок и явными ограничениями. Полный 24-point билд пока не валидирован: отсутствуют подтверждённые бюджет/стоимость рангов и правила легальности.
