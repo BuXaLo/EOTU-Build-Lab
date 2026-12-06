@@ -41,3 +41,7 @@ Lightning-specific Electrocution/Overload modifiers excluded; lower Pressure Bla
 
 ## Validation
 24 arithmetic points at assumed 1/rank. Main caveat: node 86 has visual parents 60 and 73; requirement mode is unavailable, so its availability without 60 is unresolved. All req/ban/gate and exact rank costs remain unverified. Confidence: medium synergy, low legality.
+
+
+## Audit correction — skill unlocks (2026-12-06; supersedes earlier panel/allocation)
+Earlier panel omitted talents for listed skills. To make the panel's skill grants explicit within the requested 24-rank target, add **2 Tornado Blast, 7 Thunderstroke, 15 Pressure Blast, 19 Pressure Blast II enhancement, 41 Twister II enhancement, 45 Spell Awakening** (six ranks). Remove **51 Brewing Tempest, 54 Thunderbolt Momentum, 91 Typhoon Link, 92 Resonance Link, 93 Might of Persistence**, and reduce **86 Airflow Attunement from rank 2 to rank 1** (six ranks removed). Total remains 24 at provisional 1 point/rank. Keep 81 Sonic Javelin II enhancement. This is a skill-unlock-aware candidate, not a legality-confirmed build: prerequisite chain for 19/41 and base availability/replacement behavior remain unverified. Six slots: 81 Sonic Javelin II, 19 Pressure Blast II, 2 Tornado Blast, 41 Twister II, 45 Spell Awakening, 7 Thunderstroke.
