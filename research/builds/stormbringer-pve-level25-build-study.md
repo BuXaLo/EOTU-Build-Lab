@@ -89,3 +89,25 @@
 
 ## Оригинальный планировщик
 https://gamingwithdaopa.ellatha.com/eotu/wiki/talents/stormbringer/
+
+## Concrete 24-point candidate builds
+
+Three explicit candidate allocations are now stored separately:
+- [Hybrid](../../builds/stormbringer/hybrid.md)
+- [Lightning](../../builds/stormbringer/lightning.md)
+- [Wind/Resonance](../../builds/stormbringer/wind-resonance.md)
+
+All total 24 ranks assuming 1 point/rank. This is the requested planning budget, not confirmed in-game budget. The files include IDs, rank, route hypotheses, panels, rotations, exclusions, strengths and validation status. The exact active/Utility roster remains unresolved in source data; Utility slots are deliberately not fabricated.
+
+| Criterion | Hybrid | Lightning | Wind/Resonance |
+|---|---|---|---|
+| ST | High qualitative | Highest Lightning-focused potential | High conditional burst |
+| AoE | High | High via spread/chain/Electric Wave | Medium-high with Tornado/Orb |
+| Burst | High, setup-dependent | Very high in Overload window | High in Typhoon→Sonic Javelin II window |
+| Sustained | Medium | Medium-low, cooldowns unmeasured | Medium, resource/cooldown dependent |
+| MP | Medium/strained | Strained; Frenzy tradeoff | Potentially improved by Resonance Reflux, unmeasured |
+| Rotation | Complex | Complex | Most timing-sensitive |
+| Status dependence | High | Very high | High (Resonance/Aeroenergy) |
+| Survival/Utility | Pressure Blast barrier if equipped; Utility names unresolved | No defensive talents prioritized | Pressure Blast II barrier; Utility names unresolved |
+
+**Recommendation for testing: Hybrid**, because it preserves Electrocution/Overload while investing in Sonic Javelin II/Resonance and Aeroenergy. This is coverage-based, not measured DPS optimum. The 24-point allocations are not certified legal: rank costs and req/mode/ban/gate are unavailable, and SVG edges are not prerequisite proof. No PvP Crimson Sigil nodes are included.
