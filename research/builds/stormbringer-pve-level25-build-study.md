@@ -111,3 +111,21 @@ All total 24 ranks assuming 1 point/rank. This is the requested planning budget,
 | Survival/Utility | Pressure Blast barrier if equipped; Utility names unresolved | No defensive talents prioritized | Pressure Blast II barrier; Utility names unresolved |
 
 **Recommendation for testing: Hybrid**, because it preserves Electrocution/Overload while investing in Sonic Javelin II/Resonance and Aeroenergy. This is coverage-based, not measured DPS optimum. The 24-point allocations are not certified legal: rank costs and req/mode/ban/gate are unavailable, and SVG edges are not prerequisite proof. No PvP Crimson Sigil nodes are included.
+
+
+## Аудит согласованности панелей и талантов — 2026-12-06
+Сверка с актуальной публичной страницей планировщика (143 таланта) выявила, что прежние панели называли навыки, но не включали соответствующие talent nodes. В кандидатные распределения внесены корректировки, чтобы включить явные узлы New Skill для Thunderstroke (7), Spell Awakening (45), Tornado Blast (2), а также Pressure Blast (15) для ветки Pressure Blast II (19). Включение Enhance Skill (26 Blade Lightning, 41 Twister II, 68 Lightning Javelin, 81 Sonic Javelin II) отражено как вложение в улучшение, но не доказывает, что базовый навык требует или не требует этот талант. Это различие требует проверки в игре.
+
+| Узел | Что говорит источник | Что не установлено |
+|---|---|---|
+| 7 Thunderstroke; 45 Spell Awakening; 2 Tornado Blast; 15 Pressure Blast | Явно New Skill — талант выдаёт навык | Точные req/gate, стоимость, доступность одновременного экипирования |
+| 26 Blade Lightning; 41 Twister II; 68 Lightning Javelin; 81 Sonic Javelin II | Явно Enhance Skill — улучшает названный навык | Является ли базовый навык классовым/стартовым, заменяет ли улучшенный вариант слот, правила equip |
+| 19 Pressure Blast II | Enhance Skill | Требует ли именно 15 и какие дополнительные prerequisites; визуальные рёбра не доказательство |
+
+Публичная страница планировщика разделяет PvE Sigil и PvP Crimson Sigil. В доступной странице Utility-секция не дала подтверждённого полного перечня именно двух PvE Utility slots и правил их экипировки. Наличие PvP талантов Recovery/иных навыков не доказывает их Utility-доступность в PvE; поэтому Utility не заполнены выдуманными названиями и панели не считаются полностью готовыми.
+
+### Обновлённый статус кандидатов
+После коррекции три распределения остаются предварительными: таблицы в файлах содержат базовые распределения, а audit correction ниже фиксирует изменения, итог 24 ранга при условной стоимости 1/ранг и явно перечисляет неизвестные. Ни один билд не сертифицирован легальным: отсутствуют доступные в локальном JSON поля income, rank costs, req/mode/ban/gate. Указанные визуальные связи не использовались как доказательство prerequisites.
+
+### Ротации: практическая верификация
+Ротации проверены только на соответствие перечисленным панелям и описанным талантным триггерам. Не подтверждены игровым тестом реальные cooldown/cast time, доступные ресурсы, порядок наложения/снятия статусов и исполнимость 3–5-секундных окон. Для Lightning последовательность Electrocution → Javelin/Static → Lightning damage в 5s → Electric Wave → Thunderstroke → Overload/Volley должна тестироваться; Static Infusion прекращается при входе в Overload, поэтому эффекты нельзя считать одновременными. Для Wind: Pressure Blast II создаёт Resonance, но третий стак/наличие Resonance перед Sonic Javelin II и Typhoon→Sonic Javelin II 3s окно требуют теста. Численные DPS, MP-окупаемость и тайминги не заявляются.
