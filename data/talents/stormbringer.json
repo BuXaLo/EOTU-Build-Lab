@@ -18,9 +18,9 @@
       "x": -249,
       "y": -18,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_Skill_STB_W_004.webp",
-      "title": null,
-      "displayed_rank": null,
-      "max_rank": null
+      "title": "Brimming Airflow",
+      "displayed_rank": 1,
+      "max_rank": 1
     },
     {
       "k": "2",
@@ -34,9 +34,9 @@
       "x": -149,
       "y": -218,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_Skill_STB_W_001.webp",
-      "title": null,
-      "displayed_rank": null,
-      "max_rank": null
+      "title": "New Skill: Tornado Blast",
+      "displayed_rank": 0,
+      "max_rank": 1
     },
     {
       "k": "3",
@@ -50,9 +50,9 @@
       "x": -85,
       "y": -378,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_SKILL_IA_LA_U_003.webp",
-      "title": null,
-      "displayed_rank": null,
-      "max_rank": null
+      "title": "Gale Offensive",
+      "displayed_rank": 0,
+      "max_rank": 2
     },
     {
       "k": "4",
@@ -66,9 +66,9 @@
       "x": -101,
       "y": -542,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_Skill_STB_W_012.webp",
-      "title": null,
-      "displayed_rank": null,
-      "max_rank": null
+      "title": "Gust Vacuum",
+      "displayed_rank": 0,
+      "max_rank": 2
     },
     {
       "k": "5",
@@ -82,9 +82,9 @@
       "x": 59,
       "y": -506,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_SKILL_RS_EL_Q_010.webp",
-      "title": null,
-      "displayed_rank": null,
-      "max_rank": null
+      "title": "Gale Surge",
+      "displayed_rank": 0,
+      "max_rank": 2
     },
     {
       "k": "6",
@@ -98,9 +98,9 @@
       "x": -237,
       "y": -434,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_SKILL_IA_LA_Q_010.webp",
-      "title": null,
-      "displayed_rank": null,
-      "max_rank": null
+      "title": "Erosion",
+      "displayed_rank": 0,
+      "max_rank": 2
     },
     {
       "k": "7",
@@ -115,9 +115,9 @@
       "x": -133,
       "y": 190,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_SKILL_RS_CH_U_001.webp",
-      "title": null,
-      "displayed_rank": null,
-      "max_rank": null
+      "title": "New Skill: Thunderstroke",
+      "displayed_rank": 1,
+      "max_rank": 1
     },
     {
       "k": "8",
@@ -132,9 +132,9 @@
       "x": -69,
       "y": 346,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_SKILL_RS_CH_U_001.webp",
-      "title": null,
-      "displayed_rank": null,
-      "max_rank": null
+      "title": "Electrocution Spread",
+      "displayed_rank": 1,
+      "max_rank": 2
     },
     {
       "k": "9",
@@ -148,9 +148,9 @@
       "x": -93,
       "y": 538,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_Skill_STB_L_005.webp",
-      "title": null,
-      "displayed_rank": null,
-      "max_rank": null
+      "title": "Static Buildup",
+      "displayed_rank": 0,
+      "max_rank": 2
     },
     {
       "k": "10",
@@ -165,9 +165,9 @@
       "x": 63,
       "y": 458,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_SKILL_RS_CH_U_001.webp",
-      "title": null,
-      "displayed_rank": null,
-      "max_rank": null
+      "title": "Resonance Bolt",
+      "displayed_rank": 1,
+      "max_rank": 2
     },
     {
       "k": "11",
@@ -181,9 +181,9 @@
       "x": -213,
       "y": 434,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_Skill_STB_L_012.webp",
-      "title": null,
-      "displayed_rank": null,
-      "max_rank": null
+      "title": "Thunderbolt Omen",
+      "displayed_rank": 0,
+      "max_rank": 2
     },
     {
       "k": "12",
@@ -198,9 +198,9 @@
       "x": 179,
       "y": -22,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_N_ManaPointsRegenerationInCombatUnit.webp",
-      "title": null,
-      "displayed_rank": null,
-      "max_rank": null
+      "title": "Mana Expansion",
+      "displayed_rank": 1,
+      "max_rank": 5
     },
     {
       "k": "13",
@@ -214,9 +214,9 @@
       "x": 419,
       "y": -118,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_Skill_STB_N_003.webp",
-      "title": null,
-      "displayed_rank": null,
-      "max_rank": null
+      "title": "Ancient Wind",
+      "displayed_rank": 0,
+      "max_rank": 2
     },
     {
       "k": "14",
@@ -230,9 +230,9 @@
       "x": 403,
       "y": 74,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_Skill_STB_L_005.webp",
-      "title": null,
-      "displayed_rank": null,
-      "max_rank": null
+      "title": "Thunderous Presence",
+      "displayed_rank": 0,
+      "max_rank": 2
     },
     {
       "k": "15",
@@ -246,9 +246,9 @@
       "x": 227,
       "y": -294,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_Skill_STB_W_005.webp",
-      "title": null,
-      "displayed_rank": null,
-      "max_rank": null
+      "title": "New Skill: Pressure Blast",
+      "displayed_rank": 0,
+      "max_rank": 1
     },
     {
       "k": "16",
@@ -262,9 +262,9 @@
       "x": 411,
       "y": -386,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_SKILL_RS_OB_U_004.webp",
-      "title": null,
-      "displayed_rank": null,
-      "max_rank": null
+      "title": "Pressure Reflux",
+      "displayed_rank": 0,
+      "max_rank": 2
     },
     {
       "k": "17",
@@ -278,9 +278,9 @@
       "x": 439,
       "y": -630,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_Skill_STB_W_003.webp",
-      "title": null,
-      "displayed_rank": null,
-      "max_rank": null
+      "title": "Pressure Resonance",
+      "displayed_rank": 0,
+      "max_rank": 2
     },
     {
       "k": "18",
@@ -294,9 +294,9 @@
       "x": 583,
       "y": -534,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_N_SkillCooldownDurationDecreaseRatio_pe4.webp",
-      "title": null,
-      "displayed_rank": null,
-      "max_rank": null
+      "title": "Vacuum Cycle",
+      "displayed_rank": 0,
+      "max_rank": 2
     },
     {
       "k": "19",
@@ -310,9 +310,9 @@
       "x": 255,
       "y": -554,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_Skill_STB_W_005.webp",
-      "title": null,
-      "displayed_rank": null,
-      "max_rank": null
+      "title": "Enhance Skill: Pressure Blast II",
+      "displayed_rank": 0,
+      "max_rank": 1
     },
     {
       "k": "20",
@@ -326,9 +326,9 @@
       "x": 119,
       "y": -746,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_N_StunHitRatio_pe4.webp",
-      "title": null,
-      "displayed_rank": null,
-      "max_rank": null
+      "title": "High-Pressure Airflow",
+      "displayed_rank": 0,
+      "max_rank": 2
     },
     {
       "k": "21",
@@ -342,9 +342,9 @@
       "x": 291,
       "y": -822,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_N_OffensivePower.webp",
-      "title": null,
-      "displayed_rank": null,
-      "max_rank": null
+      "title": "Blast Momentum",
+      "displayed_rank": 0,
+      "max_rank": 2
     },
     {
       "k": "22",
@@ -358,9 +358,9 @@
       "x": 227,
       "y": 222,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_Skill_STB_L_006.webp",
-      "title": null,
-      "displayed_rank": null,
-      "max_rank": null
+      "title": "Enhance Skill: Blade Storm II",
+      "displayed_rank": 0,
+      "max_rank": 1
     },
     {
       "k": "23",
@@ -374,9 +374,9 @@
       "x": 399,
       "y": 366,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_N_AdditionalWindDamageAmount.webp",
-      "title": null,
-      "displayed_rank": null,
-      "max_rank": null
+      "title": "Wind Pressure Chain",
+      "displayed_rank": 0,
+      "max_rank": 2
     },
     {
       "k": "24",
@@ -390,9 +390,9 @@
       "x": 459,
       "y": 578,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_Skill_STB_W_003.webp",
-      "title": null,
-      "displayed_rank": null,
-      "max_rank": null
+      "title": "Condensed Razor Wind",
+      "displayed_rank": 0,
+      "max_rank": 2
     },
     {
       "k": "25",
@@ -406,9 +406,9 @@
       "x": 583,
       "y": 474,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_Skill_STB_W_007.webp",
-      "title": null,
-      "displayed_rank": null,
-      "max_rank": null
+      "title": "Razor Wind Erosion",
+      "displayed_rank": 0,
+      "max_rank": 2
     },
     {
       "k": "26",
@@ -422,9 +422,9 @@
       "x": 259,
       "y": 466,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_SKILL_STB_U_023.webp",
-      "title": null,
-      "displayed_rank": null,
-      "max_rank": null
+      "title": "Enhance Skill: Blade Lightning",
+      "displayed_rank": 0,
+      "max_rank": 1
     },
     {
       "k": "27",
@@ -438,9 +438,9 @@
       "x": 155,
       "y": 662,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_SKILL_SS_SS_U_003.webp",
-      "title": null,
-      "displayed_rank": null,
-      "max_rank": null
+      "title": "Intensified Electrocution",
+      "displayed_rank": 0,
+      "max_rank": 2
     },
     {
       "k": "28",
@@ -454,9 +454,9 @@
       "x": 331,
       "y": 702,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_N_SkillCooldownDurationDecreaseRatio_pe4.webp",
-      "title": null,
-      "displayed_rank": null,
-      "max_rank": null
+      "title": "Thunderstrike Cycle",
+      "displayed_rank": 0,
+      "max_rank": 2
     },
     {
       "k": "29",
@@ -471,9 +471,9 @@
       "x": 716,
       "y": -20,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_N_MaxManaPoints.webp",
-      "title": null,
-      "displayed_rank": null,
-      "max_rank": null
+      "title": "Mana Regeneration",
+      "displayed_rank": 1,
+      "max_rank": 5
     },
     {
       "k": "30",
@@ -487,9 +487,9 @@
       "x": 811,
       "y": -498,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_Skill_STB_U_002.webp",
-      "title": null,
-      "displayed_rank": null,
-      "max_rank": null
+      "title": "New Skill: Galvanic Field",
+      "displayed_rank": 0,
+      "max_rank": 1
     },
     {
       "k": "31",
@@ -503,9 +503,9 @@
       "x": 727,
       "y": -694,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_Skill_STB_L_003.webp",
-      "title": null,
-      "displayed_rank": null,
-      "max_rank": null
+      "title": "Galvanic Guard",
+      "displayed_rank": 0,
+      "max_rank": 2
     },
     {
       "k": "32",
@@ -519,9 +519,9 @@
       "x": 579,
       "y": -818,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_SKILL_MB_SS_Q_002.webp",
-      "title": null,
-      "displayed_rank": null,
-      "max_rank": null
+      "title": "Force Field Amplification",
+      "displayed_rank": 0,
+      "max_rank": 2
     },
     {
       "k": "33",
@@ -535,9 +535,9 @@
       "x": 703,
       "y": -910,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_SKILL_EN_SH_U_003.webp",
-      "title": null,
-      "displayed_rank": null,
-      "max_rank": null
+      "title": "Galvanic Counter",
+      "displayed_rank": 0,
+      "max_rank": 2
     },
     {
       "k": "34",
@@ -551,9 +551,9 @@
       "x": 891,
       "y": -706,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_Skill_STB_U_002.webp",
-      "title": null,
-      "displayed_rank": null,
-      "max_rank": null
+      "title": "Enhance Skill: Galvanic Field II",
+      "displayed_rank": 0,
+      "max_rank": 1
     },
     {
       "k": "35",
@@ -567,9 +567,9 @@
       "x": 891,
       "y": -934,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_N_StunResistRatio_pe4.webp",
-      "title": null,
-      "displayed_rank": null,
-      "max_rank": null
+      "title": "Galvanic Shock",
+      "displayed_rank": 0,
+      "max_rank": 2
     },
     {
       "k": "36",
@@ -583,9 +583,9 @@
       "x": 1067,
       "y": -894,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_SKILL_EN_AQ_U_003.webp",
-      "title": null,
-      "displayed_rank": null,
-      "max_rank": null
+      "title": "Field Erosion",
+      "displayed_rank": 0,
+      "max_rank": 2
     },
     {
       "k": "37",
@@ -599,9 +599,9 @@
       "x": 807,
       "y": 442,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_SKILL_STB_U_017.webp",
-      "title": null,
-      "displayed_rank": null,
-      "max_rank": null
+      "title": "New Skill: Twister",
+      "displayed_rank": 0,
+      "max_rank": 1
     },
     {
       "k": "38",
@@ -615,9 +615,9 @@
       "x": 739,
       "y": 622,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_N_DefensivePower.webp",
-      "title": null,
-      "displayed_rank": null,
-      "max_rank": null
+      "title": "Twister Guard",
+      "displayed_rank": 0,
+      "max_rank": 2
     },
     {
       "k": "39",
@@ -631,9 +631,9 @@
       "x": 571,
       "y": 758,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_N_AdditionalWindDamageAmount.webp",
-      "title": null,
-      "displayed_rank": null,
-      "max_rank": null
+      "title": "Wind Rift",
+      "displayed_rank": 0,
+      "max_rank": 2
     },
     {
       "k": "40",
@@ -647,9 +647,9 @@
       "x": 715,
       "y": 874,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_SKILL_MB_ALL_UT_006.webp",
-      "title": null,
-      "displayed_rank": null,
-      "max_rank": null
+      "title": "Echo of the Wind",
+      "displayed_rank": 0,
+      "max_rank": 2
     },
     {
       "k": "41",
@@ -663,9 +663,9 @@
       "x": 923,
       "y": 662,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_SKILL_STB_U_017.webp",
-      "title": null,
-      "displayed_rank": null,
-      "max_rank": null
+      "title": "Enhance Skill: Twister II",
+      "displayed_rank": 0,
+      "max_rank": 1
     },
     {
       "k": "42",
@@ -679,9 +679,9 @@
       "x": 931,
       "y": 894,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_SKILL_ALL_ALL_UT_004.webp",
-      "title": null,
-      "displayed_rank": null,
-      "max_rank": null
+      "title": "Typhoon Omen",
+      "displayed_rank": 0,
+      "max_rank": 2
     },
     {
       "k": "43",
@@ -695,9 +695,9 @@
       "x": 1107,
       "y": 742,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_N_Dodge.webp",
-      "title": null,
-      "displayed_rank": null,
-      "max_rank": null
+      "title": "Headwind",
+      "displayed_rank": 0,
+      "max_rank": 2
     },
     {
       "k": "44",
@@ -712,9 +712,9 @@
       "x": 1159,
       "y": -18,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_SKILL_RS_OB_M_TT01.webp",
-      "title": null,
-      "displayed_rank": null,
-      "max_rank": null
+      "title": "Airflow Acceleration",
+      "displayed_rank": 1,
+      "max_rank": 5
     },
     {
       "k": "45",
@@ -728,9 +728,9 @@
       "x": 1167,
       "y": -350,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_Skill_STB_L_010.webp",
-      "title": null,
-      "displayed_rank": null,
-      "max_rank": null
+      "title": "New Skill: Spell Awakening",
+      "displayed_rank": 0,
+      "max_rank": 1
     },
     {
       "k": "46",
@@ -744,9 +744,9 @@
       "x": 1279,
       "y": -546,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_SKILL_RS_EL_Q_008.webp",
-      "title": null,
-      "displayed_rank": null,
-      "max_rank": null
+      "title": "Mental Fortitude",
+      "displayed_rank": 0,
+      "max_rank": 2
     },
     {
       "k": "47",
@@ -760,9 +760,9 @@
       "x": 1303,
       "y": -778,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_SKILL_RS_CH_Q_007.webp",
-      "title": null,
-      "displayed_rank": null,
-      "max_rank": null
+      "title": "Storm Guard",
+      "displayed_rank": 0,
+      "max_rank": 2
     },
     {
       "k": "48",
@@ -776,9 +776,9 @@
       "x": 1463,
       "y": -690,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_Skill_STB_L_011.webp",
-      "title": null,
-      "displayed_rank": null,
-      "max_rank": null
+      "title": "Offensive Awakening",
+      "displayed_rank": 0,
+      "max_rank": 2
     },
     {
       "k": "49",
@@ -792,9 +792,9 @@
       "x": 1123,
       "y": -610,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_N_AdditionalWaterDamageAmount.webp",
-      "title": null,
-      "displayed_rank": null,
-      "max_rank": null
+      "title": "Awakening Cycle",
+      "displayed_rank": 0,
+      "max_rank": 2
     },
     {
       "k": "50",
@@ -809,9 +809,9 @@
       "x": 1447,
       "y": -22,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_SKILL_STB_U_009.webp",
-      "title": null,
-      "displayed_rank": null,
-      "max_rank": null
+      "title": "New Skill: Thundercloud",
+      "displayed_rank": 1,
+      "max_rank": 1
     },
     {
       "k": "51",
@@ -825,9 +825,9 @@
       "x": 1619,
       "y": -22,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_N_AdditionalDamageAmount.webp",
-      "title": null,
-      "displayed_rank": null,
-      "max_rank": null
+      "title": "Brewing Tempest",
+      "displayed_rank": 0,
+      "max_rank": 2
     },
     {
       "k": "52",
@@ -841,9 +841,9 @@
       "x": 1819,
       "y": -102,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_SKILL_RS_OB_U_004.webp",
-      "title": null,
-      "displayed_rank": null,
-      "max_rank": null
+      "title": "Thundercloud Reflux",
+      "displayed_rank": 0,
+      "max_rank": 2
     },
     {
       "k": "53",
@@ -857,9 +857,9 @@
       "x": 1823,
       "y": 62,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_SKILL_ALL_ALL_UT_002.webp",
-      "title": null,
-      "displayed_rank": null,
-      "max_rank": null
+      "title": "Thundercloud Fracture",
+      "displayed_rank": 0,
+      "max_rank": 2
     },
     {
       "k": "54",
@@ -873,9 +873,9 @@
       "x": 1647,
       "y": 126,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_N_SkillCooldownDurationDecreaseRatio_pe4.webp",
-      "title": null,
-      "displayed_rank": null,
-      "max_rank": null
+      "title": "Thunderbolt Momentum",
+      "displayed_rank": 0,
+      "max_rank": 2
     },
     {
       "k": "55",
@@ -889,9 +889,9 @@
       "x": 1171,
       "y": 278,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_Skill_STB_L_001.webp",
-      "title": null,
-      "displayed_rank": null,
-      "max_rank": null
+      "title": "New Skill: Mana Discharge",
+      "displayed_rank": 0,
+      "max_rank": 1
     },
     {
       "k": "56",
@@ -905,9 +905,9 @@
       "x": 1287,
       "y": 418,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_N_SkillCooldownDurationDecreaseRatio_pe4.webp",
-      "title": null,
-      "displayed_rank": null,
-      "max_rank": null
+      "title": "Sustained Mana",
+      "displayed_rank": 0,
+      "max_rank": 2
     },
     {
       "k": "57",
@@ -921,9 +921,9 @@
       "x": 1339,
       "y": 606,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_N_DebuffHitRatio_pe4.webp",
-      "title": null,
-      "displayed_rank": null,
-      "max_rank": null
+      "title": "Withering Mana",
+      "displayed_rank": 0,
+      "max_rank": 2
     },
     {
       "k": "58",
@@ -937,9 +937,9 @@
       "x": 1483,
       "y": 478,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_SKILL_RS_OB_U_004.webp",
-      "title": null,
-      "displayed_rank": null,
-      "max_rank": null
+      "title": "Rebound Current",
+      "displayed_rank": 0,
+      "max_rank": 2
     },
     {
       "k": "59",
@@ -953,9 +953,9 @@
       "x": 1159,
       "y": 506,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_N_OffensivePower.webp",
-      "title": null,
-      "displayed_rank": null,
-      "max_rank": null
+      "title": "Mana Crush",
+      "displayed_rank": 0,
+      "max_rank": 2
     },
     {
       "k": "60",
@@ -970,9 +970,9 @@
       "x": 1867,
       "y": -562,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_N_CriticalDamageIncreaseRatio_pe4.webp",
-      "title": null,
-      "displayed_rank": null,
-      "max_rank": null
+      "title": "Storm Strike",
+      "displayed_rank": 1,
+      "max_rank": 5
     },
     {
       "k": "61",
@@ -986,9 +986,9 @@
       "x": 1719,
       "y": -658,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_Skill_STB_L_005.webp",
-      "title": null,
-      "displayed_rank": null,
-      "max_rank": null
+      "title": "Static Convergence",
+      "displayed_rank": 0,
+      "max_rank": 2
     },
     {
       "k": "62",
@@ -1002,9 +1002,9 @@
       "x": 2023,
       "y": -466,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_N_CriticalDamageIncreaseRatio_pe4.webp",
-      "title": null,
-      "displayed_rank": null,
-      "max_rank": null
+      "title": "Electrifying Momentum",
+      "displayed_rank": 0,
+      "max_rank": 2
     },
     {
       "k": "63",
@@ -1019,9 +1019,9 @@
       "x": 1863,
       "y": -794,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_Skill_STB_L_002.webp",
-      "title": null,
-      "displayed_rank": null,
-      "max_rank": null
+      "title": "New Skill: Lightning Volley",
+      "displayed_rank": 1,
+      "max_rank": 1
     },
     {
       "k": "64",
@@ -1036,9 +1036,9 @@
       "x": 1827,
       "y": -966,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_N_DownHitRatio_pe4.webp",
-      "title": null,
-      "displayed_rank": null,
-      "max_rank": null
+      "title": "Volley Shock",
+      "displayed_rank": 1,
+      "max_rank": 2
     },
     {
       "k": "65",
@@ -1052,9 +1052,9 @@
       "x": 1731,
       "y": -1098,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_N_UniversalDebuffResistAmount.webp",
-      "title": null,
-      "displayed_rank": null,
-      "max_rank": null
+      "title": "Thunderstrike Ward",
+      "displayed_rank": 0,
+      "max_rank": 2
     },
     {
       "k": "66",
@@ -1069,9 +1069,9 @@
       "x": 1883,
       "y": -1138,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_SKILL_RS_CH_Q_010.webp",
-      "title": null,
-      "displayed_rank": null,
-      "max_rank": null
+      "title": "Overload Amplification",
+      "displayed_rank": 1,
+      "max_rank": 2
     },
     {
       "k": "67",
@@ -1085,9 +1085,9 @@
       "x": 1987,
       "y": -994,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_Skill_STB_L_005.webp",
-      "title": null,
-      "displayed_rank": null,
-      "max_rank": null
+      "title": "Static Cycle",
+      "displayed_rank": 0,
+      "max_rank": 2
     },
     {
       "k": "68",
@@ -1102,9 +1102,9 @@
       "x": 2067,
       "y": -706,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_Skill_STB_L_007.webp",
-      "title": null,
-      "displayed_rank": null,
-      "max_rank": null
+      "title": "Enhance Skill: Lightning Javelin",
+      "displayed_rank": 1,
+      "max_rank": 1
     },
     {
       "k": "69",
@@ -1119,9 +1119,9 @@
       "x": 2167,
       "y": -890,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_Skill_STB_L_005.webp",
-      "title": null,
-      "displayed_rank": null,
-      "max_rank": null
+      "title": "Static Infusion",
+      "displayed_rank": 1,
+      "max_rank": 2
     },
     {
       "k": "70",
@@ -1136,9 +1136,9 @@
       "x": 2151,
       "y": -1090,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_N_CriticalDamageIncreaseRatio_pe4.webp",
-      "title": null,
-      "displayed_rank": null,
-      "max_rank": null
+      "title": "Lethal Electrocution",
+      "displayed_rank": 2,
+      "max_rank": 2
     },
     {
       "k": "71",
@@ -1152,9 +1152,9 @@
       "x": 2303,
       "y": -1018,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_N_DebuffHitRatio_pe4.webp",
-      "title": null,
-      "displayed_rank": null,
-      "max_rank": null
+      "title": "Withering Thunderstrike",
+      "displayed_rank": 0,
+      "max_rank": 2
     },
     {
       "k": "72",
@@ -1169,9 +1169,9 @@
       "x": 2291,
       "y": -778,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_SKILL_IA_LB_Q_010.webp",
-      "title": null,
-      "displayed_rank": null,
-      "max_rank": null
+      "title": "Enhanced Electric",
+      "displayed_rank": 2,
+      "max_rank": 2
     },
     {
       "k": "73",
@@ -1186,9 +1186,9 @@
       "x": 1863,
       "y": 498,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_N_SkillCooldownDurationDecreaseRatio_pe4.webp",
-      "title": null,
-      "displayed_rank": null,
-      "max_rank": null
+      "title": "Swift Flow",
+      "displayed_rank": 5,
+      "max_rank": 5
     },
     {
       "k": "74",
@@ -1202,9 +1202,9 @@
       "x": 1711,
       "y": 594,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_Skill_STB_L_013.webp",
-      "title": null,
-      "displayed_rank": null,
-      "max_rank": null
+      "title": "Might of the Typhoon",
+      "displayed_rank": 0,
+      "max_rank": 2
     },
     {
       "k": "75",
@@ -1218,9 +1218,9 @@
       "x": 2000,
       "y": 388,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_Skill_STB_W_014.webp",
-      "title": null,
-      "displayed_rank": null,
-      "max_rank": null
+      "title": "Might of the Vacuum",
+      "displayed_rank": 0,
+      "max_rank": 2
     },
     {
       "k": "76",
@@ -1234,9 +1234,9 @@
       "x": 1859,
       "y": 714,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_Skill_STB_W_013.webp",
-      "title": null,
-      "displayed_rank": null,
-      "max_rank": null
+      "title": "Enhance Skill: Raging Storm II",
+      "displayed_rank": 0,
+      "max_rank": 1
     },
     {
       "k": "77",
@@ -1250,9 +1250,9 @@
       "x": 1839,
       "y": 910,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_Skill_STB_W_002.webp",
-      "title": null,
-      "displayed_rank": null,
-      "max_rank": null
+      "title": "Typhoon Erosion",
+      "displayed_rank": 0,
+      "max_rank": 2
     },
     {
       "k": "78",
@@ -1266,9 +1266,9 @@
       "x": 1743,
       "y": 1054,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_Skill_STB_L_004.webp",
-      "title": null,
-      "displayed_rank": null,
-      "max_rank": null
+      "title": "Storm Crossing",
+      "displayed_rank": 0,
+      "max_rank": 2
     },
     {
       "k": "79",
@@ -1282,9 +1282,9 @@
       "x": 1907,
       "y": 1074,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_Skill_STB_W_006.webp",
-      "title": null,
-      "displayed_rank": null,
-      "max_rank": null
+      "title": "Typhoon Cycle",
+      "displayed_rank": 0,
+      "max_rank": 2
     },
     {
       "k": "80",
@@ -1298,9 +1298,9 @@
       "x": 2007,
       "y": 862,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_Skill_STB_W_015.webp",
-      "title": null,
-      "displayed_rank": null,
-      "max_rank": null
+      "title": "Storm Bond",
+      "displayed_rank": 0,
+      "max_rank": 2
     },
     {
       "k": "81",
@@ -1314,9 +1314,9 @@
       "x": 2147,
       "y": 622,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_Skill_STB_U_004.webp",
-      "title": null,
-      "displayed_rank": null,
-      "max_rank": null
+      "title": "Enhance Skill: Sonic Javelin II",
+      "displayed_rank": 0,
+      "max_rank": 1
     },
     {
       "k": "82",
@@ -1330,9 +1330,9 @@
       "x": 2187,
       "y": 806,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_N_ManaPointsRegenerationInCombatUnit.webp",
-      "title": null,
-      "displayed_rank": null,
-      "max_rank": null
+      "title": "Resonance Reflux",
+      "displayed_rank": 0,
+      "max_rank": 2
     },
     {
       "k": "83",
@@ -1346,9 +1346,9 @@
       "x": 2151,
       "y": 1006,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_SKILL_SS_SS_Q_002.webp",
-      "title": null,
-      "displayed_rank": null,
-      "max_rank": null
+      "title": "Typhoon's Aftermath",
+      "displayed_rank": 0,
+      "max_rank": 2
     },
     {
       "k": "84",
@@ -1362,9 +1362,9 @@
       "x": 2307,
       "y": 934,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_N_OffensivePower.webp",
-      "title": null,
-      "displayed_rank": null,
-      "max_rank": null
+      "title": "Resonant Momentum",
+      "displayed_rank": 0,
+      "max_rank": 2
     },
     {
       "k": "85",
@@ -1378,9 +1378,9 @@
       "x": 2335,
       "y": 718,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_N_SkillCooldownDurationDecreaseRatio_pe4.webp",
-      "title": null,
-      "displayed_rank": null,
-      "max_rank": null
+      "title": "Pressure Cycle",
+      "displayed_rank": 0,
+      "max_rank": 2
     },
     {
       "k": "86",
@@ -1395,9 +1395,9 @@
       "x": 2215,
       "y": 0,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_SKILL_RS_EL_Q_003.webp",
-      "title": null,
-      "displayed_rank": null,
-      "max_rank": null
+      "title": "Airflow Attunement",
+      "displayed_rank": 1,
+      "max_rank": 5
     },
     {
       "k": "87",
@@ -1411,9 +1411,9 @@
       "x": 2375,
       "y": -146,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_Skill_STB_W_008.webp",
-      "title": null,
-      "displayed_rank": null,
-      "max_rank": null
+      "title": "Storm Suppression",
+      "displayed_rank": 0,
+      "max_rank": 2
     },
     {
       "k": "88",
@@ -1427,9 +1427,9 @@
       "x": 2375,
       "y": 0,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_Skill_STB_W_011.webp",
-      "title": null,
-      "displayed_rank": null,
-      "max_rank": null
+      "title": "Tailwind Steps",
+      "displayed_rank": 0,
+      "max_rank": 2
     },
     {
       "k": "89",
@@ -1443,9 +1443,9 @@
       "x": 2371,
       "y": 148,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_Skill_STB_L_015.webp",
-      "title": null,
-      "displayed_rank": null,
-      "max_rank": null
+      "title": "Electric Wave",
+      "displayed_rank": 0,
+      "max_rank": 2
     },
     {
       "k": "90",
@@ -1459,9 +1459,9 @@
       "x": 2571,
       "y": 0,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_Skill_STB_W_016.webp",
-      "title": null,
-      "displayed_rank": null,
-      "max_rank": null
+      "title": "Aeroenergy Overdrive",
+      "displayed_rank": 0,
+      "max_rank": 1
     },
     {
       "k": "91",
@@ -1475,9 +1475,9 @@
       "x": 2615,
       "y": -282,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_Skill_STB_N_001.webp",
-      "title": null,
-      "displayed_rank": null,
-      "max_rank": null
+      "title": "Typhoon Link",
+      "displayed_rank": 0,
+      "max_rank": 1
     },
     {
       "k": "92",
@@ -1491,9 +1491,9 @@
       "x": 2739,
       "y": -168,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_N_SkillCooldownDurationDecreaseRatio_pe4.webp",
-      "title": null,
-      "displayed_rank": null,
-      "max_rank": null
+      "title": "Resonance Link",
+      "displayed_rank": 0,
+      "max_rank": 1
     },
     {
       "k": "93",
@@ -1507,9 +1507,9 @@
       "x": 2772,
       "y": 0,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_N_UniversalDebuffResistAmount.webp",
-      "title": null,
-      "displayed_rank": null,
-      "max_rank": null
+      "title": "Might of Persistence",
+      "displayed_rank": 0,
+      "max_rank": 1
     },
     {
       "k": "94",
@@ -1523,9 +1523,9 @@
       "x": 2731,
       "y": 160,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_Skill_STB_L_014.webp",
-      "title": null,
-      "displayed_rank": null,
-      "max_rank": null
+      "title": "Lightning Frenzy",
+      "displayed_rank": 0,
+      "max_rank": 1
     },
     {
       "k": "95",
@@ -1539,9 +1539,9 @@
       "x": 2611,
       "y": 318,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_Skill_STB_L_017.webp",
-      "title": null,
-      "displayed_rank": null,
-      "max_rank": null
+      "title": "Overload Mastery",
+      "displayed_rank": 0,
+      "max_rank": 1
     },
     {
       "k": "p1",
@@ -1556,9 +1556,9 @@
       "x": -909,
       "y": -10,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_N_BlockRatio_pe4.webp",
-      "title": null,
-      "displayed_rank": null,
-      "max_rank": null
+      "title": "Flawless Defense",
+      "displayed_rank": 1,
+      "max_rank": 1
     },
     {
       "k": "p2",
@@ -1572,9 +1572,9 @@
       "x": -1293,
       "y": -114,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_N_AdditionalMagicOffensivePower.webp",
-      "title": null,
-      "displayed_rank": null,
-      "max_rank": null
+      "title": "Champion's Resolve",
+      "displayed_rank": 0,
+      "max_rank": 2
     },
     {
       "k": "p3",
@@ -1588,9 +1588,9 @@
       "x": -1289,
       "y": 94,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_SKILL_ALL_ALL_UT_001.webp",
-      "title": null,
-      "displayed_rank": null,
-      "max_rank": null
+      "title": "Champion's Bulwark",
+      "displayed_rank": 0,
+      "max_rank": 2
     },
     {
       "k": "p4",
@@ -1604,9 +1604,9 @@
       "x": -1121,
       "y": -258,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_SKILL_Utility_Assault.webp",
-      "title": null,
-      "displayed_rank": null,
-      "max_rank": null
+      "title": "New Skill: Ambush",
+      "displayed_rank": 0,
+      "max_rank": 1
     },
     {
       "k": "p5",
@@ -1620,9 +1620,9 @@
       "x": -1257,
       "y": -410,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_N_AdditionalMagicOffensivePower.webp",
-      "title": null,
-      "displayed_rank": null,
-      "max_rank": null
+      "title": "Swift Strike",
+      "displayed_rank": 0,
+      "max_rank": 2
     },
     {
       "k": "p6",
@@ -1636,9 +1636,9 @@
       "x": -1321,
       "y": -606,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_N_MeleeHit.webp",
-      "title": null,
-      "displayed_rank": null,
-      "max_rank": null
+      "title": "Overwhelming Ambush",
+      "displayed_rank": 0,
+      "max_rank": 2
     },
     {
       "k": "p7",
@@ -1652,9 +1652,9 @@
       "x": -1461,
       "y": -490,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_N_Hit.webp",
-      "title": null,
-      "displayed_rank": null,
-      "max_rank": null
+      "title": "Rapid Interrupt",
+      "displayed_rank": 0,
+      "max_rank": 2
     },
     {
       "k": "p8",
@@ -1668,9 +1668,9 @@
       "x": -1109,
       "y": 194,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_SKILL_Utility_Recovery.webp",
-      "title": null,
-      "displayed_rank": null,
-      "max_rank": null
+      "title": "New Skill: Recovery",
+      "displayed_rank": 0,
+      "max_rank": 1
     },
     {
       "k": "p9",
@@ -1684,9 +1684,9 @@
       "x": -1237,
       "y": 366,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_SKILL_RS_CH_Q_007.webp",
-      "title": null,
-      "displayed_rank": null,
-      "max_rank": null
+      "title": "Vitality Cycle",
+      "displayed_rank": 0,
+      "max_rank": 2
     },
     {
       "k": "p10",
@@ -1700,9 +1700,9 @@
       "x": -1453,
       "y": 446,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_SKILL_RS_CH_U_002.webp",
-      "title": null,
-      "displayed_rank": null,
-      "max_rank": null
+      "title": "Healing Warmth",
+      "displayed_rank": 0,
+      "max_rank": 2
     },
     {
       "k": "p11",
@@ -1716,9 +1716,9 @@
       "x": -1297,
       "y": 554,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_N_MaxHealthPoints.webp",
-      "title": null,
-      "displayed_rank": null,
-      "max_rank": null
+      "title": "Deep Regeneration",
+      "displayed_rank": 0,
+      "max_rank": 2
     },
     {
       "k": "p12",
@@ -1733,9 +1733,9 @@
       "x": -1501,
       "y": -8,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_Skill_STB_W_002.webp",
-      "title": null,
-      "displayed_rank": null,
-      "max_rank": null
+      "title": "Flow of Battle",
+      "displayed_rank": 1,
+      "max_rank": 5
     },
     {
       "k": "p13",
@@ -1749,9 +1749,9 @@
       "x": -1709,
       "y": -486,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_SKILL_Utility_Wound.webp",
-      "title": null,
-      "displayed_rank": null,
-      "max_rank": null
+      "title": "New Skill: Wound",
+      "displayed_rank": 0,
+      "max_rank": 1
     },
     {
       "k": "p14",
@@ -1765,9 +1765,9 @@
       "x": -1861,
       "y": -642,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_SKILL_ALL_ALL_UT_002.webp",
-      "title": null,
-      "displayed_rank": null,
-      "max_rank": null
+      "title": "Wounding Brand",
+      "displayed_rank": 0,
+      "max_rank": 2
     },
     {
       "k": "p15",
@@ -1781,9 +1781,9 @@
       "x": -1881,
       "y": -846,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_N_WeaponMaxDamage.webp",
-      "title": null,
-      "displayed_rank": null,
-      "max_rank": null
+      "title": "Endless Agony",
+      "displayed_rank": 0,
+      "max_rank": 2
     },
     {
       "k": "p16",
@@ -1797,9 +1797,9 @@
       "x": -2029,
       "y": -758,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_Skill_STB_L_014.webp",
-      "title": null,
-      "displayed_rank": null,
-      "max_rank": null
+      "title": "Festering Wound",
+      "displayed_rank": 0,
+      "max_rank": 2
     },
     {
       "k": "p17",
@@ -1814,9 +1814,9 @@
       "x": -1837,
       "y": -6,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_SKILL_Utility_Fortitude.webp",
-      "title": null,
-      "displayed_rank": null,
-      "max_rank": null
+      "title": "New Skill: Fortitude",
+      "displayed_rank": 1,
+      "max_rank": 1
     },
     {
       "k": "p18",
@@ -1831,9 +1831,9 @@
       "x": -2009,
       "y": -6,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_Skill_STB_U_002.webp",
-      "title": null,
-      "displayed_rank": null,
-      "max_rank": null
+      "title": "Steadfast Bulwark",
+      "displayed_rank": 1,
+      "max_rank": 2
     },
     {
       "k": "p19",
@@ -1847,9 +1847,9 @@
       "x": -2165,
       "y": -86,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_N_KnockbackHitRatio_pe4.webp",
-      "title": null,
-      "displayed_rank": null,
-      "max_rank": null
+      "title": "Guardian's Stride",
+      "displayed_rank": 0,
+      "max_rank": 2
     },
     {
       "k": "p20",
@@ -1865,9 +1865,9 @@
       "x": -2165,
       "y": 78,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_SKILL_ALL_ALL_UT_003.webp",
-      "title": null,
-      "displayed_rank": null,
-      "max_rank": null
+      "title": "Echo of Fortitude",
+      "displayed_rank": 1,
+      "max_rank": 2
     },
     {
       "k": "p21",
@@ -1882,9 +1882,9 @@
       "x": -1709,
       "y": 434,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_SKILL_Utility_Morale.webp",
-      "title": null,
-      "displayed_rank": null,
-      "max_rank": null
+      "title": "New Skill: Inspire",
+      "displayed_rank": 1,
+      "max_rank": 1
     },
     {
       "k": "p22",
@@ -1899,9 +1899,9 @@
       "x": -1829,
       "y": 590,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_Skill_STB_L_011.webp",
-      "title": null,
-      "displayed_rank": null,
-      "max_rank": null
+      "title": "Rekindled Spirit",
+      "displayed_rank": 2,
+      "max_rank": 2
     },
     {
       "k": "p23",
@@ -1915,9 +1915,9 @@
       "x": -1985,
       "y": 714,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_N_KnockbackHitRatio_pe4.webp",
-      "title": null,
-      "displayed_rank": null,
-      "max_rank": null
+      "title": "Inspired Advance",
+      "displayed_rank": 0,
+      "max_rank": 2
     },
     {
       "k": "p24",
@@ -1931,9 +1931,9 @@
       "x": -1841,
       "y": 802,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_SKILL_ALL_ALL_UT_003.webp",
-      "title": null,
-      "displayed_rank": null,
-      "max_rank": null
+      "title": "Inspired Guard",
+      "displayed_rank": 0,
+      "max_rank": 2
     },
     {
       "k": "p25",
@@ -1947,9 +1947,9 @@
       "x": -2129,
       "y": -490,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_N_BlockRatio_pe4.webp",
-      "title": null,
-      "displayed_rank": null,
-      "max_rank": null
+      "title": "Unshakable Mind",
+      "displayed_rank": 0,
+      "max_rank": 5
     },
     {
       "k": "p26",
@@ -1963,9 +1963,9 @@
       "x": -2129,
       "y": -322,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_N_MaxHealthPoints.webp",
-      "title": null,
-      "displayed_rank": null,
-      "max_rank": null
+      "title": "Ward of Healing",
+      "displayed_rank": 0,
+      "max_rank": 2
     },
     {
       "k": "p27",
@@ -1979,9 +1979,9 @@
       "x": -2273,
       "y": -694,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_SKILL_Utility_Detect.webp",
-      "title": null,
-      "displayed_rank": null,
-      "max_rank": null
+      "title": "New Skill: Detect",
+      "displayed_rank": 0,
+      "max_rank": 1
     },
     {
       "k": "p28",
@@ -1995,9 +1995,9 @@
       "x": -2385,
       "y": -854,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_Skill_STB_W_013.webp",
-      "title": null,
-      "displayed_rank": null,
-      "max_rank": null
+      "title": "Widened Sight",
+      "displayed_rank": 0,
+      "max_rank": 2
     },
     {
       "k": "p29",
@@ -2011,9 +2011,9 @@
       "x": -2401,
       "y": -1022,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_Skill_STB_W_002.webp",
-      "title": null,
-      "displayed_rank": null,
-      "max_rank": null
+      "title": "Ceaseless Vigilance",
+      "displayed_rank": 0,
+      "max_rank": 2
     },
     {
       "k": "p30",
@@ -2027,9 +2027,9 @@
       "x": -2537,
       "y": -926,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_N_LeechHitRatio_pe4.webp",
-      "title": null,
-      "displayed_rank": null,
-      "max_rank": null
+      "title": "Instant Bind",
+      "displayed_rank": 0,
+      "max_rank": 2
     },
     {
       "k": "p31",
@@ -2043,9 +2043,9 @@
       "x": -2401,
       "y": -502,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_SKILL_Utility_Distortion.webp",
-      "title": null,
-      "displayed_rank": null,
-      "max_rank": null
+      "title": "New Skill: Distortion",
+      "displayed_rank": 0,
+      "max_rank": 1
     },
     {
       "k": "p32",
@@ -2059,9 +2059,9 @@
       "x": -2589,
       "y": -514,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_N_UniversalDebuffResistAmount.webp",
-      "title": null,
-      "displayed_rank": null,
-      "max_rank": null
+      "title": "Mastery of Time",
+      "displayed_rank": 0,
+      "max_rank": 2
     },
     {
       "k": "p33",
@@ -2075,9 +2075,9 @@
       "x": -2705,
       "y": -666,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_SKILL_AR_CR_Q_003.webp",
-      "title": null,
-      "displayed_rank": null,
-      "max_rank": null
+      "title": "Spatial Rupture",
+      "displayed_rank": 0,
+      "max_rank": 2
     },
     {
       "k": "p34",
@@ -2091,9 +2091,9 @@
       "x": -2793,
       "y": -470,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_N_MaxHealthPoints.webp",
-      "title": null,
-      "displayed_rank": null,
-      "max_rank": null
+      "title": "Restorative Respite",
+      "displayed_rank": 0,
+      "max_rank": 2
     },
     {
       "k": "p35",
@@ -2107,9 +2107,9 @@
       "x": -2125,
       "y": 442,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_N_DefensivePower.webp",
-      "title": null,
-      "displayed_rank": null,
-      "max_rank": null
+      "title": "Tenacious Suppression",
+      "displayed_rank": 0,
+      "max_rank": 5
     },
     {
       "k": "p36",
@@ -2123,9 +2123,9 @@
       "x": -2129,
       "y": 268,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_N_WeaponMaxDamage.webp",
-      "title": null,
-      "displayed_rank": null,
-      "max_rank": null
+      "title": "Onward Momentum",
+      "displayed_rank": 0,
+      "max_rank": 2
     },
     {
       "k": "p37",
@@ -2139,9 +2139,9 @@
       "x": -2401,
       "y": 458,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_SKILL_Utility_Debilitate.webp",
-      "title": null,
-      "displayed_rank": null,
-      "max_rank": null
+      "title": "New Skill: Wither",
+      "displayed_rank": 0,
+      "max_rank": 1
     },
     {
       "k": "p38",
@@ -2155,9 +2155,9 @@
       "x": -2573,
       "y": 486,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_SKILL_EN_SH_U_004.webp",
-      "title": null,
-      "displayed_rank": null,
-      "max_rank": null
+      "title": "Leaden Steps",
+      "displayed_rank": 0,
+      "max_rank": 2
     },
     {
       "k": "p39",
@@ -2171,9 +2171,9 @@
       "x": -2809,
       "y": 462,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_SKILL_ALL_ALL_UT_002.webp",
-      "title": null,
-      "displayed_rank": null,
-      "max_rank": null
+      "title": "Shield Shatter",
+      "displayed_rank": 0,
+      "max_rank": 2
     },
     {
       "k": "p40",
@@ -2187,9 +2187,9 @@
       "x": -2689,
       "y": 622,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_SKILL_ALL_ALL_UT_004.webp",
-      "title": null,
-      "displayed_rank": null,
-      "max_rank": null
+      "title": "Stamina Drain",
+      "displayed_rank": 0,
+      "max_rank": 2
     },
     {
       "k": "p41",
@@ -2203,9 +2203,9 @@
       "x": -2285,
       "y": 650,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_SKILL_Utility_Will.webp",
-      "title": null,
-      "displayed_rank": null,
-      "max_rank": null
+      "title": "New Skill: Willpower",
+      "displayed_rank": 0,
+      "max_rank": 1
     },
     {
       "k": "p42",
@@ -2219,9 +2219,9 @@
       "x": -2401,
       "y": 806,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_Skill_STB_U_002.webp",
-      "title": null,
-      "displayed_rank": null,
-      "max_rank": null
+      "title": "Bulwark of Resolve",
+      "displayed_rank": 0,
+      "max_rank": 2
     },
     {
       "k": "p43",
@@ -2235,9 +2235,9 @@
       "x": -2565,
       "y": 906,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_Skill_STB_L_016.webp",
-      "title": null,
-      "displayed_rank": null,
-      "max_rank": null
+      "title": "Embers of Defiance",
+      "displayed_rank": 0,
+      "max_rank": 2
     },
     {
       "k": "p44",
@@ -2251,9 +2251,9 @@
       "x": -2425,
       "y": 990,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_N_AbsorbAdditionalMeleeOffensivePower.webp",
-      "title": null,
-      "displayed_rank": null,
-      "max_rank": null
+      "title": "Indomitable Counter",
+      "displayed_rank": 0,
+      "max_rank": 2
     },
     {
       "k": "p45",
@@ -2267,9 +2267,9 @@
       "x": -2621,
       "y": -2,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_N_AdditionalPeriodicDamageAmount.webp",
-      "title": null,
-      "displayed_rank": null,
-      "max_rank": null
+      "title": "Champion's Vitality",
+      "displayed_rank": 0,
+      "max_rank": 5
     },
     {
       "k": "p46",
@@ -2283,9 +2283,9 @@
       "x": -2777,
       "y": -170,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_N_DebuffHitRatio_pe4.webp",
-      "title": null,
-      "displayed_rank": null,
-      "max_rank": null
+      "title": "Endless Combo",
+      "displayed_rank": 0,
+      "max_rank": 1
     },
     {
       "k": "p47",
@@ -2299,9 +2299,9 @@
       "x": -2873,
       "y": 6,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_SKILL_ALL_ALL_UT_005.webp",
-      "title": null,
-      "displayed_rank": null,
-      "max_rank": null
+      "title": "Undying Spirit",
+      "displayed_rank": 0,
+      "max_rank": 1
     },
     {
       "k": "p48",
@@ -2315,9 +2315,9 @@
       "x": -2769,
       "y": 182,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_SKILL_MB_SS_Q_002.webp",
-      "title": null,
-      "displayed_rank": null,
-      "max_rank": null
+      "title": "Final Blessing",
+      "displayed_rank": 0,
+      "max_rank": 1
     }
   ],
   "edges": [
