@@ -1,0 +1,43 @@
+# Wind / Resonance Lv.25 — 24-point candidate
+
+**Status:** preliminary; requested budget 24, rank cost assumed 1. PvE Sigil only.
+
+## Allocation
+| ID | Talent | Rank | Cost |
+|---:|---|---:|---:|
+| 1 | Brimming Airflow | 1/1 | 1 |
+| 12 | Mana Expansion | 1/5 | 1 |
+| 29 | Mana Regeneration | 1/5 | 1 |
+| 44 | Airflow Acceleration | 1/5 | 1 |
+| 73 | Swift Flow | 2/5 | 2 |
+| 81 | Sonic Javelin II | 1/1 | 1 |
+| 82 | Resonance Reflux | 2/2 | 2 |
+| 83 | Typhoon’s Aftermath | 2/2 | 2 |
+| 84 | Resonant Momentum | 2/2 | 2 |
+| 85 | Pressure Cycle | 2/2 | 2 |
+| 86 | Airflow Attunement | 2/5 | 2 |
+| 90 | Aeroenergy Overdrive | 1/1 | 1 |
+| 91 | Typhoon Link | 1/1 | 1 |
+| 92 | Resonance Link | 1/1 | 1 |
+| 93 | Might of Persistence | 1/1 | 1 |
+| 50 | Thundercloud | 1/1 | 1 |
+| 51 | Brewing Tempest | 1/2 | 1 |
+| 54 | Thunderbolt Momentum | 1/2 | 1 |
+**Total: 24 assumed points.**
+
+## Route
+1→12→29→44→73→81→82→83/84/85; 60→86 is another visible incoming edge, and 73→86; 86→90→91/92/93. Thundercloud is reached by 44→50→51/54. Note 60 is a visible parent of 86; it is not included in this allocation, so whether 86 can be opened via 73 alone is an unresolved prerequisite question.
+
+## Panel
+**Active (6):** Sonic Javelin II, Pressure Blast II, Tornado Blast, Twister II, Spell Awakening, Thunderstroke.  
+**Utility (2):** exact named Utility roster not established by available source; unassigned pending in-game list.  
+**Passives:** talent ranks above.
+
+## Rotation
+Build Aeroenergy; trigger full-charge Brimming Airflow/Overdrive → Pressure Blast II for Aeroenergy and Resonance → Typhoon → Sonic Javelin II inside Typhoon’s 3s bonus window → detonate Resonance to trigger MP/ATK effects and possible cooldown reset → Vacuum within Typhoon Link window. Use Spell Awakening before the Wind/Lightning sequence; Tornado Blast on Orb-marked group when available.
+
+## Exclusions
+Lightning-specific Electrocution/Overload modifiers excluded; lower Pressure Blast branch (15–21) not invested because its prerequisite chain and cost are unknown and 24 points are concentrated on the level-25 Resonance package. Orb/Tornado talent ranks excluded; they are useful AoE but compete with Resonance capstone package.
+
+## Validation
+24 arithmetic points at assumed 1/rank. Main caveat: node 86 has visual parents 60 and 73; requirement mode is unavailable, so its availability without 60 is unresolved. All req/ban/gate and exact rank costs remain unverified. Confidence: medium synergy, low legality.
