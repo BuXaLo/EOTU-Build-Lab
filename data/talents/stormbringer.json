@@ -1,0 +1,3555 @@
+{
+  "class": "stormbringer",
+  "source_html": "saved planner HTML",
+  "confidence": "HTML-derived; visual/static fields only",
+  "node_count": 143,
+  "edge_count": 145,
+  "nodes": [
+    {
+      "k": "1",
+      "order": 0,
+      "classes": [
+        "tt-node",
+        "tt-start",
+        "tt-pve",
+        "is-maxed",
+        "is-on"
+      ],
+      "x": -249,
+      "y": -18,
+      "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_Skill_STB_W_004.webp",
+      "title": null,
+      "displayed_rank": null
+    },
+    {
+      "k": "2",
+      "order": 1,
+      "classes": [
+        "tt-node",
+        "tt-special",
+        "tt-pve",
+        "is-open"
+      ],
+      "x": -149,
+      "y": -218,
+      "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_Skill_STB_W_001.webp",
+      "title": null,
+      "displayed_rank": null
+    },
+    {
+      "k": "3",
+      "order": 2,
+      "classes": [
+        "tt-node",
+        "tt-small",
+        "tt-pve",
+        "is-blocked"
+      ],
+      "x": -85,
+      "y": -378,
+      "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_SKILL_IA_LA_U_003.webp",
+      "title": null,
+      "displayed_rank": null
+    },
+    {
+      "k": "4",
+      "order": 3,
+      "classes": [
+        "tt-node",
+        "tt-small",
+        "tt-pve",
+        "is-blocked"
+      ],
+      "x": -101,
+      "y": -542,
+      "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_Skill_STB_W_012.webp",
+      "title": null,
+      "displayed_rank": null
+    },
+    {
+      "k": "5",
+      "order": 4,
+      "classes": [
+        "tt-node",
+        "tt-small",
+        "tt-pve",
+        "is-blocked"
+      ],
+      "x": 59,
+      "y": -506,
+      "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_SKILL_RS_EL_Q_010.webp",
+      "title": null,
+      "displayed_rank": null
+    },
+    {
+      "k": "6",
+      "order": 5,
+      "classes": [
+        "tt-node",
+        "tt-small",
+        "tt-pve",
+        "is-blocked"
+      ],
+      "x": -237,
+      "y": -434,
+      "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_SKILL_IA_LA_Q_010.webp",
+      "title": null,
+      "displayed_rank": null
+    },
+    {
+      "k": "7",
+      "order": 6,
+      "classes": [
+        "tt-node",
+        "tt-special",
+        "tt-pve",
+        "is-maxed",
+        "is-on"
+      ],
+      "x": -133,
+      "y": 190,
+      "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_SKILL_RS_CH_U_001.webp",
+      "title": null,
+      "displayed_rank": null
+    },
+    {
+      "k": "8",
+      "order": 7,
+      "classes": [
+        "tt-node",
+        "tt-small",
+        "tt-pve",
+        "is-learned",
+        "is-on"
+      ],
+      "x": -69,
+      "y": 346,
+      "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_SKILL_RS_CH_U_001.webp",
+      "title": null,
+      "displayed_rank": null
+    },
+    {
+      "k": "9",
+      "order": 8,
+      "classes": [
+        "tt-node",
+        "tt-small",
+        "tt-pve",
+        "is-blocked"
+      ],
+      "x": -93,
+      "y": 538,
+      "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_Skill_STB_L_005.webp",
+      "title": null,
+      "displayed_rank": null
+    },
+    {
+      "k": "10",
+      "order": 9,
+      "classes": [
+        "tt-node",
+        "tt-small",
+        "tt-pve",
+        "is-learned",
+        "is-on"
+      ],
+      "x": 63,
+      "y": 458,
+      "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_SKILL_RS_CH_U_001.webp",
+      "title": null,
+      "displayed_rank": null
+    },
+    {
+      "k": "11",
+      "order": 10,
+      "classes": [
+        "tt-node",
+        "tt-small",
+        "tt-pve",
+        "is-open"
+      ],
+      "x": -213,
+      "y": 434,
+      "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_Skill_STB_L_012.webp",
+      "title": null,
+      "displayed_rank": null
+    },
+    {
+      "k": "12",
+      "order": 11,
+      "classes": [
+        "tt-node",
+        "tt-hub",
+        "tt-pve",
+        "is-learned",
+        "is-on"
+      ],
+      "x": 179,
+      "y": -22,
+      "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_N_ManaPointsRegenerationInCombatUnit.webp",
+      "title": null,
+      "displayed_rank": null
+    },
+    {
+      "k": "13",
+      "order": 12,
+      "classes": [
+        "tt-node",
+        "tt-small",
+        "tt-pve",
+        "is-open"
+      ],
+      "x": 419,
+      "y": -118,
+      "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_Skill_STB_N_003.webp",
+      "title": null,
+      "displayed_rank": null
+    },
+    {
+      "k": "14",
+      "order": 13,
+      "classes": [
+        "tt-node",
+        "tt-small",
+        "tt-pve",
+        "is-open"
+      ],
+      "x": 403,
+      "y": 74,
+      "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_Skill_STB_L_005.webp",
+      "title": null,
+      "displayed_rank": null
+    },
+    {
+      "k": "15",
+      "order": 14,
+      "classes": [
+        "tt-node",
+        "tt-special",
+        "tt-pve",
+        "is-open"
+      ],
+      "x": 227,
+      "y": -294,
+      "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_Skill_STB_W_005.webp",
+      "title": null,
+      "displayed_rank": null
+    },
+    {
+      "k": "16",
+      "order": 15,
+      "classes": [
+        "tt-node",
+        "tt-small",
+        "tt-pve",
+        "is-blocked"
+      ],
+      "x": 411,
+      "y": -386,
+      "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_SKILL_RS_OB_U_004.webp",
+      "title": null,
+      "displayed_rank": null
+    },
+    {
+      "k": "17",
+      "order": 16,
+      "classes": [
+        "tt-node",
+        "tt-small",
+        "tt-pve",
+        "is-blocked"
+      ],
+      "x": 439,
+      "y": -630,
+      "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_Skill_STB_W_003.webp",
+      "title": null,
+      "displayed_rank": null
+    },
+    {
+      "k": "18",
+      "order": 17,
+      "classes": [
+        "tt-node",
+        "tt-small",
+        "tt-pve",
+        "is-blocked"
+      ],
+      "x": 583,
+      "y": -534,
+      "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_N_SkillCooldownDurationDecreaseRatio_pe4.webp",
+      "title": null,
+      "displayed_rank": null
+    },
+    {
+      "k": "19",
+      "order": 18,
+      "classes": [
+        "tt-node",
+        "tt-small",
+        "tt-pve",
+        "is-blocked"
+      ],
+      "x": 255,
+      "y": -554,
+      "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_Skill_STB_W_005.webp",
+      "title": null,
+      "displayed_rank": null
+    },
+    {
+      "k": "20",
+      "order": 19,
+      "classes": [
+        "tt-node",
+        "tt-small",
+        "tt-pve",
+        "is-blocked"
+      ],
+      "x": 119,
+      "y": -746,
+      "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_N_StunHitRatio_pe4.webp",
+      "title": null,
+      "displayed_rank": null
+    },
+    {
+      "k": "21",
+      "order": 20,
+      "classes": [
+        "tt-node",
+        "tt-small",
+        "tt-pve",
+        "is-blocked"
+      ],
+      "x": 291,
+      "y": -822,
+      "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_N_OffensivePower.webp",
+      "title": null,
+      "displayed_rank": null
+    },
+    {
+      "k": "22",
+      "order": 21,
+      "classes": [
+        "tt-node",
+        "tt-special",
+        "tt-pve",
+        "is-open"
+      ],
+      "x": 227,
+      "y": 222,
+      "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_Skill_STB_L_006.webp",
+      "title": null,
+      "displayed_rank": null
+    },
+    {
+      "k": "23",
+      "order": 22,
+      "classes": [
+        "tt-node",
+        "tt-small",
+        "tt-pve",
+        "is-blocked"
+      ],
+      "x": 399,
+      "y": 366,
+      "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_N_AdditionalWindDamageAmount.webp",
+      "title": null,
+      "displayed_rank": null
+    },
+    {
+      "k": "24",
+      "order": 23,
+      "classes": [
+        "tt-node",
+        "tt-small",
+        "tt-pve",
+        "is-blocked"
+      ],
+      "x": 459,
+      "y": 578,
+      "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_Skill_STB_W_003.webp",
+      "title": null,
+      "displayed_rank": null
+    },
+    {
+      "k": "25",
+      "order": 24,
+      "classes": [
+        "tt-node",
+        "tt-small",
+        "tt-pve",
+        "is-blocked"
+      ],
+      "x": 583,
+      "y": 474,
+      "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_Skill_STB_W_007.webp",
+      "title": null,
+      "displayed_rank": null
+    },
+    {
+      "k": "26",
+      "order": 25,
+      "classes": [
+        "tt-node",
+        "tt-special",
+        "tt-pve",
+        "is-blocked"
+      ],
+      "x": 259,
+      "y": 466,
+      "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_SKILL_STB_U_023.webp",
+      "title": null,
+      "displayed_rank": null
+    },
+    {
+      "k": "27",
+      "order": 26,
+      "classes": [
+        "tt-node",
+        "tt-small",
+        "tt-pve",
+        "is-blocked"
+      ],
+      "x": 155,
+      "y": 662,
+      "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_SKILL_SS_SS_U_003.webp",
+      "title": null,
+      "displayed_rank": null
+    },
+    {
+      "k": "28",
+      "order": 27,
+      "classes": [
+        "tt-node",
+        "tt-small",
+        "tt-pve",
+        "is-blocked"
+      ],
+      "x": 331,
+      "y": 702,
+      "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_N_SkillCooldownDurationDecreaseRatio_pe4.webp",
+      "title": null,
+      "displayed_rank": null
+    },
+    {
+      "k": "29",
+      "order": 28,
+      "classes": [
+        "tt-node",
+        "tt-hub",
+        "tt-pve",
+        "is-learned",
+        "is-on"
+      ],
+      "x": 716,
+      "y": -20,
+      "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_N_MaxManaPoints.webp",
+      "title": null,
+      "displayed_rank": null
+    },
+    {
+      "k": "30",
+      "order": 29,
+      "classes": [
+        "tt-node",
+        "tt-special",
+        "tt-pve",
+        "is-open"
+      ],
+      "x": 811,
+      "y": -498,
+      "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_Skill_STB_U_002.webp",
+      "title": null,
+      "displayed_rank": null
+    },
+    {
+      "k": "31",
+      "order": 30,
+      "classes": [
+        "tt-node",
+        "tt-small",
+        "tt-pve",
+        "is-blocked"
+      ],
+      "x": 727,
+      "y": -694,
+      "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_Skill_STB_L_003.webp",
+      "title": null,
+      "displayed_rank": null
+    },
+    {
+      "k": "32",
+      "order": 31,
+      "classes": [
+        "tt-node",
+        "tt-small",
+        "tt-pve",
+        "is-blocked"
+      ],
+      "x": 579,
+      "y": -818,
+      "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_SKILL_MB_SS_Q_002.webp",
+      "title": null,
+      "displayed_rank": null
+    },
+    {
+      "k": "33",
+      "order": 32,
+      "classes": [
+        "tt-node",
+        "tt-small",
+        "tt-pve",
+        "is-blocked"
+      ],
+      "x": 703,
+      "y": -910,
+      "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_SKILL_EN_SH_U_003.webp",
+      "title": null,
+      "displayed_rank": null
+    },
+    {
+      "k": "34",
+      "order": 33,
+      "classes": [
+        "tt-node",
+        "tt-special",
+        "tt-pve",
+        "is-blocked"
+      ],
+      "x": 891,
+      "y": -706,
+      "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_Skill_STB_U_002.webp",
+      "title": null,
+      "displayed_rank": null
+    },
+    {
+      "k": "35",
+      "order": 34,
+      "classes": [
+        "tt-node",
+        "tt-small",
+        "tt-pve",
+        "is-blocked"
+      ],
+      "x": 891,
+      "y": -934,
+      "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_N_StunResistRatio_pe4.webp",
+      "title": null,
+      "displayed_rank": null
+    },
+    {
+      "k": "36",
+      "order": 35,
+      "classes": [
+        "tt-node",
+        "tt-small",
+        "tt-pve",
+        "is-blocked"
+      ],
+      "x": 1067,
+      "y": -894,
+      "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_SKILL_EN_AQ_U_003.webp",
+      "title": null,
+      "displayed_rank": null
+    },
+    {
+      "k": "37",
+      "order": 36,
+      "classes": [
+        "tt-node",
+        "tt-special",
+        "tt-pve",
+        "is-open"
+      ],
+      "x": 807,
+      "y": 442,
+      "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_SKILL_STB_U_017.webp",
+      "title": null,
+      "displayed_rank": null
+    },
+    {
+      "k": "38",
+      "order": 37,
+      "classes": [
+        "tt-node",
+        "tt-small",
+        "tt-pve",
+        "is-blocked"
+      ],
+      "x": 739,
+      "y": 622,
+      "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_N_DefensivePower.webp",
+      "title": null,
+      "displayed_rank": null
+    },
+    {
+      "k": "39",
+      "order": 38,
+      "classes": [
+        "tt-node",
+        "tt-small",
+        "tt-pve",
+        "is-blocked"
+      ],
+      "x": 571,
+      "y": 758,
+      "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_N_AdditionalWindDamageAmount.webp",
+      "title": null,
+      "displayed_rank": null
+    },
+    {
+      "k": "40",
+      "order": 39,
+      "classes": [
+        "tt-node",
+        "tt-small",
+        "tt-pve",
+        "is-blocked"
+      ],
+      "x": 715,
+      "y": 874,
+      "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_SKILL_MB_ALL_UT_006.webp",
+      "title": null,
+      "displayed_rank": null
+    },
+    {
+      "k": "41",
+      "order": 40,
+      "classes": [
+        "tt-node",
+        "tt-small",
+        "tt-pve",
+        "is-blocked"
+      ],
+      "x": 923,
+      "y": 662,
+      "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_SKILL_STB_U_017.webp",
+      "title": null,
+      "displayed_rank": null
+    },
+    {
+      "k": "42",
+      "order": 41,
+      "classes": [
+        "tt-node",
+        "tt-small",
+        "tt-pve",
+        "is-blocked"
+      ],
+      "x": 931,
+      "y": 894,
+      "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_SKILL_ALL_ALL_UT_004.webp",
+      "title": null,
+      "displayed_rank": null
+    },
+    {
+      "k": "43",
+      "order": 42,
+      "classes": [
+        "tt-node",
+        "tt-small",
+        "tt-pve",
+        "is-blocked"
+      ],
+      "x": 1107,
+      "y": 742,
+      "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_N_Dodge.webp",
+      "title": null,
+      "displayed_rank": null
+    },
+    {
+      "k": "44",
+      "order": 43,
+      "classes": [
+        "tt-node",
+        "tt-hub",
+        "tt-pve",
+        "is-learned",
+        "is-on"
+      ],
+      "x": 1159,
+      "y": -18,
+      "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_SKILL_RS_OB_M_TT01.webp",
+      "title": null,
+      "displayed_rank": null
+    },
+    {
+      "k": "45",
+      "order": 44,
+      "classes": [
+        "tt-node",
+        "tt-special",
+        "tt-pve",
+        "is-open"
+      ],
+      "x": 1167,
+      "y": -350,
+      "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_Skill_STB_L_010.webp",
+      "title": null,
+      "displayed_rank": null
+    },
+    {
+      "k": "46",
+      "order": 45,
+      "classes": [
+        "tt-node",
+        "tt-small",
+        "tt-pve",
+        "is-blocked"
+      ],
+      "x": 1279,
+      "y": -546,
+      "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_SKILL_RS_EL_Q_008.webp",
+      "title": null,
+      "displayed_rank": null
+    },
+    {
+      "k": "47",
+      "order": 46,
+      "classes": [
+        "tt-node",
+        "tt-small",
+        "tt-pve",
+        "is-blocked"
+      ],
+      "x": 1303,
+      "y": -778,
+      "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_SKILL_RS_CH_Q_007.webp",
+      "title": null,
+      "displayed_rank": null
+    },
+    {
+      "k": "48",
+      "order": 47,
+      "classes": [
+        "tt-node",
+        "tt-small",
+        "tt-pve",
+        "is-blocked"
+      ],
+      "x": 1463,
+      "y": -690,
+      "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_Skill_STB_L_011.webp",
+      "title": null,
+      "displayed_rank": null
+    },
+    {
+      "k": "49",
+      "order": 48,
+      "classes": [
+        "tt-node",
+        "tt-small",
+        "tt-pve",
+        "is-blocked"
+      ],
+      "x": 1123,
+      "y": -610,
+      "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_N_AdditionalWaterDamageAmount.webp",
+      "title": null,
+      "displayed_rank": null
+    },
+    {
+      "k": "50",
+      "order": 49,
+      "classes": [
+        "tt-node",
+        "tt-special",
+        "tt-pve",
+        "is-maxed",
+        "is-on"
+      ],
+      "x": 1447,
+      "y": -22,
+      "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_SKILL_STB_U_009.webp",
+      "title": null,
+      "displayed_rank": null
+    },
+    {
+      "k": "51",
+      "order": 50,
+      "classes": [
+        "tt-node",
+        "tt-small",
+        "tt-pve",
+        "is-open"
+      ],
+      "x": 1619,
+      "y": -22,
+      "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_N_AdditionalDamageAmount.webp",
+      "title": null,
+      "displayed_rank": null
+    },
+    {
+      "k": "52",
+      "order": 51,
+      "classes": [
+        "tt-node",
+        "tt-small",
+        "tt-pve",
+        "is-blocked"
+      ],
+      "x": 1819,
+      "y": -102,
+      "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_SKILL_RS_OB_U_004.webp",
+      "title": null,
+      "displayed_rank": null
+    },
+    {
+      "k": "53",
+      "order": 52,
+      "classes": [
+        "tt-node",
+        "tt-small",
+        "tt-pve",
+        "is-blocked"
+      ],
+      "x": 1823,
+      "y": 62,
+      "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_SKILL_ALL_ALL_UT_002.webp",
+      "title": null,
+      "displayed_rank": null
+    },
+    {
+      "k": "54",
+      "order": 53,
+      "classes": [
+        "tt-node",
+        "tt-small",
+        "tt-pve",
+        "is-open"
+      ],
+      "x": 1647,
+      "y": 126,
+      "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_N_SkillCooldownDurationDecreaseRatio_pe4.webp",
+      "title": null,
+      "displayed_rank": null
+    },
+    {
+      "k": "55",
+      "order": 54,
+      "classes": [
+        "tt-node",
+        "tt-special",
+        "tt-pve",
+        "is-open"
+      ],
+      "x": 1171,
+      "y": 278,
+      "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_Skill_STB_L_001.webp",
+      "title": null,
+      "displayed_rank": null
+    },
+    {
+      "k": "56",
+      "order": 55,
+      "classes": [
+        "tt-node",
+        "tt-small",
+        "tt-pve",
+        "is-blocked"
+      ],
+      "x": 1287,
+      "y": 418,
+      "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_N_SkillCooldownDurationDecreaseRatio_pe4.webp",
+      "title": null,
+      "displayed_rank": null
+    },
+    {
+      "k": "57",
+      "order": 56,
+      "classes": [
+        "tt-node",
+        "tt-small",
+        "tt-pve",
+        "is-blocked"
+      ],
+      "x": 1339,
+      "y": 606,
+      "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_N_DebuffHitRatio_pe4.webp",
+      "title": null,
+      "displayed_rank": null
+    },
+    {
+      "k": "58",
+      "order": 57,
+      "classes": [
+        "tt-node",
+        "tt-small",
+        "tt-pve",
+        "is-blocked"
+      ],
+      "x": 1483,
+      "y": 478,
+      "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_SKILL_RS_OB_U_004.webp",
+      "title": null,
+      "displayed_rank": null
+    },
+    {
+      "k": "59",
+      "order": 58,
+      "classes": [
+        "tt-node",
+        "tt-small",
+        "tt-pve",
+        "is-blocked"
+      ],
+      "x": 1159,
+      "y": 506,
+      "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_N_OffensivePower.webp",
+      "title": null,
+      "displayed_rank": null
+    },
+    {
+      "k": "60",
+      "order": 59,
+      "classes": [
+        "tt-node",
+        "tt-hub",
+        "tt-pve",
+        "is-learned",
+        "is-on"
+      ],
+      "x": 1867,
+      "y": -562,
+      "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_N_CriticalDamageIncreaseRatio_pe4.webp",
+      "title": null,
+      "displayed_rank": null
+    },
+    {
+      "k": "61",
+      "order": 60,
+      "classes": [
+        "tt-node",
+        "tt-small",
+        "tt-pve",
+        "is-open"
+      ],
+      "x": 1719,
+      "y": -658,
+      "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_Skill_STB_L_005.webp",
+      "title": null,
+      "displayed_rank": null
+    },
+    {
+      "k": "62",
+      "order": 61,
+      "classes": [
+        "tt-node",
+        "tt-small",
+        "tt-pve",
+        "is-open"
+      ],
+      "x": 2023,
+      "y": -466,
+      "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_N_CriticalDamageIncreaseRatio_pe4.webp",
+      "title": null,
+      "displayed_rank": null
+    },
+    {
+      "k": "63",
+      "order": 62,
+      "classes": [
+        "tt-node",
+        "tt-special",
+        "tt-pve",
+        "is-maxed",
+        "is-on"
+      ],
+      "x": 1863,
+      "y": -794,
+      "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_Skill_STB_L_002.webp",
+      "title": null,
+      "displayed_rank": null
+    },
+    {
+      "k": "64",
+      "order": 63,
+      "classes": [
+        "tt-node",
+        "tt-small",
+        "tt-pve",
+        "is-learned",
+        "is-on"
+      ],
+      "x": 1827,
+      "y": -966,
+      "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_N_DownHitRatio_pe4.webp",
+      "title": null,
+      "displayed_rank": null
+    },
+    {
+      "k": "65",
+      "order": 64,
+      "classes": [
+        "tt-node",
+        "tt-small",
+        "tt-pve",
+        "is-blocked"
+      ],
+      "x": 1731,
+      "y": -1098,
+      "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_N_UniversalDebuffResistAmount.webp",
+      "title": null,
+      "displayed_rank": null
+    },
+    {
+      "k": "66",
+      "order": 65,
+      "classes": [
+        "tt-node",
+        "tt-small",
+        "tt-pve",
+        "is-learned",
+        "is-on"
+      ],
+      "x": 1883,
+      "y": -1138,
+      "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_SKILL_RS_CH_Q_010.webp",
+      "title": null,
+      "displayed_rank": null
+    },
+    {
+      "k": "67",
+      "order": 66,
+      "classes": [
+        "tt-node",
+        "tt-small",
+        "tt-pve",
+        "is-open"
+      ],
+      "x": 1987,
+      "y": -994,
+      "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_Skill_STB_L_005.webp",
+      "title": null,
+      "displayed_rank": null
+    },
+    {
+      "k": "68",
+      "order": 67,
+      "classes": [
+        "tt-node",
+        "tt-special",
+        "tt-pve",
+        "is-maxed",
+        "is-on"
+      ],
+      "x": 2067,
+      "y": -706,
+      "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_Skill_STB_L_007.webp",
+      "title": null,
+      "displayed_rank": null
+    },
+    {
+      "k": "69",
+      "order": 68,
+      "classes": [
+        "tt-node",
+        "tt-small",
+        "tt-pve",
+        "is-learned",
+        "is-on"
+      ],
+      "x": 2167,
+      "y": -890,
+      "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_Skill_STB_L_005.webp",
+      "title": null,
+      "displayed_rank": null
+    },
+    {
+      "k": "70",
+      "order": 69,
+      "classes": [
+        "tt-node",
+        "tt-small",
+        "tt-pve",
+        "is-maxed",
+        "is-on"
+      ],
+      "x": 2151,
+      "y": -1090,
+      "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_N_CriticalDamageIncreaseRatio_pe4.webp",
+      "title": null,
+      "displayed_rank": null
+    },
+    {
+      "k": "71",
+      "order": 70,
+      "classes": [
+        "tt-node",
+        "tt-small",
+        "tt-pve",
+        "is-blocked"
+      ],
+      "x": 2303,
+      "y": -1018,
+      "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_N_DebuffHitRatio_pe4.webp",
+      "title": null,
+      "displayed_rank": null
+    },
+    {
+      "k": "72",
+      "order": 71,
+      "classes": [
+        "tt-node",
+        "tt-small",
+        "tt-pve",
+        "is-maxed",
+        "is-on"
+      ],
+      "x": 2291,
+      "y": -778,
+      "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_SKILL_IA_LB_Q_010.webp",
+      "title": null,
+      "displayed_rank": null
+    },
+    {
+      "k": "73",
+      "order": 72,
+      "classes": [
+        "tt-node",
+        "tt-hub",
+        "tt-pve",
+        "is-maxed",
+        "is-on"
+      ],
+      "x": 1863,
+      "y": 498,
+      "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_N_SkillCooldownDurationDecreaseRatio_pe4.webp",
+      "title": null,
+      "displayed_rank": null
+    },
+    {
+      "k": "74",
+      "order": 73,
+      "classes": [
+        "tt-node",
+        "tt-small",
+        "tt-pve",
+        "is-open"
+      ],
+      "x": 1711,
+      "y": 594,
+      "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_Skill_STB_L_013.webp",
+      "title": null,
+      "displayed_rank": null
+    },
+    {
+      "k": "75",
+      "order": 74,
+      "classes": [
+        "tt-node",
+        "tt-small",
+        "tt-pve",
+        "is-open"
+      ],
+      "x": 2000,
+      "y": 388,
+      "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_Skill_STB_W_014.webp",
+      "title": null,
+      "displayed_rank": null
+    },
+    {
+      "k": "76",
+      "order": 75,
+      "classes": [
+        "tt-node",
+        "tt-special",
+        "tt-pve",
+        "is-open"
+      ],
+      "x": 1859,
+      "y": 714,
+      "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_Skill_STB_W_013.webp",
+      "title": null,
+      "displayed_rank": null
+    },
+    {
+      "k": "77",
+      "order": 76,
+      "classes": [
+        "tt-node",
+        "tt-small",
+        "tt-pve",
+        "is-blocked"
+      ],
+      "x": 1839,
+      "y": 910,
+      "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_Skill_STB_W_002.webp",
+      "title": null,
+      "displayed_rank": null
+    },
+    {
+      "k": "78",
+      "order": 77,
+      "classes": [
+        "tt-node",
+        "tt-small",
+        "tt-pve",
+        "is-blocked"
+      ],
+      "x": 1743,
+      "y": 1054,
+      "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_Skill_STB_L_004.webp",
+      "title": null,
+      "displayed_rank": null
+    },
+    {
+      "k": "79",
+      "order": 78,
+      "classes": [
+        "tt-node",
+        "tt-small",
+        "tt-pve",
+        "is-blocked"
+      ],
+      "x": 1907,
+      "y": 1074,
+      "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_Skill_STB_W_006.webp",
+      "title": null,
+      "displayed_rank": null
+    },
+    {
+      "k": "80",
+      "order": 79,
+      "classes": [
+        "tt-node",
+        "tt-small",
+        "tt-pve",
+        "is-blocked"
+      ],
+      "x": 2007,
+      "y": 862,
+      "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_Skill_STB_W_015.webp",
+      "title": null,
+      "displayed_rank": null
+    },
+    {
+      "k": "81",
+      "order": 80,
+      "classes": [
+        "tt-node",
+        "tt-small",
+        "tt-pve",
+        "is-open"
+      ],
+      "x": 2147,
+      "y": 622,
+      "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_Skill_STB_U_004.webp",
+      "title": null,
+      "displayed_rank": null
+    },
+    {
+      "k": "82",
+      "order": 81,
+      "classes": [
+        "tt-node",
+        "tt-small",
+        "tt-pve",
+        "is-blocked"
+      ],
+      "x": 2187,
+      "y": 806,
+      "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_N_ManaPointsRegenerationInCombatUnit.webp",
+      "title": null,
+      "displayed_rank": null
+    },
+    {
+      "k": "83",
+      "order": 82,
+      "classes": [
+        "tt-node",
+        "tt-small",
+        "tt-pve",
+        "is-blocked"
+      ],
+      "x": 2151,
+      "y": 1006,
+      "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_SKILL_SS_SS_Q_002.webp",
+      "title": null,
+      "displayed_rank": null
+    },
+    {
+      "k": "84",
+      "order": 83,
+      "classes": [
+        "tt-node",
+        "tt-small",
+        "tt-pve",
+        "is-blocked"
+      ],
+      "x": 2307,
+      "y": 934,
+      "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_N_OffensivePower.webp",
+      "title": null,
+      "displayed_rank": null
+    },
+    {
+      "k": "85",
+      "order": 84,
+      "classes": [
+        "tt-node",
+        "tt-small",
+        "tt-pve",
+        "is-blocked"
+      ],
+      "x": 2335,
+      "y": 718,
+      "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_N_SkillCooldownDurationDecreaseRatio_pe4.webp",
+      "title": null,
+      "displayed_rank": null
+    },
+    {
+      "k": "86",
+      "order": 85,
+      "classes": [
+        "tt-node",
+        "tt-hub",
+        "tt-pve",
+        "is-learned",
+        "is-on"
+      ],
+      "x": 2215,
+      "y": 0,
+      "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_SKILL_RS_EL_Q_003.webp",
+      "title": null,
+      "displayed_rank": null
+    },
+    {
+      "k": "87",
+      "order": 86,
+      "classes": [
+        "tt-node",
+        "tt-small",
+        "tt-pve",
+        "is-open"
+      ],
+      "x": 2375,
+      "y": -146,
+      "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_Skill_STB_W_008.webp",
+      "title": null,
+      "displayed_rank": null
+    },
+    {
+      "k": "88",
+      "order": 87,
+      "classes": [
+        "tt-node",
+        "tt-small",
+        "tt-pve",
+        "is-open"
+      ],
+      "x": 2375,
+      "y": 0,
+      "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_Skill_STB_W_011.webp",
+      "title": null,
+      "displayed_rank": null
+    },
+    {
+      "k": "89",
+      "order": 88,
+      "classes": [
+        "tt-node",
+        "tt-small",
+        "tt-pve",
+        "is-open"
+      ],
+      "x": 2371,
+      "y": 148,
+      "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_Skill_STB_L_015.webp",
+      "title": null,
+      "displayed_rank": null
+    },
+    {
+      "k": "90",
+      "order": 89,
+      "classes": [
+        "tt-node",
+        "tt-small",
+        "tt-pve",
+        "is-blocked"
+      ],
+      "x": 2571,
+      "y": 0,
+      "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_Skill_STB_W_016.webp",
+      "title": null,
+      "displayed_rank": null
+    },
+    {
+      "k": "91",
+      "order": 90,
+      "classes": [
+        "tt-node",
+        "tt-small",
+        "tt-pve",
+        "is-blocked"
+      ],
+      "x": 2615,
+      "y": -282,
+      "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_Skill_STB_N_001.webp",
+      "title": null,
+      "displayed_rank": null
+    },
+    {
+      "k": "92",
+      "order": 91,
+      "classes": [
+        "tt-node",
+        "tt-small",
+        "tt-pve",
+        "is-blocked"
+      ],
+      "x": 2739,
+      "y": -168,
+      "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_N_SkillCooldownDurationDecreaseRatio_pe4.webp",
+      "title": null,
+      "displayed_rank": null
+    },
+    {
+      "k": "93",
+      "order": 92,
+      "classes": [
+        "tt-node",
+        "tt-small",
+        "tt-pve",
+        "is-blocked"
+      ],
+      "x": 2772,
+      "y": 0,
+      "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_N_UniversalDebuffResistAmount.webp",
+      "title": null,
+      "displayed_rank": null
+    },
+    {
+      "k": "94",
+      "order": 93,
+      "classes": [
+        "tt-node",
+        "tt-small",
+        "tt-pve",
+        "is-blocked"
+      ],
+      "x": 2731,
+      "y": 160,
+      "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_Skill_STB_L_014.webp",
+      "title": null,
+      "displayed_rank": null
+    },
+    {
+      "k": "95",
+      "order": 94,
+      "classes": [
+        "tt-node",
+        "tt-small",
+        "tt-pve",
+        "is-blocked"
+      ],
+      "x": 2611,
+      "y": 318,
+      "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_Skill_STB_L_017.webp",
+      "title": null,
+      "displayed_rank": null
+    },
+    {
+      "k": "p1",
+      "order": 95,
+      "classes": [
+        "tt-node",
+        "tt-small",
+        "tt-pvp",
+        "is-maxed",
+        "is-on"
+      ],
+      "x": -909,
+      "y": -10,
+      "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_N_BlockRatio_pe4.webp",
+      "title": null,
+      "displayed_rank": null
+    },
+    {
+      "k": "p2",
+      "order": 96,
+      "classes": [
+        "tt-node",
+        "tt-small",
+        "tt-pvp",
+        "is-open"
+      ],
+      "x": -1293,
+      "y": -114,
+      "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_N_AdditionalMagicOffensivePower.webp",
+      "title": null,
+      "displayed_rank": null
+    },
+    {
+      "k": "p3",
+      "order": 97,
+      "classes": [
+        "tt-node",
+        "tt-small",
+        "tt-pvp",
+        "is-open"
+      ],
+      "x": -1289,
+      "y": 94,
+      "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_SKILL_ALL_ALL_UT_001.webp",
+      "title": null,
+      "displayed_rank": null
+    },
+    {
+      "k": "p4",
+      "order": 98,
+      "classes": [
+        "tt-node",
+        "tt-small",
+        "tt-pvp",
+        "is-open"
+      ],
+      "x": -1121,
+      "y": -258,
+      "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_SKILL_Utility_Assault.webp",
+      "title": null,
+      "displayed_rank": null
+    },
+    {
+      "k": "p5",
+      "order": 99,
+      "classes": [
+        "tt-node",
+        "tt-small",
+        "tt-pvp",
+        "is-blocked"
+      ],
+      "x": -1257,
+      "y": -410,
+      "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_N_AdditionalMagicOffensivePower.webp",
+      "title": null,
+      "displayed_rank": null
+    },
+    {
+      "k": "p6",
+      "order": 100,
+      "classes": [
+        "tt-node",
+        "tt-small",
+        "tt-pvp",
+        "is-blocked"
+      ],
+      "x": -1321,
+      "y": -606,
+      "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_N_MeleeHit.webp",
+      "title": null,
+      "displayed_rank": null
+    },
+    {
+      "k": "p7",
+      "order": 101,
+      "classes": [
+        "tt-node",
+        "tt-small",
+        "tt-pvp",
+        "is-blocked"
+      ],
+      "x": -1461,
+      "y": -490,
+      "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_N_Hit.webp",
+      "title": null,
+      "displayed_rank": null
+    },
+    {
+      "k": "p8",
+      "order": 102,
+      "classes": [
+        "tt-node",
+        "tt-small",
+        "tt-pvp",
+        "is-open"
+      ],
+      "x": -1109,
+      "y": 194,
+      "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_SKILL_Utility_Recovery.webp",
+      "title": null,
+      "displayed_rank": null
+    },
+    {
+      "k": "p9",
+      "order": 103,
+      "classes": [
+        "tt-node",
+        "tt-small",
+        "tt-pvp",
+        "is-blocked"
+      ],
+      "x": -1237,
+      "y": 366,
+      "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_SKILL_RS_CH_Q_007.webp",
+      "title": null,
+      "displayed_rank": null
+    },
+    {
+      "k": "p10",
+      "order": 104,
+      "classes": [
+        "tt-node",
+        "tt-small",
+        "tt-pvp",
+        "is-blocked"
+      ],
+      "x": -1453,
+      "y": 446,
+      "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_SKILL_RS_CH_U_002.webp",
+      "title": null,
+      "displayed_rank": null
+    },
+    {
+      "k": "p11",
+      "order": 105,
+      "classes": [
+        "tt-node",
+        "tt-small",
+        "tt-pvp",
+        "is-blocked"
+      ],
+      "x": -1297,
+      "y": 554,
+      "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_N_MaxHealthPoints.webp",
+      "title": null,
+      "displayed_rank": null
+    },
+    {
+      "k": "p12",
+      "order": 106,
+      "classes": [
+        "tt-node",
+        "tt-hub",
+        "tt-pvp",
+        "is-learned",
+        "is-on"
+      ],
+      "x": -1501,
+      "y": -8,
+      "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_Skill_STB_W_002.webp",
+      "title": null,
+      "displayed_rank": null
+    },
+    {
+      "k": "p13",
+      "order": 107,
+      "classes": [
+        "tt-node",
+        "tt-small",
+        "tt-pvp",
+        "is-open"
+      ],
+      "x": -1709,
+      "y": -486,
+      "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_SKILL_Utility_Wound.webp",
+      "title": null,
+      "displayed_rank": null
+    },
+    {
+      "k": "p14",
+      "order": 108,
+      "classes": [
+        "tt-node",
+        "tt-small",
+        "tt-pvp",
+        "is-blocked"
+      ],
+      "x": -1861,
+      "y": -642,
+      "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_SKILL_ALL_ALL_UT_002.webp",
+      "title": null,
+      "displayed_rank": null
+    },
+    {
+      "k": "p15",
+      "order": 109,
+      "classes": [
+        "tt-node",
+        "tt-small",
+        "tt-pvp",
+        "is-blocked"
+      ],
+      "x": -1881,
+      "y": -846,
+      "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_N_WeaponMaxDamage.webp",
+      "title": null,
+      "displayed_rank": null
+    },
+    {
+      "k": "p16",
+      "order": 110,
+      "classes": [
+        "tt-node",
+        "tt-small",
+        "tt-pvp",
+        "is-blocked"
+      ],
+      "x": -2029,
+      "y": -758,
+      "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_Skill_STB_L_014.webp",
+      "title": null,
+      "displayed_rank": null
+    },
+    {
+      "k": "p17",
+      "order": 111,
+      "classes": [
+        "tt-node",
+        "tt-small",
+        "tt-pvp",
+        "is-maxed",
+        "is-on"
+      ],
+      "x": -1837,
+      "y": -6,
+      "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_SKILL_Utility_Fortitude.webp",
+      "title": null,
+      "displayed_rank": null
+    },
+    {
+      "k": "p18",
+      "order": 112,
+      "classes": [
+        "tt-node",
+        "tt-small",
+        "tt-pvp",
+        "is-learned",
+        "is-on"
+      ],
+      "x": -2009,
+      "y": -6,
+      "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_Skill_STB_U_002.webp",
+      "title": null,
+      "displayed_rank": null
+    },
+    {
+      "k": "p19",
+      "order": 113,
+      "classes": [
+        "tt-node",
+        "tt-small",
+        "tt-pvp",
+        "is-blocked"
+      ],
+      "x": -2165,
+      "y": -86,
+      "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_N_KnockbackHitRatio_pe4.webp",
+      "title": null,
+      "displayed_rank": null
+    },
+    {
+      "k": "p20",
+      "order": 114,
+      "classes": [
+        "tt-node",
+        "tt-small",
+        "tt-pvp",
+        "is-learned",
+        "is-on",
+        "is-sel"
+      ],
+      "x": -2165,
+      "y": 78,
+      "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_SKILL_ALL_ALL_UT_003.webp",
+      "title": null,
+      "displayed_rank": null
+    },
+    {
+      "k": "p21",
+      "order": 115,
+      "classes": [
+        "tt-node",
+        "tt-small",
+        "tt-pvp",
+        "is-maxed",
+        "is-on"
+      ],
+      "x": -1709,
+      "y": 434,
+      "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_SKILL_Utility_Morale.webp",
+      "title": null,
+      "displayed_rank": null
+    },
+    {
+      "k": "p22",
+      "order": 116,
+      "classes": [
+        "tt-node",
+        "tt-small",
+        "tt-pvp",
+        "is-maxed",
+        "is-on"
+      ],
+      "x": -1829,
+      "y": 590,
+      "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_Skill_STB_L_011.webp",
+      "title": null,
+      "displayed_rank": null
+    },
+    {
+      "k": "p23",
+      "order": 117,
+      "classes": [
+        "tt-node",
+        "tt-small",
+        "tt-pvp",
+        "is-open"
+      ],
+      "x": -1985,
+      "y": 714,
+      "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_N_KnockbackHitRatio_pe4.webp",
+      "title": null,
+      "displayed_rank": null
+    },
+    {
+      "k": "p24",
+      "order": 118,
+      "classes": [
+        "tt-node",
+        "tt-small",
+        "tt-pvp",
+        "is-open"
+      ],
+      "x": -1841,
+      "y": 802,
+      "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_SKILL_ALL_ALL_UT_003.webp",
+      "title": null,
+      "displayed_rank": null
+    },
+    {
+      "k": "p25",
+      "order": 119,
+      "classes": [
+        "tt-node",
+        "tt-hub",
+        "tt-pvp",
+        "is-locked"
+      ],
+      "x": -2129,
+      "y": -490,
+      "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_N_BlockRatio_pe4.webp",
+      "title": null,
+      "displayed_rank": null
+    },
+    {
+      "k": "p26",
+      "order": 120,
+      "classes": [
+        "tt-node",
+        "tt-small",
+        "tt-pvp",
+        "is-blocked"
+      ],
+      "x": -2129,
+      "y": -322,
+      "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_N_MaxHealthPoints.webp",
+      "title": null,
+      "displayed_rank": null
+    },
+    {
+      "k": "p27",
+      "order": 121,
+      "classes": [
+        "tt-node",
+        "tt-small",
+        "tt-pvp",
+        "is-blocked"
+      ],
+      "x": -2273,
+      "y": -694,
+      "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_SKILL_Utility_Detect.webp",
+      "title": null,
+      "displayed_rank": null
+    },
+    {
+      "k": "p28",
+      "order": 122,
+      "classes": [
+        "tt-node",
+        "tt-small",
+        "tt-pvp",
+        "is-blocked"
+      ],
+      "x": -2385,
+      "y": -854,
+      "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_Skill_STB_W_013.webp",
+      "title": null,
+      "displayed_rank": null
+    },
+    {
+      "k": "p29",
+      "order": 123,
+      "classes": [
+        "tt-node",
+        "tt-small",
+        "tt-pvp",
+        "is-blocked"
+      ],
+      "x": -2401,
+      "y": -1022,
+      "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_Skill_STB_W_002.webp",
+      "title": null,
+      "displayed_rank": null
+    },
+    {
+      "k": "p30",
+      "order": 124,
+      "classes": [
+        "tt-node",
+        "tt-small",
+        "tt-pvp",
+        "is-blocked"
+      ],
+      "x": -2537,
+      "y": -926,
+      "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_N_LeechHitRatio_pe4.webp",
+      "title": null,
+      "displayed_rank": null
+    },
+    {
+      "k": "p31",
+      "order": 125,
+      "classes": [
+        "tt-node",
+        "tt-small",
+        "tt-pvp",
+        "is-blocked"
+      ],
+      "x": -2401,
+      "y": -502,
+      "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_SKILL_Utility_Distortion.webp",
+      "title": null,
+      "displayed_rank": null
+    },
+    {
+      "k": "p32",
+      "order": 126,
+      "classes": [
+        "tt-node",
+        "tt-small",
+        "tt-pvp",
+        "is-blocked"
+      ],
+      "x": -2589,
+      "y": -514,
+      "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_N_UniversalDebuffResistAmount.webp",
+      "title": null,
+      "displayed_rank": null
+    },
+    {
+      "k": "p33",
+      "order": 127,
+      "classes": [
+        "tt-node",
+        "tt-small",
+        "tt-pvp",
+        "is-blocked"
+      ],
+      "x": -2705,
+      "y": -666,
+      "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_SKILL_AR_CR_Q_003.webp",
+      "title": null,
+      "displayed_rank": null
+    },
+    {
+      "k": "p34",
+      "order": 128,
+      "classes": [
+        "tt-node",
+        "tt-small",
+        "tt-pvp",
+        "is-blocked"
+      ],
+      "x": -2793,
+      "y": -470,
+      "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_N_MaxHealthPoints.webp",
+      "title": null,
+      "displayed_rank": null
+    },
+    {
+      "k": "p35",
+      "order": 129,
+      "classes": [
+        "tt-node",
+        "tt-hub",
+        "tt-pvp",
+        "is-locked"
+      ],
+      "x": -2125,
+      "y": 442,
+      "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_N_DefensivePower.webp",
+      "title": null,
+      "displayed_rank": null
+    },
+    {
+      "k": "p36",
+      "order": 130,
+      "classes": [
+        "tt-node",
+        "tt-small",
+        "tt-pvp",
+        "is-blocked"
+      ],
+      "x": -2129,
+      "y": 268,
+      "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_N_WeaponMaxDamage.webp",
+      "title": null,
+      "displayed_rank": null
+    },
+    {
+      "k": "p37",
+      "order": 131,
+      "classes": [
+        "tt-node",
+        "tt-small",
+        "tt-pvp",
+        "is-blocked"
+      ],
+      "x": -2401,
+      "y": 458,
+      "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_SKILL_Utility_Debilitate.webp",
+      "title": null,
+      "displayed_rank": null
+    },
+    {
+      "k": "p38",
+      "order": 132,
+      "classes": [
+        "tt-node",
+        "tt-small",
+        "tt-pvp",
+        "is-blocked"
+      ],
+      "x": -2573,
+      "y": 486,
+      "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_SKILL_EN_SH_U_004.webp",
+      "title": null,
+      "displayed_rank": null
+    },
+    {
+      "k": "p39",
+      "order": 133,
+      "classes": [
+        "tt-node",
+        "tt-small",
+        "tt-pvp",
+        "is-blocked"
+      ],
+      "x": -2809,
+      "y": 462,
+      "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_SKILL_ALL_ALL_UT_002.webp",
+      "title": null,
+      "displayed_rank": null
+    },
+    {
+      "k": "p40",
+      "order": 134,
+      "classes": [
+        "tt-node",
+        "tt-small",
+        "tt-pvp",
+        "is-blocked"
+      ],
+      "x": -2689,
+      "y": 622,
+      "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_SKILL_ALL_ALL_UT_004.webp",
+      "title": null,
+      "displayed_rank": null
+    },
+    {
+      "k": "p41",
+      "order": 135,
+      "classes": [
+        "tt-node",
+        "tt-small",
+        "tt-pvp",
+        "is-blocked"
+      ],
+      "x": -2285,
+      "y": 650,
+      "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_SKILL_Utility_Will.webp",
+      "title": null,
+      "displayed_rank": null
+    },
+    {
+      "k": "p42",
+      "order": 136,
+      "classes": [
+        "tt-node",
+        "tt-small",
+        "tt-pvp",
+        "is-blocked"
+      ],
+      "x": -2401,
+      "y": 806,
+      "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_Skill_STB_U_002.webp",
+      "title": null,
+      "displayed_rank": null
+    },
+    {
+      "k": "p43",
+      "order": 137,
+      "classes": [
+        "tt-node",
+        "tt-small",
+        "tt-pvp",
+        "is-blocked"
+      ],
+      "x": -2565,
+      "y": 906,
+      "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_Skill_STB_L_016.webp",
+      "title": null,
+      "displayed_rank": null
+    },
+    {
+      "k": "p44",
+      "order": 138,
+      "classes": [
+        "tt-node",
+        "tt-small",
+        "tt-pvp",
+        "is-blocked"
+      ],
+      "x": -2425,
+      "y": 990,
+      "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_N_AbsorbAdditionalMeleeOffensivePower.webp",
+      "title": null,
+      "displayed_rank": null
+    },
+    {
+      "k": "p45",
+      "order": 139,
+      "classes": [
+        "tt-node",
+        "tt-hub",
+        "tt-pvp",
+        "is-locked"
+      ],
+      "x": -2621,
+      "y": -2,
+      "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_N_AdditionalPeriodicDamageAmount.webp",
+      "title": null,
+      "displayed_rank": null
+    },
+    {
+      "k": "p46",
+      "order": 140,
+      "classes": [
+        "tt-node",
+        "tt-small",
+        "tt-pvp",
+        "is-blocked"
+      ],
+      "x": -2777,
+      "y": -170,
+      "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_N_DebuffHitRatio_pe4.webp",
+      "title": null,
+      "displayed_rank": null
+    },
+    {
+      "k": "p47",
+      "order": 141,
+      "classes": [
+        "tt-node",
+        "tt-small",
+        "tt-pvp",
+        "is-blocked"
+      ],
+      "x": -2873,
+      "y": 6,
+      "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_SKILL_ALL_ALL_UT_005.webp",
+      "title": null,
+      "displayed_rank": null
+    },
+    {
+      "k": "p48",
+      "order": 142,
+      "classes": [
+        "tt-node",
+        "tt-small",
+        "tt-pvp",
+        "is-blocked"
+      ],
+      "x": -2769,
+      "y": 182,
+      "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_SKILL_MB_SS_Q_002.webp",
+      "title": null,
+      "displayed_rank": null
+    }
+  ],
+  "edges": [
+    {
+      "order": 0,
+      "from": "1",
+      "to": "2",
+      "classes": [
+        "tt-edge",
+        "tt-pve",
+        "is-ok"
+      ]
+    },
+    {
+      "order": 1,
+      "from": "2",
+      "to": "3",
+      "classes": [
+        "tt-edge",
+        "tt-pve"
+      ]
+    },
+    {
+      "order": 2,
+      "from": "3",
+      "to": "4",
+      "classes": [
+        "tt-edge",
+        "tt-pve"
+      ]
+    },
+    {
+      "order": 3,
+      "from": "3",
+      "to": "5",
+      "classes": [
+        "tt-edge",
+        "tt-pve"
+      ]
+    },
+    {
+      "order": 4,
+      "from": "2",
+      "to": "6",
+      "classes": [
+        "tt-edge",
+        "tt-pve"
+      ]
+    },
+    {
+      "order": 5,
+      "from": "1",
+      "to": "7",
+      "classes": [
+        "tt-edge",
+        "tt-pve",
+        "is-on"
+      ]
+    },
+    {
+      "order": 6,
+      "from": "7",
+      "to": "8",
+      "classes": [
+        "tt-edge",
+        "tt-pve",
+        "is-on"
+      ]
+    },
+    {
+      "order": 7,
+      "from": "8",
+      "to": "9",
+      "classes": [
+        "tt-edge",
+        "tt-pve",
+        "is-ok"
+      ]
+    },
+    {
+      "order": 8,
+      "from": "8",
+      "to": "10",
+      "classes": [
+        "tt-edge",
+        "tt-pve",
+        "is-on"
+      ]
+    },
+    {
+      "order": 9,
+      "from": "7",
+      "to": "11",
+      "classes": [
+        "tt-edge",
+        "tt-pve",
+        "is-ok"
+      ]
+    },
+    {
+      "order": 10,
+      "from": "1",
+      "to": "12",
+      "classes": [
+        "tt-edge",
+        "tt-pve",
+        "is-on"
+      ]
+    },
+    {
+      "order": 11,
+      "from": "12",
+      "to": "13",
+      "classes": [
+        "tt-edge",
+        "tt-pve",
+        "is-ok"
+      ]
+    },
+    {
+      "order": 12,
+      "from": "12",
+      "to": "14",
+      "classes": [
+        "tt-edge",
+        "tt-pve",
+        "is-ok"
+      ]
+    },
+    {
+      "order": 13,
+      "from": "12",
+      "to": "15",
+      "classes": [
+        "tt-edge",
+        "tt-pve",
+        "is-ok"
+      ]
+    },
+    {
+      "order": 14,
+      "from": "15",
+      "to": "16",
+      "classes": [
+        "tt-edge",
+        "tt-pve"
+      ]
+    },
+    {
+      "order": 15,
+      "from": "16",
+      "to": "17",
+      "classes": [
+        "tt-edge",
+        "tt-pve"
+      ]
+    },
+    {
+      "order": 16,
+      "from": "16",
+      "to": "18",
+      "classes": [
+        "tt-edge",
+        "tt-pve"
+      ]
+    },
+    {
+      "order": 17,
+      "from": "15",
+      "to": "19",
+      "classes": [
+        "tt-edge",
+        "tt-pve"
+      ]
+    },
+    {
+      "order": 18,
+      "from": "19",
+      "to": "20",
+      "classes": [
+        "tt-edge",
+        "tt-pve"
+      ]
+    },
+    {
+      "order": 19,
+      "from": "19",
+      "to": "21",
+      "classes": [
+        "tt-edge",
+        "tt-pve"
+      ]
+    },
+    {
+      "order": 20,
+      "from": "12",
+      "to": "22",
+      "classes": [
+        "tt-edge",
+        "tt-pve",
+        "is-ok"
+      ]
+    },
+    {
+      "order": 21,
+      "from": "22",
+      "to": "23",
+      "classes": [
+        "tt-edge",
+        "tt-pve"
+      ]
+    },
+    {
+      "order": 22,
+      "from": "23",
+      "to": "24",
+      "classes": [
+        "tt-edge",
+        "tt-pve"
+      ]
+    },
+    {
+      "order": 23,
+      "from": "23",
+      "to": "25",
+      "classes": [
+        "tt-edge",
+        "tt-pve"
+      ]
+    },
+    {
+      "order": 24,
+      "from": "22",
+      "to": "26",
+      "classes": [
+        "tt-edge",
+        "tt-pve"
+      ]
+    },
+    {
+      "order": 25,
+      "from": "26",
+      "to": "27",
+      "classes": [
+        "tt-edge",
+        "tt-pve"
+      ]
+    },
+    {
+      "order": 26,
+      "from": "26",
+      "to": "28",
+      "classes": [
+        "tt-edge",
+        "tt-pve"
+      ]
+    },
+    {
+      "order": 27,
+      "from": "12",
+      "to": "29",
+      "classes": [
+        "tt-edge",
+        "tt-pve",
+        "is-on"
+      ]
+    },
+    {
+      "order": 28,
+      "from": "29",
+      "to": "30",
+      "classes": [
+        "tt-edge",
+        "tt-pve",
+        "is-ok"
+      ]
+    },
+    {
+      "order": 29,
+      "from": "30",
+      "to": "31",
+      "classes": [
+        "tt-edge",
+        "tt-pve"
+      ]
+    },
+    {
+      "order": 30,
+      "from": "31",
+      "to": "32",
+      "classes": [
+        "tt-edge",
+        "tt-pve"
+      ]
+    },
+    {
+      "order": 31,
+      "from": "31",
+      "to": "33",
+      "classes": [
+        "tt-edge",
+        "tt-pve"
+      ]
+    },
+    {
+      "order": 32,
+      "from": "30",
+      "to": "34",
+      "classes": [
+        "tt-edge",
+        "tt-pve"
+      ]
+    },
+    {
+      "order": 33,
+      "from": "34",
+      "to": "35",
+      "classes": [
+        "tt-edge",
+        "tt-pve"
+      ]
+    },
+    {
+      "order": 34,
+      "from": "34",
+      "to": "36",
+      "classes": [
+        "tt-edge",
+        "tt-pve"
+      ]
+    },
+    {
+      "order": 35,
+      "from": "29",
+      "to": "37",
+      "classes": [
+        "tt-edge",
+        "tt-pve",
+        "is-ok"
+      ]
+    },
+    {
+      "order": 36,
+      "from": "37",
+      "to": "38",
+      "classes": [
+        "tt-edge",
+        "tt-pve"
+      ]
+    },
+    {
+      "order": 37,
+      "from": "38",
+      "to": "39",
+      "classes": [
+        "tt-edge",
+        "tt-pve"
+      ]
+    },
+    {
+      "order": 38,
+      "from": "38",
+      "to": "40",
+      "classes": [
+        "tt-edge",
+        "tt-pve"
+      ]
+    },
+    {
+      "order": 39,
+      "from": "37",
+      "to": "41",
+      "classes": [
+        "tt-edge",
+        "tt-pve"
+      ]
+    },
+    {
+      "order": 40,
+      "from": "41",
+      "to": "42",
+      "classes": [
+        "tt-edge",
+        "tt-pve"
+      ]
+    },
+    {
+      "order": 41,
+      "from": "41",
+      "to": "43",
+      "classes": [
+        "tt-edge",
+        "tt-pve"
+      ]
+    },
+    {
+      "order": 42,
+      "from": "29",
+      "to": "44",
+      "classes": [
+        "tt-edge",
+        "tt-pve",
+        "is-on"
+      ]
+    },
+    {
+      "order": 43,
+      "from": "44",
+      "to": "45",
+      "classes": [
+        "tt-edge",
+        "tt-pve",
+        "is-ok"
+      ]
+    },
+    {
+      "order": 44,
+      "from": "45",
+      "to": "46",
+      "classes": [
+        "tt-edge",
+        "tt-pve"
+      ]
+    },
+    {
+      "order": 45,
+      "from": "46",
+      "to": "47",
+      "classes": [
+        "tt-edge",
+        "tt-pve"
+      ]
+    },
+    {
+      "order": 46,
+      "from": "46",
+      "to": "48",
+      "classes": [
+        "tt-edge",
+        "tt-pve"
+      ]
+    },
+    {
+      "order": 47,
+      "from": "45",
+      "to": "49",
+      "classes": [
+        "tt-edge",
+        "tt-pve"
+      ]
+    },
+    {
+      "order": 48,
+      "from": "44",
+      "to": "50",
+      "classes": [
+        "tt-edge",
+        "tt-pve",
+        "is-on"
+      ]
+    },
+    {
+      "order": 49,
+      "from": "50",
+      "to": "51",
+      "classes": [
+        "tt-edge",
+        "tt-pve",
+        "is-ok"
+      ]
+    },
+    {
+      "order": 50,
+      "from": "51",
+      "to": "52",
+      "classes": [
+        "tt-edge",
+        "tt-pve"
+      ]
+    },
+    {
+      "order": 51,
+      "from": "51",
+      "to": "53",
+      "classes": [
+        "tt-edge",
+        "tt-pve"
+      ]
+    },
+    {
+      "order": 52,
+      "from": "50",
+      "to": "54",
+      "classes": [
+        "tt-edge",
+        "tt-pve",
+        "is-ok"
+      ]
+    },
+    {
+      "order": 53,
+      "from": "44",
+      "to": "55",
+      "classes": [
+        "tt-edge",
+        "tt-pve",
+        "is-ok"
+      ]
+    },
+    {
+      "order": 54,
+      "from": "55",
+      "to": "56",
+      "classes": [
+        "tt-edge",
+        "tt-pve"
+      ]
+    },
+    {
+      "order": 55,
+      "from": "56",
+      "to": "57",
+      "classes": [
+        "tt-edge",
+        "tt-pve"
+      ]
+    },
+    {
+      "order": 56,
+      "from": "56",
+      "to": "58",
+      "classes": [
+        "tt-edge",
+        "tt-pve"
+      ]
+    },
+    {
+      "order": 57,
+      "from": "55",
+      "to": "59",
+      "classes": [
+        "tt-edge",
+        "tt-pve"
+      ]
+    },
+    {
+      "order": 58,
+      "from": "44",
+      "to": "60",
+      "classes": [
+        "tt-edge",
+        "tt-pve",
+        "is-on"
+      ]
+    },
+    {
+      "order": 59,
+      "from": "60",
+      "to": "61",
+      "classes": [
+        "tt-edge",
+        "tt-pve",
+        "is-ok"
+      ]
+    },
+    {
+      "order": 60,
+      "from": "60",
+      "to": "62",
+      "classes": [
+        "tt-edge",
+        "tt-pve",
+        "is-ok"
+      ]
+    },
+    {
+      "order": 61,
+      "from": "60",
+      "to": "63",
+      "classes": [
+        "tt-edge",
+        "tt-pve",
+        "is-on"
+      ]
+    },
+    {
+      "order": 62,
+      "from": "63",
+      "to": "64",
+      "classes": [
+        "tt-edge",
+        "tt-pve",
+        "is-on"
+      ]
+    },
+    {
+      "order": 63,
+      "from": "64",
+      "to": "65",
+      "classes": [
+        "tt-edge",
+        "tt-pve",
+        "is-ok"
+      ]
+    },
+    {
+      "order": 64,
+      "from": "64",
+      "to": "66",
+      "classes": [
+        "tt-edge",
+        "tt-pve",
+        "is-on"
+      ]
+    },
+    {
+      "order": 65,
+      "from": "63",
+      "to": "67",
+      "classes": [
+        "tt-edge",
+        "tt-pve",
+        "is-ok"
+      ]
+    },
+    {
+      "order": 66,
+      "from": "60",
+      "to": "68",
+      "classes": [
+        "tt-edge",
+        "tt-pve",
+        "is-on"
+      ]
+    },
+    {
+      "order": 67,
+      "from": "68",
+      "to": "69",
+      "classes": [
+        "tt-edge",
+        "tt-pve",
+        "is-on"
+      ]
+    },
+    {
+      "order": 68,
+      "from": "69",
+      "to": "70",
+      "classes": [
+        "tt-edge",
+        "tt-pve",
+        "is-on"
+      ]
+    },
+    {
+      "order": 69,
+      "from": "69",
+      "to": "71",
+      "classes": [
+        "tt-edge",
+        "tt-pve",
+        "is-ok"
+      ]
+    },
+    {
+      "order": 70,
+      "from": "68",
+      "to": "72",
+      "classes": [
+        "tt-edge",
+        "tt-pve",
+        "is-on"
+      ]
+    },
+    {
+      "order": 71,
+      "from": "44",
+      "to": "73",
+      "classes": [
+        "tt-edge",
+        "tt-pve",
+        "is-on"
+      ]
+    },
+    {
+      "order": 72,
+      "from": "73",
+      "to": "74",
+      "classes": [
+        "tt-edge",
+        "tt-pve",
+        "is-ok"
+      ]
+    },
+    {
+      "order": 73,
+      "from": "73",
+      "to": "75",
+      "classes": [
+        "tt-edge",
+        "tt-pve",
+        "is-ok"
+      ]
+    },
+    {
+      "order": 74,
+      "from": "73",
+      "to": "76",
+      "classes": [
+        "tt-edge",
+        "tt-pve",
+        "is-ok"
+      ]
+    },
+    {
+      "order": 75,
+      "from": "76",
+      "to": "77",
+      "classes": [
+        "tt-edge",
+        "tt-pve"
+      ]
+    },
+    {
+      "order": 76,
+      "from": "77",
+      "to": "78",
+      "classes": [
+        "tt-edge",
+        "tt-pve"
+      ]
+    },
+    {
+      "order": 77,
+      "from": "77",
+      "to": "79",
+      "classes": [
+        "tt-edge",
+        "tt-pve"
+      ]
+    },
+    {
+      "order": 78,
+      "from": "76",
+      "to": "80",
+      "classes": [
+        "tt-edge",
+        "tt-pve"
+      ]
+    },
+    {
+      "order": 79,
+      "from": "73",
+      "to": "81",
+      "classes": [
+        "tt-edge",
+        "tt-pve",
+        "is-ok"
+      ]
+    },
+    {
+      "order": 80,
+      "from": "81",
+      "to": "82",
+      "classes": [
+        "tt-edge",
+        "tt-pve"
+      ]
+    },
+    {
+      "order": 81,
+      "from": "82",
+      "to": "83",
+      "classes": [
+        "tt-edge",
+        "tt-pve"
+      ]
+    },
+    {
+      "order": 82,
+      "from": "82",
+      "to": "84",
+      "classes": [
+        "tt-edge",
+        "tt-pve"
+      ]
+    },
+    {
+      "order": 83,
+      "from": "81",
+      "to": "85",
+      "classes": [
+        "tt-edge",
+        "tt-pve"
+      ]
+    },
+    {
+      "order": 84,
+      "from": "60",
+      "to": "86",
+      "classes": [
+        "tt-edge",
+        "tt-pve",
+        "is-on"
+      ]
+    },
+    {
+      "order": 85,
+      "from": "73",
+      "to": "86",
+      "classes": [
+        "tt-edge",
+        "tt-pve",
+        "is-on"
+      ]
+    },
+    {
+      "order": 86,
+      "from": "86",
+      "to": "87",
+      "classes": [
+        "tt-edge",
+        "tt-pve",
+        "is-ok"
+      ]
+    },
+    {
+      "order": 87,
+      "from": "86",
+      "to": "88",
+      "classes": [
+        "tt-edge",
+        "tt-pve",
+        "is-ok"
+      ]
+    },
+    {
+      "order": 88,
+      "from": "86",
+      "to": "89",
+      "classes": [
+        "tt-edge",
+        "tt-pve",
+        "is-ok"
+      ]
+    },
+    {
+      "order": 89,
+      "from": "87",
+      "to": "90",
+      "classes": [
+        "tt-edge",
+        "tt-pve"
+      ]
+    },
+    {
+      "order": 90,
+      "from": "88",
+      "to": "90",
+      "classes": [
+        "tt-edge",
+        "tt-pve"
+      ]
+    },
+    {
+      "order": 91,
+      "from": "89",
+      "to": "90",
+      "classes": [
+        "tt-edge",
+        "tt-pve"
+      ]
+    },
+    {
+      "order": 92,
+      "from": "90",
+      "to": "91",
+      "classes": [
+        "tt-edge",
+        "tt-pve"
+      ]
+    },
+    {
+      "order": 93,
+      "from": "90",
+      "to": "92",
+      "classes": [
+        "tt-edge",
+        "tt-pve"
+      ]
+    },
+    {
+      "order": 94,
+      "from": "90",
+      "to": "93",
+      "classes": [
+        "tt-edge",
+        "tt-pve"
+      ]
+    },
+    {
+      "order": 95,
+      "from": "90",
+      "to": "94",
+      "classes": [
+        "tt-edge",
+        "tt-pve"
+      ]
+    },
+    {
+      "order": 96,
+      "from": "90",
+      "to": "95",
+      "classes": [
+        "tt-edge",
+        "tt-pve"
+      ]
+    },
+    {
+      "order": 97,
+      "from": "p1",
+      "to": "p2",
+      "classes": [
+        "tt-edge",
+        "tt-pvp",
+        "is-ok"
+      ]
+    },
+    {
+      "order": 98,
+      "from": "p1",
+      "to": "p3",
+      "classes": [
+        "tt-edge",
+        "tt-pvp",
+        "is-ok"
+      ]
+    },
+    {
+      "order": 99,
+      "from": "p1",
+      "to": "p4",
+      "classes": [
+        "tt-edge",
+        "tt-pvp",
+        "is-ok"
+      ]
+    },
+    {
+      "order": 100,
+      "from": "p4",
+      "to": "p5",
+      "classes": [
+        "tt-edge",
+        "tt-pvp"
+      ]
+    },
+    {
+      "order": 101,
+      "from": "p5",
+      "to": "p6",
+      "classes": [
+        "tt-edge",
+        "tt-pvp"
+      ]
+    },
+    {
+      "order": 102,
+      "from": "p5",
+      "to": "p7",
+      "classes": [
+        "tt-edge",
+        "tt-pvp"
+      ]
+    },
+    {
+      "order": 103,
+      "from": "p1",
+      "to": "p8",
+      "classes": [
+        "tt-edge",
+        "tt-pvp",
+        "is-ok"
+      ]
+    },
+    {
+      "order": 104,
+      "from": "p8",
+      "to": "p9",
+      "classes": [
+        "tt-edge",
+        "tt-pvp"
+      ]
+    },
+    {
+      "order": 105,
+      "from": "p9",
+      "to": "p10",
+      "classes": [
+        "tt-edge",
+        "tt-pvp"
+      ]
+    },
+    {
+      "order": 106,
+      "from": "p9",
+      "to": "p11",
+      "classes": [
+        "tt-edge",
+        "tt-pvp"
+      ]
+    },
+    {
+      "order": 107,
+      "from": "p1",
+      "to": "p12",
+      "classes": [
+        "tt-edge",
+        "tt-pvp",
+        "is-on"
+      ]
+    },
+    {
+      "order": 108,
+      "from": "p12",
+      "to": "p13",
+      "classes": [
+        "tt-edge",
+        "tt-pvp",
+        "is-ok"
+      ]
+    },
+    {
+      "order": 109,
+      "from": "p13",
+      "to": "p14",
+      "classes": [
+        "tt-edge",
+        "tt-pvp"
+      ]
+    },
+    {
+      "order": 110,
+      "from": "p14",
+      "to": "p15",
+      "classes": [
+        "tt-edge",
+        "tt-pvp"
+      ]
+    },
+    {
+      "order": 111,
+      "from": "p14",
+      "to": "p16",
+      "classes": [
+        "tt-edge",
+        "tt-pvp"
+      ]
+    },
+    {
+      "order": 112,
+      "from": "p12",
+      "to": "p17",
+      "classes": [
+        "tt-edge",
+        "tt-pvp",
+        "is-on"
+      ]
+    },
+    {
+      "order": 113,
+      "from": "p17",
+      "to": "p18",
+      "classes": [
+        "tt-edge",
+        "tt-pvp",
+        "is-on"
+      ]
+    },
+    {
+      "order": 114,
+      "from": "p18",
+      "to": "p19",
+      "classes": [
+        "tt-edge",
+        "tt-pvp",
+        "is-ok"
+      ]
+    },
+    {
+      "order": 115,
+      "from": "p18",
+      "to": "p20",
+      "classes": [
+        "tt-edge",
+        "tt-pvp",
+        "is-on"
+      ]
+    },
+    {
+      "order": 116,
+      "from": "p12",
+      "to": "p21",
+      "classes": [
+        "tt-edge",
+        "tt-pvp",
+        "is-on"
+      ]
+    },
+    {
+      "order": 117,
+      "from": "p21",
+      "to": "p22",
+      "classes": [
+        "tt-edge",
+        "tt-pvp",
+        "is-on"
+      ]
+    },
+    {
+      "order": 118,
+      "from": "p22",
+      "to": "p23",
+      "classes": [
+        "tt-edge",
+        "tt-pvp",
+        "is-ok"
+      ]
+    },
+    {
+      "order": 119,
+      "from": "p22",
+      "to": "p24",
+      "classes": [
+        "tt-edge",
+        "tt-pvp",
+        "is-ok"
+      ]
+    },
+    {
+      "order": 120,
+      "from": "p12",
+      "to": "p25",
+      "classes": [
+        "tt-edge",
+        "tt-pvp",
+        "is-ok"
+      ]
+    },
+    {
+      "order": 121,
+      "from": "p25",
+      "to": "p26",
+      "classes": [
+        "tt-edge",
+        "tt-pvp"
+      ]
+    },
+    {
+      "order": 122,
+      "from": "p25",
+      "to": "p27",
+      "classes": [
+        "tt-edge",
+        "tt-pvp"
+      ]
+    },
+    {
+      "order": 123,
+      "from": "p27",
+      "to": "p28",
+      "classes": [
+        "tt-edge",
+        "tt-pvp"
+      ]
+    },
+    {
+      "order": 124,
+      "from": "p28",
+      "to": "p29",
+      "classes": [
+        "tt-edge",
+        "tt-pvp"
+      ]
+    },
+    {
+      "order": 125,
+      "from": "p28",
+      "to": "p30",
+      "classes": [
+        "tt-edge",
+        "tt-pvp"
+      ]
+    },
+    {
+      "order": 126,
+      "from": "p25",
+      "to": "p31",
+      "classes": [
+        "tt-edge",
+        "tt-pvp"
+      ]
+    },
+    {
+      "order": 127,
+      "from": "p31",
+      "to": "p32",
+      "classes": [
+        "tt-edge",
+        "tt-pvp"
+      ]
+    },
+    {
+      "order": 128,
+      "from": "p32",
+      "to": "p33",
+      "classes": [
+        "tt-edge",
+        "tt-pvp"
+      ]
+    },
+    {
+      "order": 129,
+      "from": "p32",
+      "to": "p34",
+      "classes": [
+        "tt-edge",
+        "tt-pvp"
+      ]
+    },
+    {
+      "order": 130,
+      "from": "p12",
+      "to": "p35",
+      "classes": [
+        "tt-edge",
+        "tt-pvp",
+        "is-ok"
+      ]
+    },
+    {
+      "order": 131,
+      "from": "p35",
+      "to": "p36",
+      "classes": [
+        "tt-edge",
+        "tt-pvp"
+      ]
+    },
+    {
+      "order": 132,
+      "from": "p35",
+      "to": "p37",
+      "classes": [
+        "tt-edge",
+        "tt-pvp"
+      ]
+    },
+    {
+      "order": 133,
+      "from": "p37",
+      "to": "p38",
+      "classes": [
+        "tt-edge",
+        "tt-pvp"
+      ]
+    },
+    {
+      "order": 134,
+      "from": "p38",
+      "to": "p39",
+      "classes": [
+        "tt-edge",
+        "tt-pvp"
+      ]
+    },
+    {
+      "order": 135,
+      "from": "p38",
+      "to": "p40",
+      "classes": [
+        "tt-edge",
+        "tt-pvp"
+      ]
+    },
+    {
+      "order": 136,
+      "from": "p35",
+      "to": "p41",
+      "classes": [
+        "tt-edge",
+        "tt-pvp"
+      ]
+    },
+    {
+      "order": 137,
+      "from": "p41",
+      "to": "p42",
+      "classes": [
+        "tt-edge",
+        "tt-pvp"
+      ]
+    },
+    {
+      "order": 138,
+      "from": "p42",
+      "to": "p43",
+      "classes": [
+        "tt-edge",
+        "tt-pvp"
+      ]
+    },
+    {
+      "order": 139,
+      "from": "p42",
+      "to": "p44",
+      "classes": [
+        "tt-edge",
+        "tt-pvp"
+      ]
+    },
+    {
+      "order": 140,
+      "from": "p25",
+      "to": "p45",
+      "classes": [
+        "tt-edge",
+        "tt-pvp"
+      ]
+    },
+    {
+      "order": 141,
+      "from": "p35",
+      "to": "p45",
+      "classes": [
+        "tt-edge",
+        "tt-pvp"
+      ]
+    },
+    {
+      "order": 142,
+      "from": "p45",
+      "to": "p46",
+      "classes": [
+        "tt-edge",
+        "tt-pvp"
+      ]
+    },
+    {
+      "order": 143,
+      "from": "p45",
+      "to": "p47",
+      "classes": [
+        "tt-edge",
+        "tt-pvp"
+      ]
+    },
+    {
+      "order": 144,
+      "from": "p45",
+      "to": "p48",
+      "classes": [
+        "tt-edge",
+        "tt-pvp"
+      ]
+    }
+  ],
+  "missing_from_html": [
+    "max_level",
+    "income",
+    "bonus definitions/amounts",
+    "rank costs and stats (lv)",
+    "req/mode/ban",
+    "gate/max authoritative values",
+    "full captions/data schema"
+  ]
+}
