@@ -19,7 +19,8 @@
       "y": -18,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_Skill_STB_W_004.webp",
       "title": null,
-      "displayed_rank": null
+      "displayed_rank": null,
+      "max_rank": null
     },
     {
       "k": "2",
@@ -34,7 +35,8 @@
       "y": -218,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_Skill_STB_W_001.webp",
       "title": null,
-      "displayed_rank": null
+      "displayed_rank": null,
+      "max_rank": null
     },
     {
       "k": "3",
@@ -49,7 +51,8 @@
       "y": -378,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_SKILL_IA_LA_U_003.webp",
       "title": null,
-      "displayed_rank": null
+      "displayed_rank": null,
+      "max_rank": null
     },
     {
       "k": "4",
@@ -64,7 +67,8 @@
       "y": -542,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_Skill_STB_W_012.webp",
       "title": null,
-      "displayed_rank": null
+      "displayed_rank": null,
+      "max_rank": null
     },
     {
       "k": "5",
@@ -79,7 +83,8 @@
       "y": -506,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_SKILL_RS_EL_Q_010.webp",
       "title": null,
-      "displayed_rank": null
+      "displayed_rank": null,
+      "max_rank": null
     },
     {
       "k": "6",
@@ -94,7 +99,8 @@
       "y": -434,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_SKILL_IA_LA_Q_010.webp",
       "title": null,
-      "displayed_rank": null
+      "displayed_rank": null,
+      "max_rank": null
     },
     {
       "k": "7",
@@ -110,7 +116,8 @@
       "y": 190,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_SKILL_RS_CH_U_001.webp",
       "title": null,
-      "displayed_rank": null
+      "displayed_rank": null,
+      "max_rank": null
     },
     {
       "k": "8",
@@ -126,7 +133,8 @@
       "y": 346,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_SKILL_RS_CH_U_001.webp",
       "title": null,
-      "displayed_rank": null
+      "displayed_rank": null,
+      "max_rank": null
     },
     {
       "k": "9",
@@ -141,7 +149,8 @@
       "y": 538,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_Skill_STB_L_005.webp",
       "title": null,
-      "displayed_rank": null
+      "displayed_rank": null,
+      "max_rank": null
     },
     {
       "k": "10",
@@ -157,7 +166,8 @@
       "y": 458,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_SKILL_RS_CH_U_001.webp",
       "title": null,
-      "displayed_rank": null
+      "displayed_rank": null,
+      "max_rank": null
     },
     {
       "k": "11",
@@ -172,7 +182,8 @@
       "y": 434,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_Skill_STB_L_012.webp",
       "title": null,
-      "displayed_rank": null
+      "displayed_rank": null,
+      "max_rank": null
     },
     {
       "k": "12",
@@ -188,7 +199,8 @@
       "y": -22,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_N_ManaPointsRegenerationInCombatUnit.webp",
       "title": null,
-      "displayed_rank": null
+      "displayed_rank": null,
+      "max_rank": null
     },
     {
       "k": "13",
@@ -203,7 +215,8 @@
       "y": -118,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_Skill_STB_N_003.webp",
       "title": null,
-      "displayed_rank": null
+      "displayed_rank": null,
+      "max_rank": null
     },
     {
       "k": "14",
@@ -218,7 +231,8 @@
       "y": 74,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_Skill_STB_L_005.webp",
       "title": null,
-      "displayed_rank": null
+      "displayed_rank": null,
+      "max_rank": null
     },
     {
       "k": "15",
@@ -233,7 +247,8 @@
       "y": -294,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_Skill_STB_W_005.webp",
       "title": null,
-      "displayed_rank": null
+      "displayed_rank": null,
+      "max_rank": null
     },
     {
       "k": "16",
@@ -248,7 +263,8 @@
       "y": -386,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_SKILL_RS_OB_U_004.webp",
       "title": null,
-      "displayed_rank": null
+      "displayed_rank": null,
+      "max_rank": null
     },
     {
       "k": "17",
@@ -263,7 +279,8 @@
       "y": -630,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_Skill_STB_W_003.webp",
       "title": null,
-      "displayed_rank": null
+      "displayed_rank": null,
+      "max_rank": null
     },
     {
       "k": "18",
@@ -278,7 +295,8 @@
       "y": -534,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_N_SkillCooldownDurationDecreaseRatio_pe4.webp",
       "title": null,
-      "displayed_rank": null
+      "displayed_rank": null,
+      "max_rank": null
     },
     {
       "k": "19",
@@ -293,7 +311,8 @@
       "y": -554,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_Skill_STB_W_005.webp",
       "title": null,
-      "displayed_rank": null
+      "displayed_rank": null,
+      "max_rank": null
     },
     {
       "k": "20",
@@ -308,7 +327,8 @@
       "y": -746,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_N_StunHitRatio_pe4.webp",
       "title": null,
-      "displayed_rank": null
+      "displayed_rank": null,
+      "max_rank": null
     },
     {
       "k": "21",
@@ -323,7 +343,8 @@
       "y": -822,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_N_OffensivePower.webp",
       "title": null,
-      "displayed_rank": null
+      "displayed_rank": null,
+      "max_rank": null
     },
     {
       "k": "22",
@@ -338,7 +359,8 @@
       "y": 222,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_Skill_STB_L_006.webp",
       "title": null,
-      "displayed_rank": null
+      "displayed_rank": null,
+      "max_rank": null
     },
     {
       "k": "23",
@@ -353,7 +375,8 @@
       "y": 366,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_N_AdditionalWindDamageAmount.webp",
       "title": null,
-      "displayed_rank": null
+      "displayed_rank": null,
+      "max_rank": null
     },
     {
       "k": "24",
@@ -368,7 +391,8 @@
       "y": 578,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_Skill_STB_W_003.webp",
       "title": null,
-      "displayed_rank": null
+      "displayed_rank": null,
+      "max_rank": null
     },
     {
       "k": "25",
@@ -383,7 +407,8 @@
       "y": 474,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_Skill_STB_W_007.webp",
       "title": null,
-      "displayed_rank": null
+      "displayed_rank": null,
+      "max_rank": null
     },
     {
       "k": "26",
@@ -398,7 +423,8 @@
       "y": 466,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_SKILL_STB_U_023.webp",
       "title": null,
-      "displayed_rank": null
+      "displayed_rank": null,
+      "max_rank": null
     },
     {
       "k": "27",
@@ -413,7 +439,8 @@
       "y": 662,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_SKILL_SS_SS_U_003.webp",
       "title": null,
-      "displayed_rank": null
+      "displayed_rank": null,
+      "max_rank": null
     },
     {
       "k": "28",
@@ -428,7 +455,8 @@
       "y": 702,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_N_SkillCooldownDurationDecreaseRatio_pe4.webp",
       "title": null,
-      "displayed_rank": null
+      "displayed_rank": null,
+      "max_rank": null
     },
     {
       "k": "29",
@@ -444,7 +472,8 @@
       "y": -20,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_N_MaxManaPoints.webp",
       "title": null,
-      "displayed_rank": null
+      "displayed_rank": null,
+      "max_rank": null
     },
     {
       "k": "30",
@@ -459,7 +488,8 @@
       "y": -498,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_Skill_STB_U_002.webp",
       "title": null,
-      "displayed_rank": null
+      "displayed_rank": null,
+      "max_rank": null
     },
     {
       "k": "31",
@@ -474,7 +504,8 @@
       "y": -694,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_Skill_STB_L_003.webp",
       "title": null,
-      "displayed_rank": null
+      "displayed_rank": null,
+      "max_rank": null
     },
     {
       "k": "32",
@@ -489,7 +520,8 @@
       "y": -818,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_SKILL_MB_SS_Q_002.webp",
       "title": null,
-      "displayed_rank": null
+      "displayed_rank": null,
+      "max_rank": null
     },
     {
       "k": "33",
@@ -504,7 +536,8 @@
       "y": -910,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_SKILL_EN_SH_U_003.webp",
       "title": null,
-      "displayed_rank": null
+      "displayed_rank": null,
+      "max_rank": null
     },
     {
       "k": "34",
@@ -519,7 +552,8 @@
       "y": -706,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_Skill_STB_U_002.webp",
       "title": null,
-      "displayed_rank": null
+      "displayed_rank": null,
+      "max_rank": null
     },
     {
       "k": "35",
@@ -534,7 +568,8 @@
       "y": -934,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_N_StunResistRatio_pe4.webp",
       "title": null,
-      "displayed_rank": null
+      "displayed_rank": null,
+      "max_rank": null
     },
     {
       "k": "36",
@@ -549,7 +584,8 @@
       "y": -894,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_SKILL_EN_AQ_U_003.webp",
       "title": null,
-      "displayed_rank": null
+      "displayed_rank": null,
+      "max_rank": null
     },
     {
       "k": "37",
@@ -564,7 +600,8 @@
       "y": 442,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_SKILL_STB_U_017.webp",
       "title": null,
-      "displayed_rank": null
+      "displayed_rank": null,
+      "max_rank": null
     },
     {
       "k": "38",
@@ -579,7 +616,8 @@
       "y": 622,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_N_DefensivePower.webp",
       "title": null,
-      "displayed_rank": null
+      "displayed_rank": null,
+      "max_rank": null
     },
     {
       "k": "39",
@@ -594,7 +632,8 @@
       "y": 758,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_N_AdditionalWindDamageAmount.webp",
       "title": null,
-      "displayed_rank": null
+      "displayed_rank": null,
+      "max_rank": null
     },
     {
       "k": "40",
@@ -609,7 +648,8 @@
       "y": 874,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_SKILL_MB_ALL_UT_006.webp",
       "title": null,
-      "displayed_rank": null
+      "displayed_rank": null,
+      "max_rank": null
     },
     {
       "k": "41",
@@ -624,7 +664,8 @@
       "y": 662,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_SKILL_STB_U_017.webp",
       "title": null,
-      "displayed_rank": null
+      "displayed_rank": null,
+      "max_rank": null
     },
     {
       "k": "42",
@@ -639,7 +680,8 @@
       "y": 894,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_SKILL_ALL_ALL_UT_004.webp",
       "title": null,
-      "displayed_rank": null
+      "displayed_rank": null,
+      "max_rank": null
     },
     {
       "k": "43",
@@ -654,7 +696,8 @@
       "y": 742,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_N_Dodge.webp",
       "title": null,
-      "displayed_rank": null
+      "displayed_rank": null,
+      "max_rank": null
     },
     {
       "k": "44",
@@ -670,7 +713,8 @@
       "y": -18,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_SKILL_RS_OB_M_TT01.webp",
       "title": null,
-      "displayed_rank": null
+      "displayed_rank": null,
+      "max_rank": null
     },
     {
       "k": "45",
@@ -685,7 +729,8 @@
       "y": -350,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_Skill_STB_L_010.webp",
       "title": null,
-      "displayed_rank": null
+      "displayed_rank": null,
+      "max_rank": null
     },
     {
       "k": "46",
@@ -700,7 +745,8 @@
       "y": -546,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_SKILL_RS_EL_Q_008.webp",
       "title": null,
-      "displayed_rank": null
+      "displayed_rank": null,
+      "max_rank": null
     },
     {
       "k": "47",
@@ -715,7 +761,8 @@
       "y": -778,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_SKILL_RS_CH_Q_007.webp",
       "title": null,
-      "displayed_rank": null
+      "displayed_rank": null,
+      "max_rank": null
     },
     {
       "k": "48",
@@ -730,7 +777,8 @@
       "y": -690,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_Skill_STB_L_011.webp",
       "title": null,
-      "displayed_rank": null
+      "displayed_rank": null,
+      "max_rank": null
     },
     {
       "k": "49",
@@ -745,7 +793,8 @@
       "y": -610,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_N_AdditionalWaterDamageAmount.webp",
       "title": null,
-      "displayed_rank": null
+      "displayed_rank": null,
+      "max_rank": null
     },
     {
       "k": "50",
@@ -761,7 +810,8 @@
       "y": -22,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_SKILL_STB_U_009.webp",
       "title": null,
-      "displayed_rank": null
+      "displayed_rank": null,
+      "max_rank": null
     },
     {
       "k": "51",
@@ -776,7 +826,8 @@
       "y": -22,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_N_AdditionalDamageAmount.webp",
       "title": null,
-      "displayed_rank": null
+      "displayed_rank": null,
+      "max_rank": null
     },
     {
       "k": "52",
@@ -791,7 +842,8 @@
       "y": -102,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_SKILL_RS_OB_U_004.webp",
       "title": null,
-      "displayed_rank": null
+      "displayed_rank": null,
+      "max_rank": null
     },
     {
       "k": "53",
@@ -806,7 +858,8 @@
       "y": 62,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_SKILL_ALL_ALL_UT_002.webp",
       "title": null,
-      "displayed_rank": null
+      "displayed_rank": null,
+      "max_rank": null
     },
     {
       "k": "54",
@@ -821,7 +874,8 @@
       "y": 126,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_N_SkillCooldownDurationDecreaseRatio_pe4.webp",
       "title": null,
-      "displayed_rank": null
+      "displayed_rank": null,
+      "max_rank": null
     },
     {
       "k": "55",
@@ -836,7 +890,8 @@
       "y": 278,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_Skill_STB_L_001.webp",
       "title": null,
-      "displayed_rank": null
+      "displayed_rank": null,
+      "max_rank": null
     },
     {
       "k": "56",
@@ -851,7 +906,8 @@
       "y": 418,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_N_SkillCooldownDurationDecreaseRatio_pe4.webp",
       "title": null,
-      "displayed_rank": null
+      "displayed_rank": null,
+      "max_rank": null
     },
     {
       "k": "57",
@@ -866,7 +922,8 @@
       "y": 606,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_N_DebuffHitRatio_pe4.webp",
       "title": null,
-      "displayed_rank": null
+      "displayed_rank": null,
+      "max_rank": null
     },
     {
       "k": "58",
@@ -881,7 +938,8 @@
       "y": 478,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_SKILL_RS_OB_U_004.webp",
       "title": null,
-      "displayed_rank": null
+      "displayed_rank": null,
+      "max_rank": null
     },
     {
       "k": "59",
@@ -896,7 +954,8 @@
       "y": 506,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_N_OffensivePower.webp",
       "title": null,
-      "displayed_rank": null
+      "displayed_rank": null,
+      "max_rank": null
     },
     {
       "k": "60",
@@ -912,7 +971,8 @@
       "y": -562,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_N_CriticalDamageIncreaseRatio_pe4.webp",
       "title": null,
-      "displayed_rank": null
+      "displayed_rank": null,
+      "max_rank": null
     },
     {
       "k": "61",
@@ -927,7 +987,8 @@
       "y": -658,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_Skill_STB_L_005.webp",
       "title": null,
-      "displayed_rank": null
+      "displayed_rank": null,
+      "max_rank": null
     },
     {
       "k": "62",
@@ -942,7 +1003,8 @@
       "y": -466,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_N_CriticalDamageIncreaseRatio_pe4.webp",
       "title": null,
-      "displayed_rank": null
+      "displayed_rank": null,
+      "max_rank": null
     },
     {
       "k": "63",
@@ -958,7 +1020,8 @@
       "y": -794,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_Skill_STB_L_002.webp",
       "title": null,
-      "displayed_rank": null
+      "displayed_rank": null,
+      "max_rank": null
     },
     {
       "k": "64",
@@ -974,7 +1037,8 @@
       "y": -966,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_N_DownHitRatio_pe4.webp",
       "title": null,
-      "displayed_rank": null
+      "displayed_rank": null,
+      "max_rank": null
     },
     {
       "k": "65",
@@ -989,7 +1053,8 @@
       "y": -1098,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_N_UniversalDebuffResistAmount.webp",
       "title": null,
-      "displayed_rank": null
+      "displayed_rank": null,
+      "max_rank": null
     },
     {
       "k": "66",
@@ -1005,7 +1070,8 @@
       "y": -1138,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_SKILL_RS_CH_Q_010.webp",
       "title": null,
-      "displayed_rank": null
+      "displayed_rank": null,
+      "max_rank": null
     },
     {
       "k": "67",
@@ -1020,7 +1086,8 @@
       "y": -994,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_Skill_STB_L_005.webp",
       "title": null,
-      "displayed_rank": null
+      "displayed_rank": null,
+      "max_rank": null
     },
     {
       "k": "68",
@@ -1036,7 +1103,8 @@
       "y": -706,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_Skill_STB_L_007.webp",
       "title": null,
-      "displayed_rank": null
+      "displayed_rank": null,
+      "max_rank": null
     },
     {
       "k": "69",
@@ -1052,7 +1120,8 @@
       "y": -890,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_Skill_STB_L_005.webp",
       "title": null,
-      "displayed_rank": null
+      "displayed_rank": null,
+      "max_rank": null
     },
     {
       "k": "70",
@@ -1068,7 +1137,8 @@
       "y": -1090,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_N_CriticalDamageIncreaseRatio_pe4.webp",
       "title": null,
-      "displayed_rank": null
+      "displayed_rank": null,
+      "max_rank": null
     },
     {
       "k": "71",
@@ -1083,7 +1153,8 @@
       "y": -1018,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_N_DebuffHitRatio_pe4.webp",
       "title": null,
-      "displayed_rank": null
+      "displayed_rank": null,
+      "max_rank": null
     },
     {
       "k": "72",
@@ -1099,7 +1170,8 @@
       "y": -778,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_SKILL_IA_LB_Q_010.webp",
       "title": null,
-      "displayed_rank": null
+      "displayed_rank": null,
+      "max_rank": null
     },
     {
       "k": "73",
@@ -1115,7 +1187,8 @@
       "y": 498,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_N_SkillCooldownDurationDecreaseRatio_pe4.webp",
       "title": null,
-      "displayed_rank": null
+      "displayed_rank": null,
+      "max_rank": null
     },
     {
       "k": "74",
@@ -1130,7 +1203,8 @@
       "y": 594,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_Skill_STB_L_013.webp",
       "title": null,
-      "displayed_rank": null
+      "displayed_rank": null,
+      "max_rank": null
     },
     {
       "k": "75",
@@ -1145,7 +1219,8 @@
       "y": 388,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_Skill_STB_W_014.webp",
       "title": null,
-      "displayed_rank": null
+      "displayed_rank": null,
+      "max_rank": null
     },
     {
       "k": "76",
@@ -1160,7 +1235,8 @@
       "y": 714,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_Skill_STB_W_013.webp",
       "title": null,
-      "displayed_rank": null
+      "displayed_rank": null,
+      "max_rank": null
     },
     {
       "k": "77",
@@ -1175,7 +1251,8 @@
       "y": 910,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_Skill_STB_W_002.webp",
       "title": null,
-      "displayed_rank": null
+      "displayed_rank": null,
+      "max_rank": null
     },
     {
       "k": "78",
@@ -1190,7 +1267,8 @@
       "y": 1054,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_Skill_STB_L_004.webp",
       "title": null,
-      "displayed_rank": null
+      "displayed_rank": null,
+      "max_rank": null
     },
     {
       "k": "79",
@@ -1205,7 +1283,8 @@
       "y": 1074,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_Skill_STB_W_006.webp",
       "title": null,
-      "displayed_rank": null
+      "displayed_rank": null,
+      "max_rank": null
     },
     {
       "k": "80",
@@ -1220,7 +1299,8 @@
       "y": 862,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_Skill_STB_W_015.webp",
       "title": null,
-      "displayed_rank": null
+      "displayed_rank": null,
+      "max_rank": null
     },
     {
       "k": "81",
@@ -1235,7 +1315,8 @@
       "y": 622,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_Skill_STB_U_004.webp",
       "title": null,
-      "displayed_rank": null
+      "displayed_rank": null,
+      "max_rank": null
     },
     {
       "k": "82",
@@ -1250,7 +1331,8 @@
       "y": 806,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_N_ManaPointsRegenerationInCombatUnit.webp",
       "title": null,
-      "displayed_rank": null
+      "displayed_rank": null,
+      "max_rank": null
     },
     {
       "k": "83",
@@ -1265,7 +1347,8 @@
       "y": 1006,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_SKILL_SS_SS_Q_002.webp",
       "title": null,
-      "displayed_rank": null
+      "displayed_rank": null,
+      "max_rank": null
     },
     {
       "k": "84",
@@ -1280,7 +1363,8 @@
       "y": 934,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_N_OffensivePower.webp",
       "title": null,
-      "displayed_rank": null
+      "displayed_rank": null,
+      "max_rank": null
     },
     {
       "k": "85",
@@ -1295,7 +1379,8 @@
       "y": 718,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_N_SkillCooldownDurationDecreaseRatio_pe4.webp",
       "title": null,
-      "displayed_rank": null
+      "displayed_rank": null,
+      "max_rank": null
     },
     {
       "k": "86",
@@ -1311,7 +1396,8 @@
       "y": 0,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_SKILL_RS_EL_Q_003.webp",
       "title": null,
-      "displayed_rank": null
+      "displayed_rank": null,
+      "max_rank": null
     },
     {
       "k": "87",
@@ -1326,7 +1412,8 @@
       "y": -146,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_Skill_STB_W_008.webp",
       "title": null,
-      "displayed_rank": null
+      "displayed_rank": null,
+      "max_rank": null
     },
     {
       "k": "88",
@@ -1341,7 +1428,8 @@
       "y": 0,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_Skill_STB_W_011.webp",
       "title": null,
-      "displayed_rank": null
+      "displayed_rank": null,
+      "max_rank": null
     },
     {
       "k": "89",
@@ -1356,7 +1444,8 @@
       "y": 148,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_Skill_STB_L_015.webp",
       "title": null,
-      "displayed_rank": null
+      "displayed_rank": null,
+      "max_rank": null
     },
     {
       "k": "90",
@@ -1371,7 +1460,8 @@
       "y": 0,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_Skill_STB_W_016.webp",
       "title": null,
-      "displayed_rank": null
+      "displayed_rank": null,
+      "max_rank": null
     },
     {
       "k": "91",
@@ -1386,7 +1476,8 @@
       "y": -282,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_Skill_STB_N_001.webp",
       "title": null,
-      "displayed_rank": null
+      "displayed_rank": null,
+      "max_rank": null
     },
     {
       "k": "92",
@@ -1401,7 +1492,8 @@
       "y": -168,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_N_SkillCooldownDurationDecreaseRatio_pe4.webp",
       "title": null,
-      "displayed_rank": null
+      "displayed_rank": null,
+      "max_rank": null
     },
     {
       "k": "93",
@@ -1416,7 +1508,8 @@
       "y": 0,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_N_UniversalDebuffResistAmount.webp",
       "title": null,
-      "displayed_rank": null
+      "displayed_rank": null,
+      "max_rank": null
     },
     {
       "k": "94",
@@ -1431,7 +1524,8 @@
       "y": 160,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_Skill_STB_L_014.webp",
       "title": null,
-      "displayed_rank": null
+      "displayed_rank": null,
+      "max_rank": null
     },
     {
       "k": "95",
@@ -1446,7 +1540,8 @@
       "y": 318,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_Skill_STB_L_017.webp",
       "title": null,
-      "displayed_rank": null
+      "displayed_rank": null,
+      "max_rank": null
     },
     {
       "k": "p1",
@@ -1462,7 +1557,8 @@
       "y": -10,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_N_BlockRatio_pe4.webp",
       "title": null,
-      "displayed_rank": null
+      "displayed_rank": null,
+      "max_rank": null
     },
     {
       "k": "p2",
@@ -1477,7 +1573,8 @@
       "y": -114,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_N_AdditionalMagicOffensivePower.webp",
       "title": null,
-      "displayed_rank": null
+      "displayed_rank": null,
+      "max_rank": null
     },
     {
       "k": "p3",
@@ -1492,7 +1589,8 @@
       "y": 94,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_SKILL_ALL_ALL_UT_001.webp",
       "title": null,
-      "displayed_rank": null
+      "displayed_rank": null,
+      "max_rank": null
     },
     {
       "k": "p4",
@@ -1507,7 +1605,8 @@
       "y": -258,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_SKILL_Utility_Assault.webp",
       "title": null,
-      "displayed_rank": null
+      "displayed_rank": null,
+      "max_rank": null
     },
     {
       "k": "p5",
@@ -1522,7 +1621,8 @@
       "y": -410,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_N_AdditionalMagicOffensivePower.webp",
       "title": null,
-      "displayed_rank": null
+      "displayed_rank": null,
+      "max_rank": null
     },
     {
       "k": "p6",
@@ -1537,7 +1637,8 @@
       "y": -606,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_N_MeleeHit.webp",
       "title": null,
-      "displayed_rank": null
+      "displayed_rank": null,
+      "max_rank": null
     },
     {
       "k": "p7",
@@ -1552,7 +1653,8 @@
       "y": -490,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_N_Hit.webp",
       "title": null,
-      "displayed_rank": null
+      "displayed_rank": null,
+      "max_rank": null
     },
     {
       "k": "p8",
@@ -1567,7 +1669,8 @@
       "y": 194,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_SKILL_Utility_Recovery.webp",
       "title": null,
-      "displayed_rank": null
+      "displayed_rank": null,
+      "max_rank": null
     },
     {
       "k": "p9",
@@ -1582,7 +1685,8 @@
       "y": 366,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_SKILL_RS_CH_Q_007.webp",
       "title": null,
-      "displayed_rank": null
+      "displayed_rank": null,
+      "max_rank": null
     },
     {
       "k": "p10",
@@ -1597,7 +1701,8 @@
       "y": 446,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_SKILL_RS_CH_U_002.webp",
       "title": null,
-      "displayed_rank": null
+      "displayed_rank": null,
+      "max_rank": null
     },
     {
       "k": "p11",
@@ -1612,7 +1717,8 @@
       "y": 554,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_N_MaxHealthPoints.webp",
       "title": null,
-      "displayed_rank": null
+      "displayed_rank": null,
+      "max_rank": null
     },
     {
       "k": "p12",
@@ -1628,7 +1734,8 @@
       "y": -8,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_Skill_STB_W_002.webp",
       "title": null,
-      "displayed_rank": null
+      "displayed_rank": null,
+      "max_rank": null
     },
     {
       "k": "p13",
@@ -1643,7 +1750,8 @@
       "y": -486,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_SKILL_Utility_Wound.webp",
       "title": null,
-      "displayed_rank": null
+      "displayed_rank": null,
+      "max_rank": null
     },
     {
       "k": "p14",
@@ -1658,7 +1766,8 @@
       "y": -642,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_SKILL_ALL_ALL_UT_002.webp",
       "title": null,
-      "displayed_rank": null
+      "displayed_rank": null,
+      "max_rank": null
     },
     {
       "k": "p15",
@@ -1673,7 +1782,8 @@
       "y": -846,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_N_WeaponMaxDamage.webp",
       "title": null,
-      "displayed_rank": null
+      "displayed_rank": null,
+      "max_rank": null
     },
     {
       "k": "p16",
@@ -1688,7 +1798,8 @@
       "y": -758,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_Skill_STB_L_014.webp",
       "title": null,
-      "displayed_rank": null
+      "displayed_rank": null,
+      "max_rank": null
     },
     {
       "k": "p17",
@@ -1704,7 +1815,8 @@
       "y": -6,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_SKILL_Utility_Fortitude.webp",
       "title": null,
-      "displayed_rank": null
+      "displayed_rank": null,
+      "max_rank": null
     },
     {
       "k": "p18",
@@ -1720,7 +1832,8 @@
       "y": -6,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_Skill_STB_U_002.webp",
       "title": null,
-      "displayed_rank": null
+      "displayed_rank": null,
+      "max_rank": null
     },
     {
       "k": "p19",
@@ -1735,7 +1848,8 @@
       "y": -86,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_N_KnockbackHitRatio_pe4.webp",
       "title": null,
-      "displayed_rank": null
+      "displayed_rank": null,
+      "max_rank": null
     },
     {
       "k": "p20",
@@ -1752,7 +1866,8 @@
       "y": 78,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_SKILL_ALL_ALL_UT_003.webp",
       "title": null,
-      "displayed_rank": null
+      "displayed_rank": null,
+      "max_rank": null
     },
     {
       "k": "p21",
@@ -1768,7 +1883,8 @@
       "y": 434,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_SKILL_Utility_Morale.webp",
       "title": null,
-      "displayed_rank": null
+      "displayed_rank": null,
+      "max_rank": null
     },
     {
       "k": "p22",
@@ -1784,7 +1900,8 @@
       "y": 590,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_Skill_STB_L_011.webp",
       "title": null,
-      "displayed_rank": null
+      "displayed_rank": null,
+      "max_rank": null
     },
     {
       "k": "p23",
@@ -1799,7 +1916,8 @@
       "y": 714,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_N_KnockbackHitRatio_pe4.webp",
       "title": null,
-      "displayed_rank": null
+      "displayed_rank": null,
+      "max_rank": null
     },
     {
       "k": "p24",
@@ -1814,7 +1932,8 @@
       "y": 802,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_SKILL_ALL_ALL_UT_003.webp",
       "title": null,
-      "displayed_rank": null
+      "displayed_rank": null,
+      "max_rank": null
     },
     {
       "k": "p25",
@@ -1829,7 +1948,8 @@
       "y": -490,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_N_BlockRatio_pe4.webp",
       "title": null,
-      "displayed_rank": null
+      "displayed_rank": null,
+      "max_rank": null
     },
     {
       "k": "p26",
@@ -1844,7 +1964,8 @@
       "y": -322,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_N_MaxHealthPoints.webp",
       "title": null,
-      "displayed_rank": null
+      "displayed_rank": null,
+      "max_rank": null
     },
     {
       "k": "p27",
@@ -1859,7 +1980,8 @@
       "y": -694,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_SKILL_Utility_Detect.webp",
       "title": null,
-      "displayed_rank": null
+      "displayed_rank": null,
+      "max_rank": null
     },
     {
       "k": "p28",
@@ -1874,7 +1996,8 @@
       "y": -854,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_Skill_STB_W_013.webp",
       "title": null,
-      "displayed_rank": null
+      "displayed_rank": null,
+      "max_rank": null
     },
     {
       "k": "p29",
@@ -1889,7 +2012,8 @@
       "y": -1022,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_Skill_STB_W_002.webp",
       "title": null,
-      "displayed_rank": null
+      "displayed_rank": null,
+      "max_rank": null
     },
     {
       "k": "p30",
@@ -1904,7 +2028,8 @@
       "y": -926,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_N_LeechHitRatio_pe4.webp",
       "title": null,
-      "displayed_rank": null
+      "displayed_rank": null,
+      "max_rank": null
     },
     {
       "k": "p31",
@@ -1919,7 +2044,8 @@
       "y": -502,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_SKILL_Utility_Distortion.webp",
       "title": null,
-      "displayed_rank": null
+      "displayed_rank": null,
+      "max_rank": null
     },
     {
       "k": "p32",
@@ -1934,7 +2060,8 @@
       "y": -514,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_N_UniversalDebuffResistAmount.webp",
       "title": null,
-      "displayed_rank": null
+      "displayed_rank": null,
+      "max_rank": null
     },
     {
       "k": "p33",
@@ -1949,7 +2076,8 @@
       "y": -666,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_SKILL_AR_CR_Q_003.webp",
       "title": null,
-      "displayed_rank": null
+      "displayed_rank": null,
+      "max_rank": null
     },
     {
       "k": "p34",
@@ -1964,7 +2092,8 @@
       "y": -470,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_N_MaxHealthPoints.webp",
       "title": null,
-      "displayed_rank": null
+      "displayed_rank": null,
+      "max_rank": null
     },
     {
       "k": "p35",
@@ -1979,7 +2108,8 @@
       "y": 442,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_N_DefensivePower.webp",
       "title": null,
-      "displayed_rank": null
+      "displayed_rank": null,
+      "max_rank": null
     },
     {
       "k": "p36",
@@ -1994,7 +2124,8 @@
       "y": 268,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_N_WeaponMaxDamage.webp",
       "title": null,
-      "displayed_rank": null
+      "displayed_rank": null,
+      "max_rank": null
     },
     {
       "k": "p37",
@@ -2009,7 +2140,8 @@
       "y": 458,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_SKILL_Utility_Debilitate.webp",
       "title": null,
-      "displayed_rank": null
+      "displayed_rank": null,
+      "max_rank": null
     },
     {
       "k": "p38",
@@ -2024,7 +2156,8 @@
       "y": 486,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_SKILL_EN_SH_U_004.webp",
       "title": null,
-      "displayed_rank": null
+      "displayed_rank": null,
+      "max_rank": null
     },
     {
       "k": "p39",
@@ -2039,7 +2172,8 @@
       "y": 462,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_SKILL_ALL_ALL_UT_002.webp",
       "title": null,
-      "displayed_rank": null
+      "displayed_rank": null,
+      "max_rank": null
     },
     {
       "k": "p40",
@@ -2054,7 +2188,8 @@
       "y": 622,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_SKILL_ALL_ALL_UT_004.webp",
       "title": null,
-      "displayed_rank": null
+      "displayed_rank": null,
+      "max_rank": null
     },
     {
       "k": "p41",
@@ -2069,7 +2204,8 @@
       "y": 650,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_SKILL_Utility_Will.webp",
       "title": null,
-      "displayed_rank": null
+      "displayed_rank": null,
+      "max_rank": null
     },
     {
       "k": "p42",
@@ -2084,7 +2220,8 @@
       "y": 806,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_Skill_STB_U_002.webp",
       "title": null,
-      "displayed_rank": null
+      "displayed_rank": null,
+      "max_rank": null
     },
     {
       "k": "p43",
@@ -2099,7 +2236,8 @@
       "y": 906,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_Skill_STB_L_016.webp",
       "title": null,
-      "displayed_rank": null
+      "displayed_rank": null,
+      "max_rank": null
     },
     {
       "k": "p44",
@@ -2114,7 +2252,8 @@
       "y": 990,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_N_AbsorbAdditionalMeleeOffensivePower.webp",
       "title": null,
-      "displayed_rank": null
+      "displayed_rank": null,
+      "max_rank": null
     },
     {
       "k": "p45",
@@ -2129,7 +2268,8 @@
       "y": -2,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_N_AdditionalPeriodicDamageAmount.webp",
       "title": null,
-      "displayed_rank": null
+      "displayed_rank": null,
+      "max_rank": null
     },
     {
       "k": "p46",
@@ -2144,7 +2284,8 @@
       "y": -170,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_N_DebuffHitRatio_pe4.webp",
       "title": null,
-      "displayed_rank": null
+      "displayed_rank": null,
+      "max_rank": null
     },
     {
       "k": "p47",
@@ -2159,7 +2300,8 @@
       "y": 6,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_SKILL_ALL_ALL_UT_005.webp",
       "title": null,
-      "displayed_rank": null
+      "displayed_rank": null,
+      "max_rank": null
     },
     {
       "k": "p48",
@@ -2174,7 +2316,8 @@
       "y": 182,
       "icon": "https://gamingwithdaopa.ellatha.com/eotu/wp-content/plugins/embers-of-the-uncrowned-toolkit/assets/img/talents/TT_S_SKILL_MB_SS_Q_002.webp",
       "title": null,
-      "displayed_rank": null
+      "displayed_rank": null,
+      "max_rank": null
     }
   ],
   "edges": [
