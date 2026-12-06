@@ -47,3 +47,7 @@ Broadest documented mechanic coverage and best solo/group candidate. One-rank sp
 
 ## Validation
 Budget: arithmetic 24 at assumed 1/rank. Exact costs and req/ban/gate are unverified; not certified legal. Confidence: medium for synergy rationale, low for legality/optimization.
+
+
+## Audit correction — skill unlocks (2026-12-06; supersedes earlier panel/allocation)
+The earlier panel was internally inconsistent: it listed skills granted by talent nodes not present in the allocation. Corrected 24-rank candidate (all ranks provisionally cost 1; legality still unverified): **add 7 New Skill: Thunderstroke, 26 Enhance Skill: Blade Lightning, 45 New Skill: Spell Awakening**; remove prior ranks **50 Thundercloud, 93 Might of Persistence, 94 Lightning Frenzy**. Revised total remains 24. Retain 68 Lightning Javelin, 63 Lightning Volley and 81 Enhance Skill: Sonic Javelin II. Six-slot panel now explicitly maps unlocks: Lightning Javelin (68), Lightning Volley (63), Thunderstroke (7), Blade Lightning (26), Sonic Javelin II (81), Spell Awakening (45). Note 68/81 are named “Enhance Skill” nodes, not proof of base-skill availability; exact equip behavior requires in-game confirmation. No evidence yet establishes whether enhanced variant replaces a base skill slot or whether all six can coexist.
