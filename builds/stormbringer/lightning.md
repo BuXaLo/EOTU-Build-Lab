@@ -40,3 +40,7 @@ Wind/Typhoon/Resonance ranks (81–93 except 86) excluded to concentrate points 
 
 ## Validation
 24 arithmetic points under 1/rank assumption. Actual budget, rank costs, requirements and legal unlock order unverified. Confidence: medium-high synergy, low legality/optimality.
+
+
+## Audit correction — skill unlocks (2026-12-06; supersedes earlier panel/allocation)
+Earlier panel omitted its unlock talents. Corrected 24-rank candidate: **add 7 Thunderstroke, 26 Blade Lightning, 45 Spell Awakening**; remove **one rank from 86 Airflow Attunement** (2→1), **94 Lightning Frenzy**, and **95 Overload Mastery**. Revised total 24 at provisional 1 point/rank. Panel maps to nodes 68 Lightning Javelin, 63 Lightning Volley, 7 Thunderstroke, 26 Blade Lightning, 81 Sonic Javelin II enhancement, 45 Spell Awakening. Nodes 68/81 are “Enhance Skill”; base-skill availability and replacement/equip semantics remain unverified. The six-slot coexistence is not proven.
