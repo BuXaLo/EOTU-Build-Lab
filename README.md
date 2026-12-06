@@ -58,3 +58,7 @@
 ## Кандидатные сборки Stormbringer
 
 Подготовлены три обсуждаемых PvE-кандидата на целевые 24 ранга: [Hybrid](builds/stormbringer/hybrid.md), [Lightning](builds/stormbringer/lightning.md), [Wind/Resonance](builds/stormbringer/wind-resonance.md). Их статус предварительный: стоимость ранга 1 принята по умолчанию, если нет `lv[].c`; требования валидатора не восстановлены, поэтому легальность не заявляется. PvE Sigil и PvP Crimson Sigil не смешиваются.
+
+
+## Статус аудита Stormbringer (2026-12-06)
+Проведён аудит согласованности talent nodes и заявленных панелей; файлы билдов содержат audit correction с пересмотренными 24-rank кандидатами. Это **не подтверждённые игровые билды**: точные req/mode/ban/gate, rank costs и бюджет отсутствуют в локальном JSON; базовая доступность/замещение улучшенных навыков и одновременная экипировка шести навыков не установлены. Utility roster PvE не подтверждён, поэтому панели неполные. Подробности — в [исследовании](research/builds/stormbringer-pve-level25-build-study.md).
