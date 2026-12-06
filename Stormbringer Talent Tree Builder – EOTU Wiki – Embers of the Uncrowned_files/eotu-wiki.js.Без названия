@@ -1,0 +1,19 @@
+/*! EOTU wiki (embers-of-the-uncrowned-toolkit): icon fallback. A missing icon image falls back to its Font Awesome glyph. */
+(function () {
+	'use strict';
+	function broken(img) {
+		var box = img.parentNode;
+		if (box && box.classList) { box.classList.remove('eotu-ico--img'); box.classList.add('is-broken'); }
+		img.parentNode && img.parentNode.removeChild(img);
+	}
+	document.addEventListener('error', function (e) {
+		var t = e.target;
+		if (t && t.tagName === 'IMG' && t.classList.contains('eotu-ico__img')) { broken(t); }
+	}, true);
+	function sweep() {
+		Array.prototype.forEach.call(document.querySelectorAll('img.eotu-ico__img'), function (img) {
+			if (img.complete && img.naturalWidth === 0) { broken(img); }
+		});
+	}
+	if (document.readyState === 'complete') { sweep(); } else { window.addEventListener('load', sweep); }
+})();

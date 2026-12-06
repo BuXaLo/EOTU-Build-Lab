@@ -1,0 +1,599 @@
+/*!
+ * EOTU Talent Tree Builder (0.3.12). Vanilla JS, no dependencies.
+ * Draws the in-game talent layout as SVG (pan/zoom), enforces the game rules
+ * (ranks, prerequisites all/any, mutually exclusive talents, level gates and the
+ * two point currencies) and keeps the build in the URL (?b=...). Nothing is stored server-side.
+ */
+(function (root) {
+	'use strict';
+
+	/* ------------------------------------------------------------------ rules (pure, unit-tested) */
+	var Rules = {
+		index: function (data) {
+			var by = {}, deps = {}, banners = {};
+			data.nodes.forEach(function (n) { by[n.k] = n; deps[n.k] = []; banners[n.k] = []; });
+			data.nodes.forEach(function (n) {
+				(n.req || []).forEach(function (r) { if (deps[r[0]]) { deps[r[0]].push(n.k); } });
+				(n.ban || []).forEach(function (b) { if (banners[b[0]]) { banners[b[0]].push([n.k, b[1]]); } });
+			});
+			return { data: data, by: by, deps: deps, banners: banners, order: data.nodes.map(function (n) { return n.k; }) };
+		},
+		rank: function (ranks, k) { return ranks[k] || 0; },
+		cost: function (n, upto) {
+			var c = 0;
+			for (var i = 0; i < upto; i++) { c += (n.lv[i] && n.lv[i].c) || 1; }
+			return c;
+		},
+		total: function (data, tree, opts) {
+			var lv = Math.max(1, Math.min(opts.level || data.max_level, data.max_level));
+			var t = (data.income[tree] || [])[lv - 1] || 0;
+			(data.bonus || []).forEach(function (b, i) { if (b.cur === tree && opts.bonus && opts.bonus[i]) { t += b.amount; } });
+			return t + Math.max(0, (opts.extra && opts.extra[tree]) || 0);
+		},
+		spent: function (ix, ranks, tree) {
+			var s = 0;
+			ix.data.nodes.forEach(function (n) { if (n.tree === tree && ranks[n.k]) { s += Rules.cost(n, ranks[n.k]); } });
+			return s;
+		},
+		reqOk: function (n, ranks) {
+			if (!n.req || !n.req.length) { return true; }
+			var f = function (r) { return Rules.rank(ranks, r[0]) >= r[1]; };
+			return n.mode === 'any' ? n.req.some(f) : n.req.every(f);
+		},
+		/* Talents that block n (mutually exclusive picks already learned). */
+		blockers: function (ix, n, ranks, newRank) {
+			var out = [];
+			(n.ban || []).forEach(function (b) { if (Rules.rank(ranks, b[0]) >= b[1]) { out.push(b[0]); } });
+			(ix.banners[n.k] || []).forEach(function (b) { if (Rules.rank(ranks, b[0]) > 0 && newRank >= b[1] && out.indexOf(b[0]) < 0) { out.push(b[0]); } });
+			return out;
+		},
+		canAdd: function (ix, k, ranks, opts) {
+			var n = ix.by[k];
+			if (!n) { return 'unknown'; }
+			var r = Rules.rank(ranks, k);
+			if (r >= n.max) { return 'max'; }
+			if (n.gate > (opts.level || ix.data.max_level)) { return 'level'; }
+			if (!Rules.reqOk(n, ranks)) { return 'req'; }
+			if (Rules.blockers(ix, n, ranks, r + 1).length) { return 'ban'; }
+			var c = (n.lv[r] && n.lv[r].c) || 1;
+			if (Rules.spent(ix, ranks, n.tree) + c > Rules.total(ix.data, n.tree, opts)) { return 'points'; }
+			return '';
+		},
+		canRemove: function (ix, k, ranks) {
+			var r = Rules.rank(ranks, k);
+			if (r <= 0) { return 'zero'; }
+			var next = Object.assign({}, ranks);
+			next[k] = r - 1;
+			var bad = (ix.deps[k] || []).filter(function (d) { return Rules.rank(next, d) > 0 && !Rules.reqOk(ix.by[d], next); });
+			return bad.length ? 'needed' : '';
+		},
+		/* Drops talents that are no longer valid (level gate, prerequisites, exclusions), repeatedly. */
+		prune: function (ix, ranks, opts) {
+			var out = Object.assign({}, ranks), removed = 0, changed = true;
+			while (changed) {
+				changed = false;
+				ix.order.forEach(function (k) {
+					var n = ix.by[k], r = out[k] || 0;
+					if (!r) { return; }
+					if (r > n.max) { out[k] = n.max; changed = true; }
+					var others = Object.assign({}, out); delete others[k];
+					if (n.gate > (opts.level || ix.data.max_level) || !Rules.reqOk(n, out) || Rules.blockers(ix, n, others, out[k]).length) {
+						delete out[k]; removed++; changed = true;
+					}
+				});
+			}
+			return { ranks: out, removed: removed };
+		},
+		encode: function (ix, ranks) {
+			var s = '', o = ix.order;
+			for (var i = 0; i < o.length; i += 2) {
+				var a = Math.min(5, ranks[o[i]] || 0), b = i + 1 < o.length ? Math.min(5, ranks[o[i + 1]] || 0) : 0;
+				s += (a * 6 + b).toString(36);
+			}
+			return '1' + s.replace(/0+$/, '');
+		},
+		decode: function (ix, str) {
+			var out = {}, o = ix.order;
+			if (typeof str !== 'string' || str.charAt(0) !== '1' || !/^[0-9a-z]*$/.test(str.slice(1))) { return out; }
+			str = str.slice(1);
+			for (var j = 0; j < str.length && j * 2 < o.length; j++) {
+				var v = parseInt(str.charAt(j), 36), a = Math.floor(v / 6), b = v % 6;
+				if (a) { out[o[j * 2]] = Math.min(a, ix.by[o[j * 2]].max); }
+				if (b && j * 2 + 1 < o.length) { out[o[j * 2 + 1]] = Math.min(b, ix.by[o[j * 2 + 1]].max); }
+			}
+			return out;
+		},
+		fmtStat: function (kind, v) {
+			if (/_pe4$/.test(kind)) { return (Math.round(v) / 100).toFixed(2).replace(/\.?0+$/, '') + '%'; }
+			return Math.round(v).toLocaleString('en-US');
+		},
+		stats: function (ix, ranks) {
+			var sum = {}, order = [];
+			ix.order.forEach(function (k) {
+				var r = ranks[k] || 0, l = r ? ix.by[k].lv[r - 1] : null;
+				(l && l.s || []).forEach(function (s) { if (!(s[0] in sum)) { sum[s[0]] = 0; order.push(s[0]); } sum[s[0]] += s[1]; });
+			});
+			return order.map(function (k) { return [k, sum[k]]; });
+		}
+	};
+	if (typeof module !== 'undefined' && module.exports) { module.exports = Rules; }
+	if (typeof document === 'undefined') { return; }
+	root.EotuTalentRules = Rules;
+
+	/* ------------------------------------------------------------------ view */
+	var NS = 'http://www.w3.org/2000/svg';
+	var R = { start: 96, hub: 60, special: 54, small: 34 };
+	var HEX = (function () { var p = []; for (var i = 0; i < 6; i++) { var a = Math.PI / 180 * (60 * i - 90); p.push((0.5 + 0.5 * Math.cos(a)).toFixed(4) + ',' + (0.5 + 0.5 * Math.sin(a)).toFixed(4)); } return p.join(' '); })();
+	var uid = 0;
+
+	function el(tag, attrs, parent) {
+		var e = document.createElementNS(NS, tag);
+		for (var a in attrs) { if (Object.prototype.hasOwnProperty.call(attrs, a)) { e.setAttribute(a, attrs[a]); } }
+		if (parent) { parent.appendChild(e); }
+		return e;
+	}
+	function esc(s) { return String(s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
+	/* Generator markup only: <b class>, <span class data-k>, <br>. Anything else is dropped. */
+	function safe(html) {
+		return String(html || '').replace(/<(\/?)([a-z]+)([^>]*)>/gi, function (m, close, tag, attrs) {
+			tag = tag.toLowerCase();
+			if (tag === 'br') { return '<br>'; }
+			if (tag !== 'b' && tag !== 'span') { return ''; }
+			if (close) { return '</' + tag + '>'; }
+			var cls = /class="([a-z ]{1,20})"/.exec(attrs), dk = /data-k="([A-Za-z0-9_]{1,80})"/.exec(attrs);
+			return '<' + tag + (cls ? ' class="' + cls[1] + '"' : '') + (dk ? ' data-k="' + dk[1] + '"' : '') + '>';
+		});
+	}
+	function plain(html) { return String(html || '').replace(/<br>/g, ' ').replace(/<[^>]*>/g, ''); }
+	function fill(tpl, v) { return String(tpl || '').replace('{0}', v); }
+
+	function Builder(box) {
+		this.box = box;
+		this.stage = box.querySelector('.eotu-tt__stage');
+		this.rest = box.getAttribute('data-rest');
+		this.isPage = box.getAttribute('data-page') === '1';
+		this.base = box.getAttribute('data-base');
+		this.ranks = {};
+		this.opts = { level: 0, bonus: {}, extra: { pve: 0, pvp: 0 } };
+		this.view = { s: 0.3, x: 0, y: 0 };
+		this.sel = null;
+		this.id = 'tt' + (++uid);
+		this.bind();
+		var q = new URLSearchParams(window.location.search);
+		this.load(box.getAttribute('data-class'), q);
+	}
+
+	Builder.prototype.q = function (sel) { return this.box.querySelector(sel); };
+
+	Builder.prototype.load = function (slug, q) {
+		var self = this;
+		self.stage.classList.add('is-loading');
+		fetch(this.rest + encodeURIComponent(slug), { credentials: 'omit' }).then(function (r) {
+			if (!r.ok) { throw new Error('HTTP ' + r.status); }
+			return r.json();
+		}).then(function (data) {
+			self.slug = slug;
+			self.box.setAttribute('data-class', slug);
+			self.data = data;
+			self.ix = Rules.index(data);
+			self.opts.level = data.max_level;
+			(data.bonus || []).forEach(function (b, i) { self.opts.bonus[i] = true; });
+			self.ranks = {};
+			if (q) {
+				var lv = parseInt(q.get('lv'), 10);
+				if (lv >= 1 && lv <= data.max_level) { self.opts.level = lv; }
+				if (q.get('q') === '0') { self.opts.bonus = {}; }
+				self.opts.extra.pve = Math.max(0, Math.min(99, parseInt(q.get('xe'), 10) || 0));
+				self.opts.extra.pvp = Math.max(0, Math.min(99, parseInt(q.get('xp'), 10) || 0));
+				if (q.get('b')) { self.ranks = Rules.prune(self.ix, Rules.decode(self.ix, q.get('b')), self.opts).ranks; }
+			}
+			self.syncControls();
+			self.draw();
+			self.fit(false);
+			self.update(false);
+			self.stage.classList.remove('is-loading');
+			var ld = self.q('.eotu-tt__loading'); if (ld) { ld.hidden = true; }
+		}).catch(function () {
+			var ld = self.q('.eotu-tt__loading');
+			if (ld) { ld.textContent = 'The talent tree could not be loaded. Please reload the page.'; }
+		});
+	};
+
+	Builder.prototype.syncControls = function () {
+		var self = this;
+		var lvl = this.q('[data-tt="level"]'); if (lvl) { lvl.value = String(this.opts.level); }
+		this.box.querySelectorAll('[data-tt="bonus"]').forEach(function (c) { c.checked = !!self.opts.bonus[c.getAttribute('data-i')]; });
+		this.box.querySelectorAll('[data-tt="extra"]').forEach(function (c) { c.value = String(self.opts.extra[c.getAttribute('data-tree')] || 0); });
+		this.box.querySelectorAll('.eotu-tt__classes a').forEach(function (a) {
+			var on = a.getAttribute('data-cls') === self.slug;
+			a.classList.toggle('is-current', on);
+			if (on) { a.setAttribute('aria-current', 'page'); } else { a.removeAttribute('aria-current'); }
+		});
+	};
+
+	Builder.prototype.bind = function () {
+		var self = this, st = this.stage;
+		this.box.addEventListener('change', function (e) {
+			var t = e.target, w = t.getAttribute && t.getAttribute('data-tt');
+			if (!self.data || !w) { return; }
+			if (w === 'level') { self.opts.level = parseInt(t.value, 10) || self.data.max_level; }
+			if (w === 'bonus') { self.opts.bonus[t.getAttribute('data-i')] = t.checked; }
+			if (w === 'extra') { self.opts.extra[t.getAttribute('data-tree')] = Math.max(0, Math.min(99, parseInt(t.value, 10) || 0)); }
+			var p = Rules.prune(self.ix, self.ranks, self.opts);
+			self.ranks = p.ranks;
+			if (p.removed) { self.toast(p.removed + (p.removed === 1 ? ' talent was' : ' talents were') + ' removed (level requirement).'); }
+			self.update(true);
+		});
+		this.box.addEventListener('click', function (e) {
+			var b = e.target.closest('[data-tt], .eotu-tt__classes a');
+			if (!b || !self.box.contains(b)) { return; }
+			if (b.matches('.eotu-tt__classes a')) {
+				e.preventDefault();
+				var c = b.getAttribute('data-cls');
+				if (c && c !== self.slug) {
+					self.sel = null;
+					if (self.isPage && window.history.pushState) { window.history.pushState({}, '', self.base + c + '/'); }
+					self.load(c, null);
+				}
+				return;
+			}
+			var w = b.getAttribute('data-tt');
+			if (w === 'zin') { self.zoom(1.25); } else if (w === 'zout') { self.zoom(0.8); } else if (w === 'fit') { self.fit(true); }
+			else if (w === 'reset-pve' || w === 'reset-pvp') { self.resetTree(w.slice(6)); }
+			else if (w === 'share') { self.share(); }
+			else if (w === 'plus' && self.sel) { self.add(self.sel); }
+			else if (w === 'minus' && self.sel) { self.remove(self.sel); }
+			else if (w === 'close') { self.select(null); }
+		});
+		window.addEventListener('popstate', function () {
+			var m = new RegExp('/talents/([a-z-]+)/?$').exec(window.location.pathname);
+			if (self.isPage && m && m[1] !== self.slug) { self.load(m[1], new URLSearchParams(window.location.search)); }
+		});
+		/* pan / zoom / pick */
+		var pts = {}, drag = null, pinch = null;
+		st.addEventListener('contextmenu', function (e) { if (e.target.closest('.tt-node')) { e.preventDefault(); } });
+		st.addEventListener('wheel', function (e) {
+			if (!self.data) { return; }
+			e.preventDefault();
+			var r = self.svg.getBoundingClientRect();
+			self.zoom(e.deltaY < 0 ? 1.15 : 1 / 1.15, e.clientX - r.left, e.clientY - r.top);
+		}, { passive: false });
+		st.addEventListener('pointerdown', function (e) {
+			if (!self.svg || e.target.closest('button, .eotu-tt__points, .eotu-tt__zoom')) { return; }
+			pts[e.pointerId] = { x: e.clientX, y: e.clientY };
+			var ids = Object.keys(pts);
+			if (ids.length === 1) { drag = { x: e.clientX, y: e.clientY, vx: self.view.x, vy: self.view.y, moved: false, node: e.target.closest('.tt-node') }; }
+			if (ids.length === 2) {
+				var a = pts[ids[0]], b = pts[ids[1]];
+				pinch = { d: Math.hypot(a.x - b.x, a.y - b.y), s: self.view.s }; if (drag) { drag.moved = true; }
+			}
+		});
+		st.addEventListener('pointermove', function (e) {
+			if (pts[e.pointerId]) { pts[e.pointerId] = { x: e.clientX, y: e.clientY }; }
+			var ids = Object.keys(pts);
+			if (pinch && ids.length === 2) {
+				var a = pts[ids[0]], b = pts[ids[1]], r = self.svg.getBoundingClientRect();
+				var f = (pinch.s * Math.hypot(a.x - b.x, a.y - b.y) / pinch.d) / self.view.s;
+				self.zoom(f, (a.x + b.x) / 2 - r.left, (a.y + b.y) / 2 - r.top);
+				return;
+			}
+			if (drag && ids.length === 1) {
+				var dx = e.clientX - drag.x, dy = e.clientY - drag.y;
+				if (!drag.moved && Math.abs(dx) + Math.abs(dy) > 6) { drag.moved = true; st.setPointerCapture && st.setPointerCapture(e.pointerId); self.hideTip(); }
+				if (drag.moved) { self.view.x = drag.vx + dx; self.view.y = drag.vy + dy; self.apply(); }
+			}
+		});
+		var end = function (e) {
+			var d = drag;
+			delete pts[e.pointerId];
+			if (Object.keys(pts).length < 2) { pinch = null; }
+			if (!Object.keys(pts).length) { drag = null; }
+			if (e.type !== 'pointerup' || !d || d.moved || !d.node) { return; }
+			var k = d.node.getAttribute('data-k');
+			if (e.pointerType === 'touch' || e.pointerType === 'pen') { self.select(k); return; }
+			if (e.button === 2 || e.shiftKey) { self.remove(k); } else if (e.button === 0) { self.add(k); }
+			self.select(k, true);
+		};
+		st.addEventListener('pointerup', end);
+		st.addEventListener('pointercancel', end);
+		st.addEventListener('pointerover', function (e) {
+			var n = e.target.closest && e.target.closest('.tt-node');
+			if (n && e.pointerType === 'mouse') { self.showTip(n.getAttribute('data-k'), e); }
+		});
+		st.addEventListener('pointerout', function (e) {
+			var n = e.target.closest && e.target.closest('.tt-node');
+			if (n && (!e.relatedTarget || !n.contains(e.relatedTarget))) { self.hideTip(); }
+		});
+		st.addEventListener('pointermove', function (e) { if (self.tipK && e.pointerType === 'mouse') { self.placeTip(e); } });
+		st.addEventListener('keydown', function (e) {
+			var m = { ArrowLeft: [60, 0], ArrowRight: [-60, 0], ArrowUp: [0, 60], ArrowDown: [0, -60] }[e.key];
+			if (m) { self.view.x += m[0]; self.view.y += m[1]; self.apply(); e.preventDefault(); }
+			if (e.key === '+' || e.key === '=') { self.zoom(1.2); }
+			if (e.key === '-') { self.zoom(1 / 1.2); }
+		});
+		window.addEventListener('resize', function () { if (self.data) { self.apply(); } });
+	};
+
+	Builder.prototype.draw = function () {
+		var d = this.data, self = this;
+		if (this.svg) { this.svg.remove(); }
+		var svg = el('svg', { class: 'eotu-tt__svg', role: 'img', 'aria-label': d.name + ' talent tree' });
+		var defs = el('defs', {}, svg);
+		var cc = el('clipPath', { id: this.id + '-c', clipPathUnits: 'objectBoundingBox' }, defs); el('circle', { cx: 0.5, cy: 0.5, r: 0.5 }, cc);
+		var hc = el('clipPath', { id: this.id + '-h', clipPathUnits: 'objectBoundingBox' }, defs); el('polygon', { points: HEX }, hc);
+		var g = el('g', { class: 'tt-world' }, svg);
+		/* region captions */
+		var b = d.bounds, start = this.ix.by['1'];
+		if (start) {
+			el('text', { class: 'tt-region', x: start.x + 260, y: b[1] - 60 }, g).textContent = 'PvE · ' + d.currencies.pve.name;
+			el('text', { class: 'tt-region tt-region--pvp', x: start.x - 420, y: b[1] - 60, 'text-anchor': 'end' }, g).textContent = d.currencies.pvp.name + ' · PvP';
+		}
+		var eg = el('g', { class: 'tt-edges' }, g);
+		this.edgeEls = d.edges.map(function (e) {
+			var a = self.ix.by[e[0]], c = self.ix.by[e[1]];
+			return { a: e[0], b: e[1], el: el('line', { x1: a.x, y1: a.y, x2: c.x, y2: c.y, class: 'tt-edge tt-' + c.tree }, eg) };
+		});
+		var ng = el('g', { class: 'tt-nodes' }, g);
+		this.nodeEls = {};
+		d.nodes.forEach(function (n) {
+			var r = R[n.shape] || R.small;
+			var ge = el('g', { class: 'tt-node tt-' + n.shape + ' tt-' + n.tree, 'data-k': n.k, transform: 'translate(' + n.x + ',' + n.y + ')' }, ng);
+			var hex = n.shape === 'special';
+			if (hex) {
+				var pts = []; for (var i = 0; i < 6; i++) { var a2 = Math.PI / 180 * (60 * i - 90); pts.push((r * Math.cos(a2)).toFixed(1) + ',' + (r * Math.sin(a2)).toFixed(1)); }
+				el('polygon', { class: 'tt-ring', points: pts.join(' ') }, ge);
+			} else {
+				el('circle', { class: 'tt-ring', r: r }, ge);
+			}
+			var ir = r * (n.shape === 'small' ? 0.8 : 0.86);
+			if (n.i) {
+				el('image', { href: d.icon_base + n.i, x: -ir, y: -ir, width: ir * 2, height: ir * 2, 'clip-path': 'url(#' + self.id + (hex ? '-h' : '-c') + ')', preserveAspectRatio: 'xMidYMid slice' }, ge);
+			} else {
+				el('text', { class: 'tt-glyph', 'text-anchor': 'middle', dy: '0.35em', 'font-size': r }, ge).textContent = '\uf005';
+			}
+			el('circle', { class: 'tt-shade', r: r }, ge);
+			var lk = el('g', { class: 'tt-lock' }, ge);
+			el('circle', { r: r * 0.42 }, lk);
+			el('text', { 'text-anchor': 'middle', dy: '0.36em', 'font-size': r * 0.46 }, lk).textContent = '\uf023';
+			if (n.gate > 0) { el('text', { class: 'tt-gate', 'text-anchor': 'middle', y: -r - 12, 'font-size': Math.max(22, r * 0.42) }, ge).textContent = fill(d.captions.lv, n.gate); }
+			var pill = el('g', { class: 'tt-pill', transform: 'translate(0,' + (r + 4) + ')' }, ge);
+			var fs = Math.max(20, r * 0.42);
+			el('rect', { x: -fs * 1.25, y: -fs * 0.55, width: fs * 2.5, height: fs * 1.1, rx: fs * 0.55 }, pill);
+			var t = el('text', { 'text-anchor': 'middle', dy: '0.35em', 'font-size': fs }, pill);
+			el('title', {}, ge).textContent = plain(n.n);
+			self.nodeEls[n.k] = { g: ge, t: t };
+		});
+		svg.appendChild(g);
+		this.world = g;
+		this.svg = svg;
+		this.stage.insertBefore(svg, this.stage.firstChild);
+	};
+
+	Builder.prototype.apply = function () {
+		if (this.world) { this.world.setAttribute('transform', 'translate(' + this.view.x.toFixed(1) + ',' + this.view.y.toFixed(1) + ') scale(' + this.view.s.toFixed(4) + ')'); }
+	};
+
+	Builder.prototype.zoom = function (f, cx, cy) {
+		if (!this.svg) { return; }
+		var r = this.svg.getBoundingClientRect();
+		if (cx === undefined) { cx = r.width / 2; cy = r.height / 2; }
+		var s = Math.max(0.06, Math.min(2.5, this.view.s * f));
+		f = s / this.view.s;
+		this.view.x = cx - (cx - this.view.x) * f;
+		this.view.y = cy - (cy - this.view.y) * f;
+		this.view.s = s;
+		this.apply();
+	};
+
+	/* all=true: whole tree; otherwise the PvE side around the start node (like the game opens). */
+	Builder.prototype.fit = function (all) {
+		var r = this.svg.getBoundingClientRect(), b = this.data.bounds, st = this.ix.by['1'];
+		var x0 = b[0] - 140, x1 = b[2] + 140, y0 = b[1] - 160, y1 = b[3] + 140;
+		if (!all && st && r.width > 700) { x0 = st.x - 260; }
+		if (!all && st && r.width <= 700) {
+			/* narrow screens: fit the height and start at the start node (the tree pans sideways) */
+			var sm = Math.min(0.3, r.height / (y1 - y0));
+			this.view.s = sm;
+			this.view.x = r.width * 0.3 - st.x * sm;
+			this.view.y = (r.height - (y1 - y0) * sm) / 2 - y0 * sm;
+			this.apply();
+			return;
+		}
+		var s = Math.min(r.width / (x1 - x0), r.height / (y1 - y0));
+		this.view.s = s;
+		this.view.x = (r.width - (x1 - x0) * s) / 2 - x0 * s;
+		this.view.y = (r.height - (y1 - y0) * s) / 2 - y0 * s;
+		this.apply();
+	};
+
+	Builder.prototype.add = function (k) {
+		var why = Rules.canAdd(this.ix, k, this.ranks, this.opts);
+		if (why) { this.flash(k, why); return; }
+		this.ranks[k] = (this.ranks[k] || 0) + 1;
+		this.update(true);
+	};
+	Builder.prototype.remove = function (k) {
+		var why = Rules.canRemove(this.ix, k, this.ranks);
+		if (why) { if (why === 'needed') { this.flash(k, 'needed'); } return; }
+		this.ranks[k] -= 1;
+		if (!this.ranks[k]) { delete this.ranks[k]; }
+		this.update(true);
+	};
+	Builder.prototype.resetTree = function (tree) {
+		var self = this;
+		Object.keys(this.ranks).forEach(function (k) { if (self.ix.by[k].tree === tree) { delete self.ranks[k]; } });
+		this.update(true);
+	};
+
+	var WHY = { level: 'Character level too low', req: 'Learn the linked talent first', ban: 'Cannot be learned together with a chosen talent', points: 'Not enough points', max: 'Maximum level reached', needed: 'Another learned talent depends on this one' };
+	Builder.prototype.flash = function (k, why) {
+		var e = this.nodeEls[k];
+		if (e) { e.g.classList.remove('is-denied'); void e.g.getBoundingClientRect(); e.g.classList.add('is-denied'); }
+		this.toast(WHY[why] || '');
+	};
+	Builder.prototype.toast = function (msg) {
+		if (!msg) { return; }
+		var t = this.q('.eotu-tt__toast');
+		if (!t) { t = document.createElement('div'); t.className = 'eotu-tt__toast'; t.setAttribute('role', 'status'); this.stage.appendChild(t); }
+		t.textContent = msg; t.classList.add('is-on');
+		clearTimeout(this.tt); this.tt = setTimeout(function () { t.classList.remove('is-on'); }, 2200);
+	};
+
+	Builder.prototype.state = function (k) {
+		var n = this.ix.by[k], r = this.ranks[k] || 0;
+		if (n.gate > this.opts.level) { return 'locked'; }
+		if (r >= n.max) { return 'maxed'; }
+		if (r > 0) { return 'learned'; }
+		if (!Rules.reqOk(n, this.ranks) || Rules.blockers(this.ix, n, this.ranks, 1).length) { return 'blocked'; }
+		return 'open';
+	};
+
+	Builder.prototype.update = function (push) {
+		var self = this, d = this.data;
+		d.nodes.forEach(function (n) {
+			var e = self.nodeEls[n.k], r = self.ranks[n.k] || 0, s = self.state(n.k);
+			e.g.setAttribute('class', 'tt-node tt-' + n.shape + ' tt-' + n.tree + ' is-' + s + (r > 0 ? ' is-on' : '') + (self.sel === n.k ? ' is-sel' : '') + (s === 'open' && Rules.canAdd(self.ix, n.k, self.ranks, self.opts) === '' ? ' is-next' : ''));
+			e.t.textContent = r + '/' + n.max;
+		});
+		this.edgeEls.forEach(function (e) {
+			var on = (self.ranks[e.b] || 0) > 0, ok = Rules.rank(self.ranks, e.a) > 0;
+			e.el.setAttribute('class', 'tt-edge tt-' + self.ix.by[e.b].tree + (on ? ' is-on' : (ok ? ' is-ok' : '')));
+		});
+		['pve', 'pvp'].forEach(function (t) {
+			var tot = Rules.total(d, t, self.opts), sp = Rules.spent(self.ix, self.ranks, t), b = self.q('[data-tt="pt-' + t + '"]');
+			if (b) { b.textContent = (tot - sp) + '/' + tot; b.classList.toggle('is-over', sp > tot); }
+		});
+		this.summary();
+		if (this.sel) { this.panel(); }
+		if (this.tipK) { this.tipEl.innerHTML = this.card(this.tipK, false); }
+		if (push) { this.pushUrl(); }
+	};
+
+	Builder.prototype.url = function () {
+		var p = new URLSearchParams();
+		var code = Rules.encode(this.ix, this.ranks);
+		if (code.length > 1) { p.set('b', code); }
+		if (this.opts.level !== this.data.max_level) { p.set('lv', String(this.opts.level)); }
+		if ((this.data.bonus || []).length && !this.opts.bonus[0]) { p.set('q', '0'); }
+		if (this.opts.extra.pve) { p.set('xe', String(this.opts.extra.pve)); }
+		if (this.opts.extra.pvp) { p.set('xp', String(this.opts.extra.pvp)); }
+		var qs = p.toString();
+		var path = this.isPage ? this.base + this.slug + '/' : window.location.pathname;
+		return path + (qs ? '?' + qs : '') + (this.isPage ? '' : window.location.hash);
+	};
+	Builder.prototype.pushUrl = function () {
+		if (window.history.replaceState) { window.history.replaceState({}, '', this.url()); }
+	};
+	Builder.prototype.share = function () {
+		var u = new URL(this.url(), window.location.href).href, self = this;
+		var done = function () { self.toast('Build link copied'); };
+		if (navigator.clipboard && navigator.clipboard.writeText) { navigator.clipboard.writeText(u).then(done, function () { window.prompt('Build link', u); }); } else { window.prompt('Build link', u); }
+	};
+
+	Builder.prototype.levelLines = function (n, l) {
+		if (!l) { return ''; }
+		var names = this.data.stat_names || {}, h = '';
+		var showT = l.t && (!(l.s && l.s.length) || l.k !== 'Stat' || n.shape === 'special');
+		if (showT) { h += '<p class="tt-c__fx">' + safe(l.t) + '</p>'; }
+		if (l.fx && !/\d/.test(plain(l.t))) { h += '<p class="tt-c__fx">' + safe(l.fx) + '</p>'; }
+		if (l.s && l.s.length) {
+			h += '<dl class="tt-c__stats">' + l.s.map(function (s) { return '<div><dt>' + esc(names[s[0]] || '') + '</dt><dd>' + esc(Rules.fmtStat(s[0], s[1])) + '</dd></div>'; }).join('') + '</dl>';
+		}
+		return h;
+	};
+
+	Builder.prototype.card = function (k, panel) {
+		var n = this.ix.by[k], d = this.data, c = d.captions, r = this.ranks[k] || 0, self = this;
+		var cur = d.currencies[n.tree], h = '<div class="tt-c tt-c--' + n.tree + (r ? ' is-on' : '') + '">';
+		h += '<div class="tt-c__head"><span class="tt-c__ico tt-c__ico--' + n.shape + '">' + (n.i ? '<img src="' + esc(d.icon_base + n.i) + '" alt="" width="40" height="40">' : '<i class="fa fa-star" aria-hidden="true"></i>') + '</span>';
+		h += '<div><div class="tt-c__name">' + safe(n.n) + '</div><div class="tt-c__lv">' + esc(fill(c.lv, r || 1)) + (n.max > 1 ? ' <span>(' + r + '/' + n.max + ')</span>' : '') + '</div></div></div>';
+		if (n.d) { h += '<p class="tt-c__desc">' + esc(n.d) + '</p>'; }
+		h += '<span class="tt-c__tag">' + esc(n.tag) + '</span>';
+		h += this.levelLines(n, n.lv[Math.max(0, r - 1)]);
+		if (r > 0 && r < n.max) { h += '<p class="tt-c__next">Next: ' + esc(fill(c.lv, r + 1)) + '</p>' + this.levelLines(n, n.lv[r]); }
+		/* keyword notes */
+		var seen = {}, notes = '';
+		var all = n.lv.map(function (l) { return l.t || ''; }).join(' ');
+		all.replace(/data-k="([A-Za-z0-9_]+)">([^<]*)</g, function (m, key, word) {
+			if (!seen[key] && d.tips && d.tips[key]) { seen[key] = 1; notes += '<p class="tt-c__kw"><b>' + esc(word) + '</b>: ' + esc(d.tips[key]) + '</p>'; }
+			return m;
+		});
+		h += notes;
+		/* requirements */
+		var req = '';
+		if (n.gate > 0) { req += '<li class="' + (this.opts.level >= n.gate ? 'ok' : 'no') + '">' + esc(fill(c.required_lv, n.gate)) + '</li>'; }
+		if (n.req && n.req.length) {
+			req += '<li class="tt-c__rh">' + esc(n.mode === 'any' ? c.need_one : c.need_all) + '</li>';
+			n.req.forEach(function (q) { var o = self.ix.by[q[0]]; req += '<li class="' + (Rules.rank(self.ranks, q[0]) >= q[1] ? 'ok' : 'no') + '">' + esc(plain(o.n)) + '</li>'; });
+		}
+		var bl = (n.ban || []).map(function (b) { return b[0]; });
+		(this.ix.banners[k] || []).forEach(function (b) { if (bl.indexOf(b[0]) < 0) { bl.push(b[0]); } });
+		if (bl.length) {
+			req += '<li class="tt-c__rh">' + esc(c.banned) + '</li>';
+			bl.forEach(function (o) { req += '<li class="' + (Rules.rank(self.ranks, o) > 0 ? 'no' : 'ban') + '">' + esc(plain(self.ix.by[o].n)) + '</li>'; });
+		}
+		if (req) { h += '<div class="tt-c__req"><b>' + esc(c.requirements) + '</b><ul>' + req + '</ul></div>'; }
+		/* footer */
+		if (r >= n.max) { h += '<p class="tt-c__foot is-max">' + esc(c.max_level) + '</p>'; } else {
+			var why = Rules.canAdd(this.ix, k, this.ranks, this.opts);
+			h += '<p class="tt-c__foot"><span class="tt-c__cost tt-c__cost--' + n.tree + '"><span class="eotu-tt__gem" aria-hidden="true"></span> ' + ((n.lv[r] && n.lv[r].c) || 1) + ' ' + esc(cur.name) + '</span>' + (why ? ' <span class="tt-c__why">' + esc(WHY[why] || '') + '</span>' : ' <span class="tt-c__go">' + esc(r ? c.level_up : c.activate) + '</span>') + '</p>';
+		}
+		if (panel) {
+			h += '<div class="tt-c__btns"><button type="button" data-tt="minus" class="eotu-tt__btn"' + (Rules.canRemove(this.ix, k, this.ranks) ? ' disabled' : '') + ' aria-label="Remove a rank"><i class="fa fa-minus" aria-hidden="true"></i></button>';
+			h += '<button type="button" data-tt="plus" class="eotu-tt__btn eotu-tt__btn--go"' + (Rules.canAdd(this.ix, k, this.ranks, this.opts) ? ' disabled' : '') + ' aria-label="Add a rank"><i class="fa fa-plus" aria-hidden="true"></i></button>';
+			h += '<button type="button" data-tt="close" class="eotu-tt__btn eotu-tt__btn--ghost" aria-label="Close"><i class="fa fa-times" aria-hidden="true"></i></button></div>';
+		}
+		return h + '</div>';
+	};
+
+	Builder.prototype.select = function (k, quiet) {
+		this.sel = k;
+		var p = this.q('[data-tt="sel"]');
+		if (!k) { p.hidden = true; this.update(false); return; }
+		this.update(false);
+		this.panel();
+		if (!quiet && window.matchMedia('(max-width: 900px)').matches) { p.scrollIntoView({ block: 'nearest', behavior: 'smooth' }); }
+	};
+	Builder.prototype.panel = function () {
+		var p = this.q('[data-tt="sel"]');
+		p.hidden = false;
+		p.innerHTML = this.card(this.sel, true);
+	};
+
+	Builder.prototype.showTip = function (k, e) {
+		if (!this.tipEl) { this.tipEl = document.createElement('div'); this.tipEl.className = 'eotu-tt__tip'; this.tipEl.setAttribute('role', 'tooltip'); document.body.appendChild(this.tipEl); }
+		this.tipK = k;
+		this.tipEl.innerHTML = this.card(k, false);
+		this.tipEl.hidden = false;
+		this.placeTip(e);
+	};
+	Builder.prototype.placeTip = function (e) {
+		var t = this.tipEl, w = t.offsetWidth, h = t.offsetHeight, x = e.clientX + 18, y = e.clientY + 18;
+		if (x + w > window.innerWidth - 8) { x = e.clientX - w - 18; }
+		if (y + h > window.innerHeight - 8) { y = Math.max(8, window.innerHeight - h - 8); }
+		t.style.transform = 'translate(' + Math.max(8, x) + 'px,' + y + 'px)';
+	};
+	Builder.prototype.hideTip = function () { this.tipK = null; if (this.tipEl) { this.tipEl.hidden = true; } };
+
+	Builder.prototype.summary = function () {
+		var self = this, d = this.data, names = d.stat_names || {}, box = this.q('[data-tt="sum"]');
+		var stats = Rules.stats(this.ix, this.ranks), groups = {}, order = [];
+		d.nodes.forEach(function (n) {
+			var r = self.ranks[n.k] || 0;
+			if (!r) { return; }
+			var l = n.lv[r - 1];
+			if (l.k === 'Stat' && n.shape !== 'special') { return; }
+			if (!groups[n.tag]) { groups[n.tag] = []; order.push(n.tag); }
+			var txt = l.t && /\d/.test(plain(l.t)) ? l.t : (l.fx || l.t);
+			groups[n.tag].push('<li><b class="tt-s__n">' + safe(n.n) + '</b>' + (n.max > 1 ? ' <span class="tt-s__r">' + r + '/' + n.max + '</span>' : '') + (n.tree === 'pvp' ? ' <span class="tt-s__pvp">PvP</span>' : '') + '<br>' + safe(txt) + '</li>');
+		});
+		if (!stats.length && !order.length) { box.innerHTML = '<p class="eotu-tt__muted">' + esc(d.captions.no_effects) + '</p>'; return; }
+		var h = '';
+		if (stats.length) { h += '<h3>' + esc(d.nodes.filter(function (n) { return n.lv[0].k === 'Stat'; })[0] ? (d.nodes.filter(function (n) { return n.lv[0].k === 'Stat'; })[0].tag) : 'Stats') + '</h3><dl class="tt-c__stats">' + stats.map(function (s) { return '<div><dt>' + esc(names[s[0]] || '') + '</dt><dd>' + esc(Rules.fmtStat(s[0], s[1])) + '</dd></div>'; }).join('') + '</dl>'; }
+		order.forEach(function (t) { h += '<h3>' + esc(t) + '</h3><ul class="tt-s__list">' + groups[t].join('') + '</ul>'; });
+		box.innerHTML = h;
+	};
+
+	function boot() { document.querySelectorAll('.eotu-tt').forEach(function (b) { if (!b.eotuTT) { b.eotuTT = new Builder(b); } }); }
+	if (document.readyState === 'loading') { document.addEventListener('DOMContentLoaded', boot); } else { boot(); }
+})(typeof window !== 'undefined' ? window : this);

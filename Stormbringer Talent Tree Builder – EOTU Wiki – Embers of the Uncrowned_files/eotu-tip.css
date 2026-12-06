@@ -1,0 +1,26 @@
+/* EOTU icon tooltips (0.3.11): mini version of the 0.3.10 gear tooltip card, EOTU red palette (eotu-tokens.css). */
+.eotu-tip { position: fixed; left: 0; top: 0; z-index: 2147483000; width: max-content; max-width: min(300px, calc(100vw - 16px)); pointer-events: none; }
+.eotu-tip[hidden] { display: none; }
+.eotu-tip__card { --gt: var(--eotu-g-common, #bdbdbd); box-sizing: border-box; padding: 10px 12px; color: var(--eotu-ink, #f1eaea); background: linear-gradient(180deg, #1b1415 0%, #100c0d 100%); border: 1px solid var(--eotu-edge-hi, #5e2b2b); border-top: 3px solid var(--gt); border-radius: var(--eotu-radius, 6px); box-shadow: 0 10px 28px rgba(0, 0, 0, .65); font: 400 13px/1.4 var(--eotu-font, "Open Sans", Arial, sans-serif); text-align: left; }
+.eotu-tip--uncommon { --gt: var(--eotu-g-uncommon, #66bb6a); } .eotu-tip--rare { --gt: var(--eotu-g-rare, #42a5f5); } .eotu-tip--heroic { --gt: var(--eotu-g-heroic, #ba68c8); }
+.eotu-tip--legendary { --gt: var(--eotu-g-legendary, #ffa726); } .eotu-tip--mythic { --gt: var(--eotu-g-mythic, #ff5252); }
+.eotu-tip__card p, .eotu-tip__card dl, .eotu-tip__card dd, .eotu-tip__card dt { margin: 0; padding: 0; }
+.eotu-tip__head { display: flex; gap: 10px; align-items: flex-start; }
+.eotu-tip__ico { position: relative; flex: none; display: inline-flex; align-items: center; justify-content: center; width: 40px; height: 40px; overflow: hidden; background: radial-gradient(circle at 30% 25%, #2a1c1e, #0f0b0c 75%); border: 1px solid var(--gt); border-radius: 5px; color: var(--gt); }
+.eotu-tip__ico .fa { font-size: 18px; }
+.eotu-tip__img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; background: #130e0f; }
+.eotu-tip__id { min-width: 0; }
+.eotu-tip__grade { display: inline-block; margin-bottom: 2px; padding: 0 6px; font: 700 10px/16px var(--eotu-font-head, Roboto, Arial, sans-serif); letter-spacing: .08em; text-transform: uppercase; color: var(--gt); border: 1px solid var(--gt); border-radius: 3px; }
+.eotu-tip__name { font: 700 15px/1.25 var(--eotu-font-head, Roboto, Arial, sans-serif); color: var(--gt); overflow-wrap: anywhere; }
+.eotu-tip--common .eotu-tip__name { color: #e0e0e0; } .eotu-tip--uncommon .eotu-tip__name { color: #a5d6a7; } .eotu-tip--rare .eotu-tip__name { color: #90caf9; }
+.eotu-tip--heroic .eotu-tip__name { color: #e1bee7; } .eotu-tip--legendary .eotu-tip__name { color: #ffcc80; } .eotu-tip--mythic .eotu-tip__name { color: #ff8a80; }
+.eotu-tip__meta { margin-top: 6px !important; color: var(--eotu-muted, #b9abab); font-size: 12px; }
+.eotu-tip__class { color: var(--eotu-accent-hi, #ff6f61); font-weight: 700; font-size: 12px; }
+.eotu-tip__stats { margin-top: 6px !important; padding-top: 6px !important; border-top: 1px solid var(--eotu-edge, #3a2326); }
+.eotu-tip__stats > div { display: flex; justify-content: space-between; gap: 12px; padding: 1px 0; }
+.eotu-tip__stats dt { font-weight: 400; }
+.eotu-tip__stats dd { font-weight: 700; font-variant-numeric: tabular-nums; }
+.eotu-tip__hint { margin-top: 6px !important; color: var(--eotu-accent-hi, #ff6f61); font-size: 12px; font-style: italic; }
+.eotu-tip__desc { margin-top: 6px !important; color: var(--eotu-muted, #b9abab); font-size: 12px; }
+.eotu-tip__note { color: var(--eotu-muted, #b9abab); font-size: 12px; }
+[data-eotu-tip] { -webkit-touch-callout: none; }

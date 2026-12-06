@@ -1,0 +1,35 @@
+/*
+ * EOTU Toolkit — design tokens (0.3.6). The ONE place for the public palette, shared by the wiki,
+ * the map and the shortcodes. Red accent (Gamerthemez #f44336) instead of the EVE plugins' cyan.
+ * px only: Gamerthemez sets html{font-size:62.5%}, so rem would shrink everything.
+ */
+.eotu-app, .eotu-wiki, .eotu-map, .eotu-map-page {
+	--eotu-accent: #f44336;          /* buttons, active states, borders */
+	--eotu-accent-hi: #ff6f61;       /* accent text on dark (AA on --eotu-panel) */
+	--eotu-accent-deep: #8e1b13;     /* gradients, pressed */
+	--eotu-glow: rgba(244, 67, 54, .35);
+	--eotu-bg: #0f0b0c;              /* page shell */
+	--eotu-panel: #161112;           /* panels / cards */
+	--eotu-panel-2: #1e1718;         /* raised / table head */
+	--eotu-field: #0b0809;           /* inputs */
+	--eotu-edge: #3a2326;            /* borders */
+	--eotu-edge-hi: #5e2b2b;         /* strong borders / hover */
+	--eotu-ink: #f1eaea;             /* text */
+	--eotu-muted: #b9abab;           /* secondary text (AA on panels) */
+	--eotu-link: #ff8a7d;
+	--eotu-link-hi: #ffb4aa;
+	--eotu-ok: #81c784;
+	--eotu-info: #90caf9;
+	--eotu-warn: #ffd54f;
+	/* item grades (frames, badges, names) */
+	--eotu-g-common: #bdbdbd;
+	--eotu-g-uncommon: #66bb6a;
+	--eotu-g-rare: #42a5f5;
+	--eotu-g-heroic: #ba68c8;
+	--eotu-g-legendary: #ffa726;
+	--eotu-g-mythic: #ff5252;
+	--eotu-radius: 6px;
+	--eotu-shadow: 0 8px 24px rgba(0, 0, 0, .45);
+	--eotu-font: "Open Sans", Arial, Helvetica, sans-serif;
+	--eotu-font-head: Roboto, Arial, Helvetica, sans-serif;
+}

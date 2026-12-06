@@ -1,0 +1,201 @@
+/*! EOTU icon tooltips (embers-of-the-uncrowned-toolkit 0.3.11). One shared module for the wiki and the map.
+ * Any link with data-eotu-tip="<slug>" (items) or "<type>/<slug>" gets a compact summary card:
+ * desktop = hover / keyboard focus after a short delay; touch = first tap shows it, second tap follows the link,
+ * tap elsewhere closes it; Esc closes it. Data: GET eotu/v1/tip/<slug> (colon-free for IIS, ETag + Cache-Control),
+ * cached in memory for the page. No dependencies; the card is built with textContent only. */
+(function () {
+	'use strict';
+	if (window.EotuTipLoaded) { return; }
+	window.EotuTipLoaded = true;
+
+	var cfg = window.EOTU_TIP || {};
+	var REST = typeof cfg.rest === 'string' && cfg.rest ? cfg.rest : '/wp-json/eotu/v1/';
+	var DELAY = 220, HIDE_DELAY = 120, TOUCH_MS = 1200;
+	var ID = 'eotu-tip';
+	var cache = {};                 // key -> { s: 'load'|'ok'|'err', d: data, q: [callbacks] }
+	var tip = null, anchor = null, shownFor = null, showTimer = 0, hideTimer = 0, token = 0;
+	var lastTouch = 0, lastType = 'mouse';
+
+	function el(tag, cls, text) {
+		var n = document.createElement(tag);
+		if (cls) { n.className = cls; }
+		if (text !== undefined && text !== null) { n.textContent = String(text); }
+		return n;
+	}
+	function safeKey(k) { return typeof k === 'string' && /^(?:[a-z0-9-]{1,40}\/)?[A-Za-z0-9_-]{1,191}$/.test(k); }
+	function tipAnchor(node) {
+		while (node && node.nodeType === 1) {
+			if (node.hasAttribute && node.hasAttribute('data-eotu-tip')) { return node; }
+			node = node.parentNode;
+		}
+		return null;
+	}
+	function recentTouch() { return Date.now() - lastTouch < TOUCH_MS; }
+
+	/* ---------------------------------------------------------------- data */
+	function load(key, cb) {
+		var c = cache[key];
+		if (c && c.s !== 'load') { cb(c); return; }
+		if (c) { c.q.push(cb); return; }
+		c = cache[key] = { s: 'load', d: null, q: [cb] };
+		var done = function (state, data) { c.s = state; c.d = data; var q = c.q; c.q = []; q.forEach(function (f) { f(c); }); };
+		if (!window.fetch) { done('err', null); return; }
+		fetch(REST + 'tip/' + key.split('/').map(encodeURIComponent).join('/'), { credentials: 'same-origin', headers: { Accept: 'application/json' } })
+			.then(function (r) { if (!r.ok) { throw new Error(String(r.status)); } return r.json(); })
+			.then(function (d) { done(d && typeof d.name === 'string' ? 'ok' : 'err', d); })
+			.catch(function () { done('err', null); });
+	}
+
+	/* ---------------------------------------------------------------- card */
+	function ensure() {
+		if (tip) { return tip; }
+		tip = el('div', 'eotu-tip');
+		tip.id = ID;
+		tip.setAttribute('role', 'tooltip');
+		tip.hidden = true;
+		(document.fullscreenElement || document.body).appendChild(tip);
+		return tip;
+	}
+	function icon(d) {
+		var box = el('span', 'eotu-tip__ico');
+		box.appendChild(el('i', 'fa fa-cube'));
+		if (typeof d.icon === 'string' && /^(?:\/[^\/]|https?:\/\/)/.test(d.icon)) {
+			var img = el('img', 'eotu-tip__img');
+			img.alt = ''; img.width = 40; img.height = 40; img.decoding = 'async';
+			img.onerror = function () { img.remove(); };
+			img.src = d.icon;
+			box.appendChild(img);
+		}
+		return box;
+	}
+	function build(c) {
+		var d = c.d, g = d && typeof d.grade === 'string' ? d.grade.replace(/[^a-z]/g, '') : '';
+		var card = el('div', 'eotu-tip__card' + (g ? ' eotu-tip--' + g : ''));
+		if (c.s !== 'ok') { card.appendChild(el('p', 'eotu-tip__note', c.s === 'load' ? 'Loading…' : 'Details unavailable.')); return card; }
+		var head = el('div', 'eotu-tip__head');
+		head.appendChild(icon(d));
+		var id = el('div', 'eotu-tip__id');
+		if (g && d.grade_label) { id.appendChild(el('span', 'eotu-tip__grade', d.grade_label)); }
+		id.appendChild(el('p', 'eotu-tip__name', d.name));
+		head.appendChild(id);
+		card.appendChild(head);
+		var meta = [d.kind, d.level].filter(function (x) { return typeof x === 'string' && x; }).join(' · ');
+		if (meta) { card.appendChild(el('p', 'eotu-tip__meta', meta)); }
+		if (d.class) { card.appendChild(el('p', 'eotu-tip__class', d.class)); }
+		if (d.stats && d.stats.length) {
+			var dl = el('dl', 'eotu-tip__stats');
+			d.stats.slice(0, 4).forEach(function (s) {
+				var row = el('div');
+				row.appendChild(el('dt', null, s[0])); row.appendChild(el('dd', null, s[1]));
+				dl.appendChild(row);
+			});
+			card.appendChild(dl);
+		}
+		if (d.hint) { card.appendChild(el('p', 'eotu-tip__hint', d.hint)); }
+		if (d.desc) { card.appendChild(el('p', 'eotu-tip__desc', d.desc)); }
+		return card;
+	}
+	function place(a) {
+		var r = a.getBoundingClientRect(), vw = document.documentElement.clientWidth || window.innerWidth, vh = window.innerHeight;
+		var m = 8, w = tip.offsetWidth, h = tip.offsetHeight;
+		var left = Math.max(m, Math.min(r.left + r.width / 2 - w / 2, vw - w - m));
+		var top = r.bottom + 8;
+		if (top + h > vh - m) { top = r.top - h - 8; }
+		if (top < m) { top = Math.max(m, Math.min(vh - h - m, r.bottom + 8)); }
+		tip.style.left = Math.round(left) + 'px';
+		tip.style.top = Math.round(top) + 'px';
+	}
+	function show(a, c) {
+		ensure();
+		var host = document.fullscreenElement || document.body;
+		if (tip.parentNode !== host) { host.appendChild(tip); }
+		if (shownFor && shownFor !== a) { shownFor.removeAttribute('aria-describedby'); }
+		tip.textContent = '';
+		tip.appendChild(build(c));
+		tip.style.visibility = 'hidden';
+		tip.hidden = false;
+		place(a);
+		tip.style.visibility = '';
+		a.setAttribute('aria-describedby', ID);
+		shownFor = a;
+	}
+	function hide() {
+		window.clearTimeout(showTimer); window.clearTimeout(hideTimer);
+		token++;
+		anchor = null;
+		if (shownFor) { shownFor.removeAttribute('aria-describedby'); shownFor = null; }
+		if (tip) { tip.hidden = true; }
+	}
+	function open(a, immediate, touch) {
+		var key = a.getAttribute('data-eotu-tip');
+		if (!safeKey(key)) { return; }
+		window.clearTimeout(hideTimer);
+		if (anchor === a && shownFor === a) { return; }
+		window.clearTimeout(showTimer);
+		anchor = a;
+		var mine = ++token;
+		var go = function () {
+			if (mine !== token || anchor !== a || !document.documentElement.contains(a)) { return; }
+			var c = cache[key];
+			if (c && c.s !== 'load') { show(a, c); return; }
+			if (touch) { show(a, { s: 'load' }); }
+			load(key, function (cc) { if (mine === token && anchor === a && document.documentElement.contains(a)) { show(a, cc); } });
+		};
+		if (!cache[key]) { load(key, function () {}); } // warm the cache while the delay runs.
+		if (immediate) { go(); } else { showTimer = window.setTimeout(go, DELAY); }
+	}
+	function scheduleHide() {
+		window.clearTimeout(showTimer);
+		window.clearTimeout(hideTimer);
+		hideTimer = window.setTimeout(hide, HIDE_DELAY);
+	}
+
+	/* -------------------------------------------------------------- events */
+	document.addEventListener('pointerdown', function (e) {
+		lastType = e.pointerType || 'mouse';
+		if (lastType === 'touch') {
+			lastTouch = Date.now();
+			var a = tipAnchor(e.target);
+			if (!a && shownFor) { hide(); } // tap outside closes.
+		} else if (shownFor && !tipAnchor(e.target)) { hide(); }
+	}, true);
+	document.addEventListener('mouseover', function (e) {
+		if (recentTouch()) { return; }
+		var a = tipAnchor(e.target);
+		if (a) { open(a, false, false); }
+	}, true);
+	document.addEventListener('mouseout', function (e) {
+		if (recentTouch()) { return; }
+		var a = tipAnchor(e.target);
+		if (a && !(e.relatedTarget && a.contains(e.relatedTarget))) { scheduleHide(); }
+	}, true);
+	document.addEventListener('focusin', function (e) {
+		if (recentTouch()) { return; }
+		var a = tipAnchor(e.target);
+		if (a) { open(a, false, false); }
+	});
+	document.addEventListener('focusout', function (e) {
+		var a = tipAnchor(e.target);
+		if (a) { scheduleHide(); }
+	});
+	document.addEventListener('keydown', function (e) {
+		if ((e.key === 'Escape' || e.key === 'Esc') && (shownFor || anchor)) { hide(); }
+	});
+	document.addEventListener('click', function (e) {
+		var a = tipAnchor(e.target);
+		if (!a) { return; }
+		var touch = e.pointerType === 'touch' || (lastType === 'touch' && recentTouch() && e.detail > 0);
+		if (touch) {
+			if (shownFor !== a) { e.preventDefault(); open(a, true, true); return; } // first tap: tooltip only.
+			hide(); // second tap: follow the link.
+		} else { hide(); }
+	}, true);
+	window.addEventListener('scroll', function (e) {
+		if (shownFor && !(tip && e.target instanceof Node && tip.contains(e.target))) { hide(); }
+	}, true);
+	window.addEventListener('resize', hide);
+	window.addEventListener('blur', hide);
+	document.addEventListener('fullscreenchange', hide);
+
+	window.EotuTip = { hide: hide, version: '0.3.11' };
+})();
