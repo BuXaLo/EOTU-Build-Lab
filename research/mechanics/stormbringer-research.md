@@ -125,3 +125,29 @@ HTML содержит статическое дерево и один видим
 ### Действующий практический вывод
 
 Пока нет полного набора skill tooltips и правил бюджета, фиксировать окончательные шесть активных слотов/24 очка было бы выдумкой. Наиболее предметные кандидаты из текущих подтверждённых талантов остаются Lightning Javelin + Thunderstroke + Lightning Volley вокруг Electrocution/Static, с отдельной проверкой AoE-модуля Tornado Blast/Orb. Для следующего шага нужны фактические описания активных навыков из игры или актуального источника плейтеста; недостающие числа оставлены открытыми.
+
+
+## Проход 4 — актуальная публичная страница дерева (2026-12-06)
+
+Источник: текущая страница планировщика, проверена сегодня; применяются только данные актуального плейтеста.
+
+### Подтверждённые механики, дополнение
+- **Resonance:** Pressure Blast/II накладывает 1/2 стака; Thunderstroke по 3 стакам может вызвать Lightning Bolt с шансом 50/100%, уроном 100/200%, ICD 5s. Sonic Javelin II при детонации даёт MP Recovery +5/10 и ATK +10/15% на 4s; Resonance Link сбрасывает cooldown Sonic Javelin и II (ICD 8s). После Typhoon skill Sonic Javelin II в течение 3s получает +50/100% bonus damage (ICD 8s).
+- **Aeroenergy:** Pressure Blast/II даёт 8/15; Rebound Current во время Mana Discharge даёт 3/5 за базовую атаку. При полном ресурсе Pressure Cycle сокращает Vacuum cooldown от Sonic Javelin II на 1.5/3s. Полная зарядка включает Aeroenergy Overdrive на 3s; Brimming Airflow даёт +10% ATK на 3s.
+- **Wind/Typhoon/Vacuum:** Pressure Blast II перемещает к цели, взрывается, даёт барьер 10% max HP и последующий взрыв; +15% силы и Movement tag. Twister II: +33% силы, периодический wind damage вокруг игрока, MP вместо SP, cooldown 20s. Typhoon Omen усиливает Typhoon на 7.5/15% на 3s после Twister II. Typhoon Link: Typhoon сокращает Vacuum cooldown на 1s; Vacuum даёт Typhoon +15% на 3s. Tornado Blast по цели с Orb даёт Vacuum +5/10% на 3s и сокращает Typhoon cooldown на 0.75/1.5s.
+- **Lightning/Electrocution/Overload:** Lightning Javelin по Electrocution даёт +8/16% Critical Damage Rate на 5s. Electric skills против Electrocution дают +3/6% Critical Accuracy и +5/10% Critical Damage Rate на 5s (ICD 15s). Lightning damage в течение 5s после Static вызывает Electric Wave +100/200% bonus damage. Lightning Volley в Overload по Electrocution может вызвать Knockdown 50/100% (ICD 3s), а Volley в Overload усиливает Thunderbolt skills на 10/20% на 4s. Overload skills +15%. Lightning Frenzy: Lightning Critical Accuracy +15%, но MP cost +20%.
+- **Дебаффы:** Blade Storm II/Blade Lightning при каждом попадании снижает DEF на 5/10 и MS на 3/5% на 4s, до 3 стаков. Galvanic Field II: попадания в области накладывают +2% incoming damage на 2s, до 5 стаков (описание rank 2).
+- **MP tradeoff:** Airflow Attunement снижает MP cost Wind/Lightning на 3/5/7/8/9%; Lightning Frenzy повышает Lightning MP cost на 20%. Аддитивность неизвестна. Mana Discharge поддерживает basic-attack режим: Rebound Current генерирует Aeroenergy, Mana Crush повышает скорость/урон базовых атак; окупаемость времени атак требует теста.
+
+### Многоступенчатые цепочки для проверки
+1. Pressure Blast II → 2 Resonance stacks → добрать третий стак → Thunderstroke (Resonance Bolt) → Sonic Javelin II detonation → cooldown reset + ATK/MP buffs. Последний стак должен прийти из другого источника; неизвестно, расходует ли Resonance Bolt стаки.
+2. Typhoon → Sonic Javelin II в 3s (+50/100%); если одновременно детонация Resonance — ATK/MP buffs и reset. ICD 8s ограничивает частоту.
+3. Pressure Blast II (+15 Aeroenergy) → полный ресурс → Brimming Airflow/Overdrive → Sonic Javelin II → Vacuum CDR. Нужен тест исходного ресурса и порядка триггеров.
+4. Electrocution → Lightning Javelin (crit window + Static) → Lightning damage/Electric Wave → Thunderstroke (AoE/Static) → Overload → Lightning Volley → Thunderbolt window. Окна 5s/4s требуют короткой последовательности.
+
+### Ротационные приоритеты-кандидаты
+- **ST:** Electrocution перед Lightning Javelin; Thunderstroke по Electrocution-цели и при 3 Resonance; Sonic Javelin II в 3s после Typhoon, если доступен и детонирует Resonance; Lightning Volley в Overload, затем реализовать Thunderbolt window. Lightning skills — в Static 5s окне, если Electric Wave взят.
+- **AoE:** Tornado Blast с Gale Offensive для сбора; Thunderstroke по Electrocution-цели; Blade Lightning/Blade Storm II для DEF-стаков; Galvanic Field II — только если навык/талант входят в сборку.
+- **MP:** Airflow Attunement — более безопасный гибридный кандидат; Lightning Frenzy брать только если +15% crit accuracy оправдывает +20% MP cost.
+
+Это механически обоснованные приоритеты, не финальный билд: неизвестны точные затраты MP/SP, базовые cooldown/касттаймы, Electrocution duration, Static threshold, полный набор skill tags и бюджет рангов.
